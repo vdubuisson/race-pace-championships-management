@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<REPLACEMENT_SYSTEM>
+
+	<CONFIG>
+		<ALLOWUSEROVERRIDES VALUE="1" />
+		<USEROVERRIDESFILE VALUE="Vehicles\Textures\CustomLiveries\Overrides\opel_adam_cup\opel_adam_cup.xml" />
+	</CONFIG>
+
+	<BASELIVERIES>
+		<BASELIVERY NAME="Default">
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="Matte">
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss" NEWMATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_carpaint" NEWMATERIAL="vehicles\opel_adam_cup\admc_carpaint_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_rim" NEWMATERIAL="vehicles\opel_adam_cup\admc_rim_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="Chrome">
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss" NEWMATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_carpaint" NEWMATERIAL="vehicles\opel_adam_cup\admc_carpaint_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_rim" NEWMATERIAL="vehicles\opel_adam_cup\admc_rim_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="GreenMetallic">
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss" NEWMATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_carpaint" NEWMATERIAL="vehicles\opel_adam_cup\admc_carpaint_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_rim" NEWMATERIAL="vehicles\opel_adam_cup\admc_rim_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="RedMetallic">
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss" NEWMATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_carpaint" NEWMATERIAL="vehicles\opel_adam_cup\admc_carpaint_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_rim" NEWMATERIAL="vehicles\opel_adam_cup\admc_rim_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="BlueMetallic">
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss" NEWMATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_carpaint" NEWMATERIAL="vehicles\opel_adam_cup\admc_carpaint_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_rim" NEWMATERIAL="vehicles\opel_adam_cup\admc_rim_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="SilverMetallic">
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss" NEWMATERIAL="vehicles\opel_adam_cup\admc_blackhighgloss_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_carpaint" NEWMATERIAL="vehicles\opel_adam_cup\admc_carpaint_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\opel_adam_cup\admc_rim" NEWMATERIAL="vehicles\opel_adam_cup\admc_rim_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+	</BASELIVERIES>
+
+	<INPUTS>
+		<INPUT NAME="LIVERY" OPTIONS="10" />
+		<INPUT NAME="TIRE" OPTIONS="6" />
+		<INPUT NAME="DIRTTYPE" OPTIONS="3" />
+	</INPUTS>
+
+	<NAMES INPUT ="LIVERY">
+		<NAME LIVERY="51" NAME="ADAC Opel" />
+		<NAME LIVERY="52" NAME="PTSims.net" />
+		<NAME LIVERY="53" NAME="Adam Cup 2014 #30" />
+		<NAME LIVERY="54" NAME="Adam Cup 2014 #36" />
+		<NAME LIVERY="55" NAME="Adam Cup 2014 #43" />
+		<NAME LIVERY="56" NAME="Adam Cup 2014 #45" />
+		<NAME LIVERY="57" NAME="Adam Cup 2014 #49" />
+		<NAME LIVERY="58" NAME="Adam Cup 2014 #50" />
+		<NAME LIVERY="59" NAME="Castrol Nvidia" />
+		<NAME LIVERY="60" NAME="G-Drive Racing #487" />
+	</NAMES>
+
+	<NAMES INPUT ="TIRE">
+		<NAME TIRE="1" NAME="Soft" />
+		<NAME TIRE="2" NAME="Medium" />
+		<NAME TIRE="3" NAME="Hard" />
+		<NAME TIRE="4" NAME="Intermediate" />
+		<NAME TIRE="5" NAME="Wet" />
+		<NAME TIRE="6" NAME="Extreme" />
+	</NAMES>
+
+	<NAMES INPUT ="DIRTTYPE">
+		<NAME DIRTTYPE="1" NAME="Dirt" />
+		<NAME DIRTTYPE="2" NAME="Snow" />
+		<NAME DIRTTYPE="3" NAME="Mud" />
+	</NAMES>
+
+	<CONDITION LIVERY="51">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adac_opel_car_body_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\main_glass_banner.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adac_opel_main_glass_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\rim_loda_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adac_opel_rim_loda_ao.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="52">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\ptsims_rt_car_body_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\main_glass_banner.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\ptsims_rt_main_glass_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\rim_loda_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\ptsims_rt_rim_loda_ao.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="53">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_30_car_body_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\main_glass_banner.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_30_main_glass_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\rim_loda_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_30_rim_loda_ao.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="54">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_36_car_body_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\main_glass_banner.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_36_main_glass_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\rim_loda_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_36_rim_loda_ao.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="55">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_43_car_body_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\main_glass_banner.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_43_main_glass_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\rim_loda_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_43_rim_loda_ao.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="56">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_45_car_body_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\main_glass_banner.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_45_main_glass_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\rim_loda_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_45_rim_loda_ao.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="57">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_49_car_body_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\main_glass_banner.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_49_main_glass_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\rim_loda_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_49_rim_loda_ao.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="58">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_50_car_body_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\main_glass_banner.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_50_main_glass_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\rim_loda_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\adam_2014_50_rim_loda_ao.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="59">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\castrol_nvidia_car_body_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\main_glass_banner.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\castrol_nvidia_main_glass_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\rim_loda_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\castrol_nvidia_rim_loda_ao.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="60">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\car_body_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\g_drive_racing_487_car_body_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\main_glass_banner.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\g_drive_racing_487_main_glass_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\rim_loda_ao.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\liveries\g_drive_racing_487_rim_loda_ao.dds" />
+	</CONDITION>
+	<CONDITION TIRE="1">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="2">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="3">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="4">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="5">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="6">
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\opel_adam_cup\tyre_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="1">
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_dirt.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="2">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_snow_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_snow.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_snow_droplets.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="3">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_mud_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_mud.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_mud_droplets.dds" />
+	</CONDITION>
+
+</REPLACEMENT_SYSTEM>

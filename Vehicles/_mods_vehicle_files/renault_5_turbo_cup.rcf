@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<REPLACEMENT_SYSTEM>
+
+	<CONFIG>
+		<ALLOWUSEROVERRIDES VALUE="1" />
+		<USEROVERRIDESFILE VALUE="Vehicles\Textures\CustomLiveries\Overrides\renault_5_turbo_cup\renault_5_turbo_cup.xml" />
+	</CONFIG>
+
+	<BASELIVERIES>
+		<BASELIVERY NAME="Default">
+			<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="SilverWheelsMattePaint">
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody_livery_silverwheelsmattepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1_livery_silverwheelsmattepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="BlackWheelsMattePaint">
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody_livery_blackwheelsmattepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1_livery_blackwheelsmattepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="GoldWheelsMattePaint">
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody_livery_goldwheelsmattepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1_livery_goldwheelsmattepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="SilverWheelsChromePaint">
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody_livery_silverwheelschromepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1_livery_silverwheelschromepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="BlackWheelsChromePaint">
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody_livery_blackwheelschromepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1_livery_blackwheelschromepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="GoldWheelsChromePaint">
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wccarbody_livery_goldwheelschromepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1" NEWMATERIAL="vehicles\renault_5_turbo_cup\r5tc_wcextra1_livery_goldwheelschromepaint.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+	</BASELIVERIES>
+
+	<INPUTS>
+		<INPUT NAME="LIVERY" OPTIONS="43" />
+		<INPUT NAME="TIRE" OPTIONS="6" />
+		<INPUT NAME="DIRTTYPE" OPTIONS="3" />
+	</INPUTS>
+
+	<NAMES INPUT ="LIVERY">
+		<NAME LIVERY="51" NAME="1981 03 Peter Oberndorfer" />
+		<NAME LIVERY="52" NAME="1981 17 Jacques Isler" />
+		<NAME LIVERY="53" NAME="1981 20 Roland Hanser" />
+		<NAME LIVERY="54" NAME="1981 24 John Bolten" />
+		<NAME LIVERY="55" NAME="1981 28 Walter Rorhl" />
+		<NAME LIVERY="56" NAME="1984 34 Walter Nussbaumer" />
+		<NAME LIVERY="57" NAME="1981 43 Werner Dietrich" />
+		<NAME LIVERY="58" NAME="1981 49 Stefano Cameleo Ascoli" />
+		<NAME LIVERY="59" NAME="1981 93 Dany Snobeck" />
+		<NAME LIVERY="60" NAME="1981 97 Stefan Bellof" />
+		<NAME LIVERY="61" NAME="1982 02 Jean Ragnotti" />
+		<NAME LIVERY="62" NAME="1982 25 Michel Gabriel" />
+		<NAME LIVERY="63" NAME="1982 41 Fred Krab" />
+		<NAME LIVERY="64" NAME="1982 64 Alain Hubert" />
+		<NAME LIVERY="65" NAME="1982 71 Henri Cochin" />
+		<NAME LIVERY="66" NAME="1983 06 Michael Bleekemolen" />
+		<NAME LIVERY="67" NAME="1983 08 Henri Cochin" />
+		<NAME LIVERY="68" NAME="1983 16 Franz Fuchs" />
+		<NAME LIVERY="69" NAME="1983 18 Gerloof Stam" />
+		<NAME LIVERY="70" NAME="1983 40 Noel Dupas" />
+		<NAME LIVERY="71" NAME="1983 48 Frank Colas" />
+		<NAME LIVERY="72" NAME="1983 67 Derek Bell" />
+		<NAME LIVERY="73" NAME="1983 75 Boy Haje" />
+		<NAME LIVERY="74" NAME="1983 79 Fabien Giroix" />
+		<NAME LIVERY="75" NAME="1984 01 Jan Lammers" />
+		<NAME LIVERY="76" NAME="1984 04 Wolfgang Schultz" />
+		<NAME LIVERY="77" NAME="1984 05 Michael Bleekemolen" />
+		<NAME LIVERY="78" NAME="1984 12 Franz Fuchs" />
+		<NAME LIVERY="79" NAME="1984 19 Manfred Zimmermann" />
+		<NAME LIVERY="80" NAME="1984 29 Jezus Pareja" />
+		<NAME LIVERY="81" NAME="1984 51 Amee Post" />
+		<NAME LIVERY="82" NAME="1984 63 Jurgen von Gartzen" />
+		<NAME LIVERY="83" NAME="1984 68 Paul Belmondo" />
+		<NAME LIVERY="84" NAME="r5_elf" />
+		<NAME LIVERY="85" NAME="r5_momo" />
+		<NAME LIVERY="86" NAME="r5_santero" />
+		<NAME LIVERY="87" NAME="r5_turbo_dg" />
+		<NAME LIVERY="88" NAME="r5_turbo_lucky_strike" />
+		<NAME LIVERY="89" NAME="r5_turbo_malboro" />
+		<NAME LIVERY="90" NAME="r5_turbo_montecarlo" />
+		<NAME LIVERY="91" NAME="r5_turbo_philips" />
+		<NAME LIVERY="92" NAME="r5_turbo_repsol" />
+		<NAME LIVERY="93" NAME="r5_turbo_rothmans" />
+	</NAMES>
+
+	<NAMES INPUT ="TIRE">
+		<NAME TIRE="1" NAME="Soft" />
+		<NAME TIRE="2" NAME="Medium" />
+		<NAME TIRE="3" NAME="Hard" />
+		<NAME TIRE="4" NAME="Intermediate" />
+		<NAME TIRE="5" NAME="Wet" />
+		<NAME TIRE="6" NAME="Extreme" />
+	</NAMES>
+
+	<NAMES INPUT ="DIRTTYPE">
+		<NAME DIRTTYPE="1" NAME="Dirt" />
+		<NAME DIRTTYPE="2" NAME="Snow" />
+		<NAME DIRTTYPE="3" NAME="Mud" />
+	</NAMES>
+
+	<CONDITION LIVERY="51">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_03_peter_opendorfer_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_03_peter_opendorfer_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_03_peter_opendorfer_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="52">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_17_jacques_isler_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_17_jacques_isler_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_17_jacques_isler_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="53">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_20_roland_hanser_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_20_roland_hanser_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_20_roland_hanser_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="54">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_24_john_bolten_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_24_john_bolten_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_24_john_bolten_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="55">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_28_walter_rohrl_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_28_walter_rohrl_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_28_walter_rohrl_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="56">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_34_walter_nussbaumer_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_34_walter_nussbaumer_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_34_walter_nussbaumer_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="57">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_43_werner_dietrich_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_43_werner_dietrich_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_43_werner_dietrich_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_43_werner_dietrich_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_43_werner_dietrich_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="58">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_49_stefano_cameleo_ascoli_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_49_stefano_cameleo_ascoli_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_49_stefano_cameleo_ascoli_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_49_stefano_cameleo_ascoli_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_49_stefano_cameleo_ascoli_skin_00.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\maps_skin_00_map_178_055.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_49_stefano_cameleo_ascoli_maps_skin_00_map_178_055.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="59">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_93_dany_snobeck_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_93_dany_snobeck_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_93_dany_snobeck_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="60">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_97_stefan_bellof_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_97_stefan_bellof_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1981_97_stefan_bellof_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="61">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_02_jean_ragnotti_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_02_jean_ragnotti_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_02_jean_ragnotti_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_02_jean_ragnotti_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_02_jean_ragnotti_skin_00.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\maps_skin_00_map_178_055.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_02_jean_ragnotti_maps_skin_00_map_178_055.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="62">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_25_michel_gabriel_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_25_michel_gabriel_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_25_michel_gabriel_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="63">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_41_fred_krab_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_41_fred_krab_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_41_fred_krab_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_41_fred_krab_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_41_fred_krab_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="64">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_64_alain_hubert_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_64_alain_hubert_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_64_alain_hubert_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_64_alain_hubert_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_64_alain_hubert_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="65">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_71_henri_cochin_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_71_henri_cochin_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1982_71_henri_cochin_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="66">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_06_michael__bleekemolen_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_06_michael__bleekemolen_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_06_michael__bleekemolen_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_06_michael__bleekemolen_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_06_michael__bleekemolen_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="67">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_08_henri_cochin_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_08_henri_cochin_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_08_henri_cochin_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_08_henri_cochin_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_08_henri_cochin_skin_00.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\maps_skin_00_map_178_055.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_08_henri_cochin_maps_skin_00_map_178_055.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="68">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_16_franz_fuchs_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_16_franz_fuchs_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_16_franz_fuchs_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="69">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_18_gerloof_stam_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_18_gerloof_stam_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_18_gerloof_stam_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_18_gerloof_stam_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_18_gerloof_stam_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="70">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_40_noel_dupas_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_40_noel_dupas_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_40_noel_dupas_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="71">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_48_frank_colas_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_48_frank_colas_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_48_frank_colas_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_48_frank_colas_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_48_frank_colas_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="72">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_67_derek_bell_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_67_derek_bell_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_67_derek_bell_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="73">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_75_boy_hayje_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_75_boy_hayje_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_75_boy_hayje_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_75_boy_hayje_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_75_boy_hayje_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="74">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_79_fabien_giroix_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_79_fabien_giroix_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1983_79_fabien_giroix_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="75">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_01_jan_lammers_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_01_jan_lammers_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_01_jan_lammers_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_01_jan_lammers_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_01_jan_lammers_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="76">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_04_wolfgang_schultz_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_04_wolfgang_schultz_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_04_wolfgang_schultz_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="77">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_05_michael_bleekemolen_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_05_michael_bleekemolen_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_05_michael_bleekemolen_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="78">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_12_franz_fuchs_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_12_franz_fuchs_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_12_franz_fuchs_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="79">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_19_manfred_zimmerman_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_19_manfred_zimmerman_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_19_manfred_zimmerman_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="80">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_29_jezus_pareja_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_29_jezus_pareja_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_29_jezus_pareja_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="81">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_51_amee_post_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_51_amee_post_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_51_amee_post_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="82">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_63_jurgen_von_gartzen_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_63_jurgen_von_gartzen_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_63_jurgen_von_gartzen_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_63_jurgen_von_gartzen_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_63_jurgen_von_gartzen_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="83">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_68_paul_belmondo_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_68_paul_belmondo_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_68_paul_belmondo_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_68_paul_belmondo_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_68_paul_belmondo_skin_00.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\maps_skin_00_map_178_055.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\1984_68_paul_belmondo_maps_skin_00_map_178_055.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="84">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_elf_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_elf_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_elf_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_elf_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_elf_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="85">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_momo_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_momo_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_momo_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_momo_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="86">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_santero_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_santero_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_santero_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="87">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_dg_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="88">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_lucky_strike_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_lucky_strike_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_lucky_strike_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="89">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_malboro_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_malboro_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_malboro_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_malboro_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="90">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5_01window.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_montecarlo_r5_01window.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_montecarlo_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_montecarlo_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_montecarlo_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_montecarlo_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="91">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_philips_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_philips_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_philips_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_philips_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="92">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_repsol_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_repsol_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_repsol_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_repsol_skin_00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="93">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_lights_front.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_rothmans_r5t_lights_front.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_rimblur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_rothmans_r5t_rimblur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\r5t_wheel.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_rothmans_r5t_wheel.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\skin_00.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\liveries\r5_turbo_rothmans_skin_00.dds" />
+	</CONDITION>
+	<CONDITION TIRE="1">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="2">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="3">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="4">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="5">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="6">
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\renault_5_turbo_cup\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="1">
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_dirt.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="2">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_snow_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_snow.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_snow_droplets.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="3">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_mud_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_mud.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_mud_droplets.dds" />
+	</CONDITION>
+
+</REPLACEMENT_SYSTEM>

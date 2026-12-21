@@ -85,7 +85,7 @@
         <prop name="Shadow Offset Forward" data="0" />
         <prop name="Shadow Texture" data="Renault_Clio_Cup_V_ambsh.dds" />
         <prop name="Grid Grouping" data="28" />
-        <prop name="Vehicle Class" data="Clio Cup V" />
+        <prop name="Vehicle Class" data="Clio Cup" />
         <prop name="Vehicle Group" data="GT" />
         <prop name="Vehicle Shape" data="GT" />
         <prop name="Engine Placement" data="Front" />

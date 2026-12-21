@@ -47,6 +47,10 @@
         <prop name="GrassParticlesOverride" type="String" />
         <prop name="LeafParticlesOverride" type="String" />
         <prop name="Uses Reflection Flag" type="Bool" />
+		<prop name="TrackTempMediumTyre" type="F32" />
+		<prop name="TrackTempHardTyre" type="F32" />
+		<prop name="AIAggroSlipScalar" type="F32" />
+		<prop name="AIAggroOddsScalar" type="F32" />
 		<prop name="AIScalarForFuelLaptimeLoss" type="F32" />
 		<prop name="MaxPuddleDepthDriven" type="F32" />
 		<prop name="MaxPuddleDepthRoad" type="F32" />
@@ -151,11 +155,15 @@
         <prop name="GrassParticlesOverride" data="" />
         <prop name="LeafParticlesOverride" data="" />
         <prop name="Uses Reflection Flag" data="true" />
+		<prop name="TrackTempMediumTyre" data="36.0" />
+		<prop name="TrackTempHardTyre" data="48.0" />
+		<prop name="AIAggroSlipScalar" data="1.0" />
+		<prop name="AIAggroOddsScalar" data="1.0" />
 		<prop name="AIScalarForFuelLaptimeLoss" data="1.0" />
 		<prop name="MaxPuddleDepthDriven" data="0.03" />
 		<prop name="MaxPuddleDepthRoad" data="0.04" />
 		<prop name="MaxPuddleDepthOffroad" data="0.20" />
-        <prop name="GripBase" data="0.945" />
+        <prop name="GripBase" data="0.958" />
         <prop name="GripRange" data="0.062" />
         <prop name="Track_Location" data="Interlagos" />
         <prop name="Track_Variation" data="Interlagos_Historic_Outer" />
@@ -166,7 +174,7 @@
 		<prop name="ScalarAISlowCarDistanceAhead" data="1.0" />
 		<prop name="ScalarAISteerScalarCornerCut" data="1.0" />
 		<prop name="ScalarAIPassComplexityCutoffMaxAggression" data="1.25" />
-		<prop name="ScalarAIPassComplexityCutoffMinAggression" data="1.5" />
+		<prop name="ScalarAIPassComplexityCutoffMinAggression" data="1.2" />
 		<prop name="ScalarAITTCStraightOvertakeDist" data="1.0" />
         <prop name="ScalarAITTCStraightOvertakeTime" data="1.0" />
         <prop name="AIOvertakeInsideEnabled" data="true" />

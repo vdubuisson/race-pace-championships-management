@@ -45,6 +45,11 @@
         <prop name="GrassParticlesOverride" type="String" />
         <prop name="LeafParticlesOverride" type="String" />
         <prop name="Uses Reflection Flag" type="Bool" />
+		<prop name="TrackTempMediumTyre" type="F32" />
+		<prop name="TrackTempHardTyre" type="F32" />
+		<prop name="Track Surface Grip" type="U32" />
+		<prop name="Track Surface Abrasiveness" type="U32" />
+        <prop name="TyreWearScalar" type="F32" />
 		<prop name="MaxPuddleDepthDriven" type="F32" />
 		<prop name="MaxPuddleDepthRoad" type="F32" />
 		<prop name="MaxPuddleDepthOffroad" type="F32" />
@@ -147,11 +152,16 @@
         <prop name="GrassParticlesOverride" data="" />
         <prop name="LeafParticlesOverride" data="" />
         <prop name="Uses Reflection Flag" data="true" />
+		<prop name="TrackTempMediumTyre" data="36.0" />
+		<prop name="TrackTempHardTyre" data="48.0" />
+		<prop name="Track Surface Grip" data="2" />
+		<prop name="Track Surface Abrasiveness" data="1" />
+        <prop name="TyreWearScalar" data="0.80" />
 		<prop name="MaxPuddleDepthDriven" data="0.03" />
 		<prop name="MaxPuddleDepthRoad" data="0.04" />
 		<prop name="MaxPuddleDepthOffroad" data="0.20" />
-        <prop name="GripBase" data="0.934" />
-        <prop name="GripRange" data="0.02" />
+        <prop name="GripBase" data="0.952" />
+        <prop name="GripRange" data="0.018" />
         <prop name="Track_Location" data="Speedland" />
         <prop name="Track_Variation" data="Speedland3" />
         <prop name="AI Grip" data="1.0" />

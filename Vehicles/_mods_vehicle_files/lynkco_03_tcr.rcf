@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<REPLACEMENT_SYSTEM>
+
+	<CONFIG>
+		<ALLOWUSEROVERRIDES VALUE="1" />
+		<USEROVERRIDESFILE VALUE="Vehicles\Textures\CustomLiveries\Overrides\lynkco_03_tcr\lynkco_03_tcr.xml" />
+	</CONFIG>
+
+	<BASELIVERIES>
+		<BASELIVERY NAME="Default">
+			<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="Matte">
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_body" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_body_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intparts" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intparts_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_lights" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_lights_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="Chrome">
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_body" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_body_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intparts" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intparts_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_lights" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_lights_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="GreenMetallic">
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_body" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_body_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intparts" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intparts_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_lights" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_lights_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="RedMetallic">
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_body" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_body_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intparts" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intparts_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_lights" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_lights_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="BlueMetallic">
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_body" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_body_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intparts" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intparts_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_lights" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_lights_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="SilverMetallic">
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_body" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_body_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_exhaust_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intmetal_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_intparts" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_intparts_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_lights" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_lights_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar" NEWMATERIAL="vehicles\lynkco_03_tcr\lynk_rollbar_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+	</BASELIVERIES>
+
+	<INPUTS>
+		<INPUT NAME="LIVERY" OPTIONS="7" />
+		<INPUT NAME="TIRE" OPTIONS="6" />
+		<INPUT NAME="DIRTTYPE" OPTIONS="3" />
+	</INPUTS>
+
+	<NAMES INPUT ="LIVERY">
+		<NAME LIVERY="51" NAME="2023 #1 Shell Teamwork Lynk &amp; Co Motorsport" />
+		<NAME LIVERY="52" NAME="2023 #12 Shell Teamwork Lynk &amp; Co Motorsport" />
+		<NAME LIVERY="53" NAME="2023 #36 Shell Teamwork Lynk &amp; Co Motorsport" />
+		<NAME LIVERY="54" NAME="2023 #92 Shell Teamwork Lynk &amp; Co Motorsport" />
+		<NAME LIVERY="55" NAME="78_orange_co" />
+		<NAME LIVERY="56" NAME="Cyan Racing" />
+		<NAME LIVERY="57" NAME="98_lync_base" />
+	</NAMES>
+
+	<NAMES INPUT ="TIRE">
+		<NAME TIRE="1" NAME="Soft" />
+		<NAME TIRE="2" NAME="Medium" />
+		<NAME TIRE="3" NAME="Hard" />
+		<NAME TIRE="4" NAME="Intermediate" />
+		<NAME TIRE="5" NAME="Wet" />
+		<NAME TIRE="6" NAME="Extreme" />
+	</NAMES>
+
+	<NAMES INPUT ="DIRTTYPE">
+		<NAME DIRTTYPE="1" NAME="Dirt" />
+		<NAME DIRTTYPE="2" NAME="Snow" />
+		<NAME DIRTTYPE="3" NAME="Mud" />
+	</NAMES>
+
+	<CONDITION LIVERY="51">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\aero.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__1_shell_teamwork_lynk___co_motorsport_aero.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\banner.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__1_shell_teamwork_lynk___co_motorsport_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__1_shell_teamwork_lynk___co_motorsport_body.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\plastic.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__1_shell_teamwork_lynk___co_motorsport_plastic.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\w_num.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__1_shell_teamwork_lynk___co_motorsport_w_num.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\maps_plastic_026_090.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__1_shell_teamwork_lynk___co_motorsport_maps_plastic_026_090.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="52">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\aero.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__12_shell_teamwork_lynk___co_motorsport_aero.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\banner.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__12_shell_teamwork_lynk___co_motorsport_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__12_shell_teamwork_lynk___co_motorsport_body.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\plastic.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__12_shell_teamwork_lynk___co_motorsport_plastic.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\w_num.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__12_shell_teamwork_lynk___co_motorsport_w_num.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\maps_plastic_026_090.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__12_shell_teamwork_lynk___co_motorsport_maps_plastic_026_090.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="53">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\aero.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__36_shell_teamwork_lynk___co_motorsport_aero.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\banner.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__36_shell_teamwork_lynk___co_motorsport_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__36_shell_teamwork_lynk___co_motorsport_body.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\plastic.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__36_shell_teamwork_lynk___co_motorsport_plastic.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\w_num.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__36_shell_teamwork_lynk___co_motorsport_w_num.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\maps_plastic_026_090.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__36_shell_teamwork_lynk___co_motorsport_maps_plastic_026_090.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="54">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\aero.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__92_shell_teamwork_lynk___co_motorsport_aero.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\banner.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__92_shell_teamwork_lynk___co_motorsport_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__92_shell_teamwork_lynk___co_motorsport_body.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\w_num.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\2023__92_shell_teamwork_lynk___co_motorsport_w_num.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="55">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\banner.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\78_orange_co_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\78_orange_co_body.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\w_num.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\78_orange_co_w_num.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="56">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\aero.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\97_cyan_racing_aero.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\banner.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\97_cyan_racing_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\97_cyan_racing_body.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\w_num.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\97_cyan_racing_w_num.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="57">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\banner.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\98_lync_base_banner.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\body.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\98_lync_base_body.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\w_num.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\liveries\98_lync_base_w_num.dds" />
+	</CONDITION>
+	<CONDITION TIRE="1">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="2">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="3">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="4">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="5">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="6">
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\lynkco_03_tcr\wheel_b_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="1">
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_dirt.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="2">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_snow_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_snow.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_snow_droplets.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="3">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_mud_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_mud.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_mud_droplets.dds" />
+	</CONDITION>
+
+</REPLACEMENT_SYSTEM>

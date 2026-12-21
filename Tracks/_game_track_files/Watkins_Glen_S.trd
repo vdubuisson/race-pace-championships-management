@@ -47,6 +47,11 @@
         <prop name="GrassParticlesOverride" type="String" />
         <prop name="LeafParticlesOverride" type="String" />
         <prop name="Uses Reflection Flag" type="Bool" />
+		<prop name="TrackTempMediumTyre" type="F32" />
+		<prop name="TrackTempHardTyre" type="F32" />
+		<prop name="Track Surface Grip" type="U32" />
+		<prop name="Track Surface Abrasiveness" type="U32" />
+        <prop name="TyreWearScalar" type="F32" />
 		<prop name="AIPitStopEstimationTimeScalar" type="F32" />
 		<prop name="AIScalarForFuelLaptimeLoss" type="F32" />
 		<prop name="MaxPuddleDepthDriven" type="F32" />
@@ -114,6 +119,7 @@
 		<prop name="AIDisableCorridorsReductionAgainstLapped" type="Bool" />
 		<prop name="AIDisableCorridorsReductionAgainstHuman" type="Bool" />	
         <prop name="DirtParticlesOverride" type="String" />
+        <prop name="FogMaxDistanceScalar" type="F32" />
     </class>
     <data class="TrackDetails" id="">
         <prop name="Name" data="Watkins_Glen_S" />
@@ -159,13 +165,18 @@
         <prop name="GrassParticlesOverride" data="" />
         <prop name="LeafParticlesOverride" data="" />
         <prop name="Uses Reflection Flag" data="true" />
+		<prop name="TrackTempMediumTyre" data="36.0" />
+		<prop name="TrackTempHardTyre" data="48.0" />
+		<prop name="Track Surface Grip" data="3" />
+		<prop name="Track Surface Abrasiveness" data="2" />
+        <prop name="TyreWearScalar" data="0.90" />
 		<prop name="AIPitStopEstimationTimeScalar" data="0.9" />
 		<prop name="AIScalarForFuelLaptimeLoss" data="0.8" />
 		<prop name="MaxPuddleDepthDriven" data="0.03" />
 		<prop name="MaxPuddleDepthRoad" data="0.04" />
 		<prop name="MaxPuddleDepthOffroad" data="0.20" />
-        <prop name="GripBase" data="0.950" />
-        <prop name="GripRange" data="0.0625" />			
+        <prop name="GripBase" data="0.960" />
+        <prop name="GripRange" data="0.060" />			
         <prop name="Track_Location" data="Watkins_Glen" />
         <prop name="Track_Variation" data="Watkins_Glen_S" />
         <prop name="AI Grip" data="1.0" />
@@ -209,8 +220,8 @@
         <prop name="Number Of Turns" data="7" />
         <prop name="Track_Rotation_Offset" data="0.0" />
         <prop name="Race_Date_Year" data="2021" />
-        <prop name="Race_Date_Month" data="10" />
-        <prop name="Race_Date_Day" data="1" />
+        <prop name="Race_Date_Month" data="7" />
+        <prop name="Race_Date_Day" data="5" />
         <prop name="Track_Climate" data="north_usa" />
         <prop name="StaticEnvMapLocation" data="134.511; 54.805; 151.356; 1.0" />
         <prop name="StaticConvolveEnvMapLocation" data="134.511; 54.805; 151.356; 1.0" />
@@ -226,5 +237,6 @@
 		<prop name="AIDisableCorridorsReductionAgainstLapped" data="true" />
 		<prop name="AIDisableCorridorsReductionAgainstHuman" data="true" />	
         <prop name="DirtParticlesOverride" data="LightBrown" />
+        <prop name="FogMaxDistanceScalar" data="1.27" />	
     </data>
 </Reflection>

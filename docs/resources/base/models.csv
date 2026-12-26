@@ -1,18 +1,18 @@
 class,name,year,folder_name
-2016 IndyCar Series,Dallara DW12 Chevrolet,2016,tx12_dw12_c_2016
-2016 IndyCar Series,Dallara DW12 Honda,2016,tx12_dw12_h_2016
 620R,Caterham Seven 620 R Racing,2015,caterham_620r_racing
-80s Supercars,Ferrari F40,1987,e80_ferrari_f40
-80s Supercars,Porsche 959 S,1987,e80_porsche_959s
-90s Supercars,Jaguar XJ220S,1994,n90_jaguar_xj220s
-90s Supercars,McLaren F1,1992,n90_mclaren_f1
+80' supercars,Ferrari F40,1987,fer_f40
+80' supercars,Porsche 959 S,1987,por_959s
+80' supercars TD,Ferrari F40 Track Days,1987,ferxf40
+80' supercars TD,Porsche 959S Track Days,1987,porx959s
+90' Supercars,Jaguar XJ220 S,1994,jaguar_xj220s
+90' Supercars,McLaren F1,1992,mclaren_f1
+90' Supercars TD,Jaguar XJ220S Track Days,1994,jaguarxxj220s
+90' Supercars TD,McLaren F1 Track Days,1992,mclarenxf1
+Abarth500Cup,Abarth 500 Cup,2000,abarth_500_cup
+ADAM Cup,Opel Adam Cup,2012,opel_adam_cup
 Alpine,Alpine A110 Cup,2018,alpine_a110_cup
-American Muscle Street,Chevrolet Camaro ZL1,2012,am_chevrolet_camaro_zl1
-American Muscle Street,Ford Mustang GT,2015,am_ford_mustang_gt_2015
 ARC_Cam,ARC Camaro,2019,arc_camaro
 audittscup,Audi TT Cup,2019,audi_tts_racing
-BMW_Road_Cars,BMW1SeriesMCoupe,2011,bmw_1m
-BMW_Road_Cars,BMW 1M StanceWorks Edition,2011,bmw_1m_sw
 Carrera Cup,Porsche 911 GT3 Cup 3.8,2016,porsche_991_gt3
 Carrera Cup,Porsche 911 GT3 Cup 4.0,2016,porsche_991_gt3_2
 Cat620R,Caterham 620R,2019,caterham_620r
@@ -20,9 +20,8 @@ Cat620R,Caterham 620R,2019,caterham_620r
 Cat_Academy,Caterham Academy,2019,caterham_academy
 Cat_Superlight,Caterham Superlight,2019,caterham_superlight
 Cat_Supersport,Caterham Supersport,2019,caterham_supersport
-Clio Cup V,Renault Clio 5 Cup Phase 2,2024,renault_clio_cup_v
+Clio Cup,Renault Clio 5 Cup Phase 2,2024,renault_clio_cup_v
 cliocup,Renault Clio Cup,2014,clio_cup14
-Concept Cars,Honda 2&4 Concept,2015,tx12_honda_2and4
 CopaClassicB,Chevrolet Chevette,1981,chevette
 CopaClassicB,Gol Classic B,2019,gol_classicb
 CopaClassicB,MINI Cooper S 1965 B,1965,mini_coopers_1965b
@@ -37,22 +36,19 @@ CopaFusca,Copa Fusca,2019,fusca_copa
 CopaTruck,Iveco Stralis,2019,ftruck_iveco
 CopaTruck,MAN TGX,2019,ftruck_man
 CopaTruck,Mercedes-Benz Actros,2019,ftruck_merc
-CopaTruck,Volkswagen Constellation,2019,ftruck_vw
 CopaTruck,Vulkan Truck,2019,ftruck_vulkan
+CopaTruck,Volkswagen Constellation,2019,ftruck_vw
 CopaUno,Copa Uno,2019,uno
 DPI,Cadillac DPi-VR,2020,cadillac_dpi-vr
 DTM13,AUDI RS5 DTM,2013,dtm_audi_t5
 DTM13,BMW M3,2013,dtm_bmw_m3r
 DTM13,Mercedes-Benz,2013,dtmmercedes
 Electric Touring Car,BMW 320 TCE (E90),2020,bmw_320te
-Evo Street,Mitsubishi Lancer Evolution IX FQ360,2006,es_mitsubishi_lancer_evo_ix_fq360
-Evo Street,Mitsubishi Lancer Evolution X FQ400,2012,es_mitsubishi_lancer_evo_x_fq400
-Evo Street,Mitsubishi Lancer Evolution VI TME,1999,es_mitsubishi_lancer_evovi_tme
 F-3,Dallara F301,2012,f301
 F-3,Dallara F309,2012,f309
 F-Classic_Gen1,Formula Classic Gen1 Model1,1986,formula_classic_g1m1
 F-Classic_Gen1,Formula Classic Gen1 Model2,1986,formula_classic_g1m2
-F-Classic_Gen1,Lotus Renault 98T,1986,lotus_98t
+F-Classic_Gen1,Formula Classic Gen1 Model3,1986,lotus_98t
 F-Classic_Gen2,Formula Classic Gen2 Model1,1986,formula_classic_g2m1
 F-Classic_Gen2,Formula Classic Gen2 Model2,1986,formula_classic_g2m2
 F-Classic_Gen2,Formula Classic Gen2 Model3,1986,formula_classic_g2m3
@@ -61,11 +57,16 @@ F-Classic_Gen3,Formula Classic Gen3 Model1,1986,formula_classic_g3m1
 F-Classic_Gen3,Formula Classic Gen3 Model2,1986,formula_classic_g3m2
 F-Classic_Gen3,Formula Classic Gen3 Model3,1986,formula_classic_g3m3
 F-Classic_Gen3,Formula Classic Gen3 Model4,1986,formula_classic_g3m4
-F-Classic_Gen3,McLaren Honda MP4/5B,1990,mclaren_mp45b
-F-Classic_Gen4,Formula Classic Gen4 Model1,1991,formula_classic_g4m1
-F-Classic_Gen4,Formula Classic Gen4 Model2,1992,formula_classic_g4m2
-F-Classic_Gen4,Formula Classic Gen4 Model3,1992,formula_classic_g4m3
-F-Classic_Gen4,McLaren Honda MP4/6,1991,mclaren_mp46
+F-Classic_Gen3,McLaren Honda MP4/5,1989,#N/A
+F-Classic_Gen4,Formula Classic Gen4 Model1,1986,formula_classic_g4m1
+F-Classic_Gen4,Formula Classic Gen4 Model2,1986,formula_classic_g4m2
+F-Classic_Gen4,Formula Classic Gen4 Model3,1986,formula_classic_g4m3
+F-Classic_Gen4,Formula Classic Gen4 Model4,1986,#N/A
+F-Classic_Gen4,McLaren Honda MP4/5B,1990,mclaren_mp45b
+F-Classic_Gen5,Formula Classic Gen5 Model1,1991,#N/A
+F-Classic_Gen5,Formula Classic Gen5 Model2,1992,#N/A
+F-Classic_Gen5,Formula Classic Gen5 Model3,1992,#N/A
+F-Classic_Gen5,McLaren Honda MP4/6,1991,mclaren_mp46
 F-Dirt,Formula Dirt,2023,formula_dirt
 F-Hitech_Gen1,Formula HiTech Gen1 Model1,1992,formula_hitech_g1m1
 F-Hitech_Gen1,Formula HiTech Gen1 Model2,1992,formula_hitech_g1m2
@@ -79,16 +80,16 @@ F-Hitech_Gen2,McLaren Cosworth MP4/8,1993,mclaren_mp48
 F-Inter,Formula Inter MG-15,2015,formula_inter
 F-Junior,Formula Junior,1965,formula_junior
 F-Reiza,Formula V8 Gen3,2010,formula_reiza
-F-Retro_Gen1,Brabham BT44,1974,brabham_bt44
-F-Retro_Gen1,Formula Retro V12,1972,formula_retro_v12
-F-Retro_Gen1,Formula Retro V8,1972,formula_retro_v8
-F-Retro_Gen1,Lotus 72E,1972,lotus_72e
+F-Retro_Gen1,Formula Retro Gen1 Model3,1974,brabham_bt44
+F-Retro_Gen1,Formula Retro Gen1 Model2,1972,formula_retro_v12
+F-Retro_Gen1,Formula Retro Gen1 Model1,1972,formula_retro_v8
+F-Retro_Gen1,Formula Retro Gen1 Model4,1972,lotus_72e
 F-Retro_Gen1,McLaren M23,1974,mclaren_m23
-F-Retro_Gen2,Brabham Alfa Romeo BT46B,1979,brabham_bt46
-F-Retro_Gen2,Brabham Cosworth BT49,1979,brabham_bt49
-F-Retro_Gen2,Formula Retro Gen2,1979,formula_retro_g2
-F-Retro_Gen2,Lotus 79,1979,lotus_79
-F-Retro_Gen3,Brabham BMW BT52,1983,brabham_bt52
+F-Retro_Gen2,Formula Retro Gen2 Model3,1979,brabham_bt46
+F-Retro_Gen2,Formula Retro Gen2 Model4,1979,brabham_bt49
+F-Retro_Gen2,Formula Retro Gen2 Model1,1979,formula_retro_g2
+F-Retro_Gen2,Formula Retro Gen2 Model2,1979,lotus_79
+F-Retro_Gen3,Formula Retro Gen3 Model2,1983,brabham_bt52
 F-Retro_Gen3,Formula Retro Gen3 DFY,1983,formula_retro_g3
 F-Retro_Gen3,Formula Retro Gen3 Turbo,1983,formula_retro_g3_te
 F-Retro_Gen3,McLaren Cosworth MP4/1C,1983,mclaren_mp4_1c
@@ -120,33 +121,35 @@ F-V10_Gen1,Formula V10 Gen1,1997,formula_v10_g1
 F-V10_Gen1,McLaren Mercedes MP4/12,1997,mclaren_mp4_12
 F-V10_Gen2,Formula V10 Gen2 (B),2002,formula_v10_g2_b
 F-V10_Gen2,Formula V10 Gen2 (M),2002,formula_v10_g2_m
-F-V10_Gen3,Formula V10 Gen3 (B),2006,formula_v10_g3_b
-F-V10_Gen3,Formula V10 Gen3 (M),2006,formula_v10_g3_m
-F-V10_Gen3,Renault R25,2006,renault_r25
-F-V8_Gen1,Formula V8 Gen1 (B),2006,formula_v8_g1_b
-F-V8_Gen1,Formula V8 Gen1 (M),2006,formula_v8_g1_m
-F-V8_Gen1,Renault R26,2006,renault_r26
-F-V8_Gen2,Formula V8 Gen2,2008,formula_v8_g2
-F-V8_Gen2,Renault R28,2008,renault_r28
+F-V10_Gen2,McLaren MP4/16,2001,#N/A
+F-V10_Gen3,Formula V10 Gen3 Model1 (M),2006,formula_v10_g3_m
+F-V10_Gen3,Formula V10 Gen3 Model1 (B),2006,formula_v10_g3_b
+F-V10_Gen3,McLaren MP4/20,2006,#N/A
+F-V10_Gen3,Formula V10 Gen3 Model2,2006,renault_r25
+F-V8_Gen1,Formula V8 Gen1 Model1 (M),2006,formula_v8_g1_m
+F-V8_Gen1,Formula V8 Gen1 Model1 (B),2006,formula_v8_g1_b
+F-V8_Gen1,Formula V8 Gen1 Model2,2006,renault_r26
+F-V8_Gen2,Formula V8 Gen2 Model1,2008,formula_v8_g2
+F-V8_Gen2,McLaren MP4/23,2008,#N/A
+F-V8_Gen2,Formula V8 Gen2 Model2,2008,renault_r28
 F-Vee,Formula Vee Gen1,2019,formula_vee
 F-Vee,Formula Vee Gen1 + Fin,2019,formula_vee_fin
 F-Vee_Gen2,Formula Vee Gen2,2025,formula_vee_gen2
 F-Vintage_Gen1,Formula Vintage Gen1 Model1,1967,formula_vintage_g1m1
 F-Vintage_Gen1,Formula Vintage Gen1 Model2,1964,formula_vintage_g1m2
-F-Vintage_Gen2,Brabham BT26A,1970,brabham_bt26
+F-Vintage_Gen2,Formula Vintage Gen2 Model4,1970,brabham_bt26
 F-Vintage_Gen2,Formula Vintage Gen2 Model1,1964,formula_vintage_g2m1
 F-Vintage_Gen2,Formula Vintage Gen2 Model2,1964,formula_vintage_g2m2
-F-Vintage_Gen2,Lotus 49C,1970,lotus_49c
+F-Vintage_Gen2,Formula Vintage Gen2 Model3,1970,lotus_49c
 F-Vintage_Gen2,Brabham BT26 High Downforce,1969,brabham_bt26
 F-Vintage_Gen2,Ferrari 312 High Downforce,1969,ferrari_312
 F-Vintage_Gen2,Lotus 49B High Downforce,1969,lotus_49c
 F2000,Skip Barber Formula 2000 (Regional),2008,skip_barber_f2000
-F355 Challenge,Ferrari F355 Challenge,2001,tx12_ferrari_f355_challenge
+f355 series,Ferrari F355 Challenge,2001,f355_challenge
 f488 series,Ferrari 488 Challenge (EU),2017,fer488_cha
 FE-G1,Formula Edge Model1,1995,formula_edge_g1m1
 FE-G1,Formula Edge Model2,1995,formula_edge_g1m2
 FE-G1,Formula Edge Model3,1995,formula_edge_g1m3
-Ferrari_80s,Ferrari 288 GTO,1984,ferrari_288_gto
 FIAGT1,FIA-GT1 Aston Martin DBR9,2009,aston_mar_dbr9
 FIAGT1,FIA-GT1 Chevrolet Corvette C6.R GT1,2010,chevro_c6r_gt1
 FIAGT1,FIA-GT1 Matech Ford GT GT1,2010,ford_gt_gt1
@@ -159,30 +162,32 @@ FIAGT1_11,FIA-GT1 Matech Ford GT GT1,2010,ford_gt_gt111
 FIAGT1_11,FIA-GT1 Lamborghini Murcielago R-SV GT1,2010,lambo_murc_gt111
 FIAGT1_11,FIA-GT1 Nissan GT-R GT1,2010,nissan_gtr_gt111
 forc,USF Pro 2000,2021,forc
-Ford_Bronco,Ford Bronco Brocky,1969,ford_bronco_rtr
-Ford_Offroad_RTR,Ford F-150 RTR Ultimate Funhaver,2016,ford_f150_funhaver
+FordRS,Ford Escort RS1600 (Racing),1971,ford_esc_mk1rs
+FordRS,Porsche 911 Carrera RSR 73,1973,porsche_911_rsr_73
+FordRS,Nissan Fairlady 240ZG GTS-II,1973,nissan_fairladyz_gts
+FordRS,Porsche 914/6 GT,1970,porsche_914
 Formula E,Formula E Season 7 Gen2,2021,formula_e_2019
-Formula Renault 3.5,Formula Renault 3.5,2015,fr35_formula_renault_35
-Formula X,Formula X,2018,tx12_formula_x
+Formula Renault,Formula Renault 3.5,2015,formula_renault35
 G40Cup,Ginetta G40 Cup,2017,ginetta_g40_cup
 G55Supercup,Ginetta G55 GT4 Supercup,2017,ginetta_g55_gt4
 GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,2024,toyota_gr_yaris_todos
 Gr5,Ferrari 512 BB LM Gr5,1978,fer512bblmx
+Gr5,Porsche 935/78,1978,por_935_78gr5
+Gr5,Porsche 935/78-81,1978,por_935_78_81
 Gr5,Porsche 908/03 Spyder,1971,porsche90803
-Group 5 Legends,BMW 320 Turbo Group 5,1978,g5_bmw_320_turbo
-Group 5 Legends,Ford Zakspeed Capri Group 5,1980,g5_ford_zakspeed_capri
-Group 5 Legends,Porsche 935/78 Moby Dick,1978,g5_porsche_935_78
-Group 5 Legends,Nissan Skyline R30 Super Silhouette,1982,g5n_nissan_skyline_r30
-Group 5 Legends,Porsche 935/77,1977,g5p_porsche_935_77
-Group 5 Legends,Porsche 935/80,1979,g5p_porsche_935_80
-Group 5 Legends,Porsche 935/78-81,1981,g5p_porsche_935_81
+Gr5,BMW 320 Turbo Gr5,1978,bmw_320_gr5
+Gr5,Zakspeed Ford Capri Group 5,1980,ford_cap_gr5
+Gr5,Datsun 280ZX IMSA GTX,1981,nis_280zx_gr5
+Gr5,Nissan Skyline Super Silhouette,1982,nis_kdr30_gr5
+Gr5,Porsche 935/77,1977,por935_77
+Gr5,Porsche 935/80,1979,por935_80
 Group A,Audi V8 quattro DTM,1991,audi_v8_dtm
 Group A,BMW M3 Sport Evo Group A,1991,bmw_m3_e30_a
 Group A,Mercedes-Benz 190E 2.5-16 Evo II DTM,1991,mercedes_evo2_dtm
 Group A,Alfa Romeo 155 Ti V6 DTM,1995,alfa_romeo_155_dtm
-Group A Legends,Ford Sierra RS500 Cosworth Group A,1988,tx12_ford_sierra_rs500a
-Group A Legends,Nissan Skyline GT-R Group A,1991,tx12_nissan_skyline_bnr32_groupa
 Group A mod,DTM Omega Evo,1991,dtm_omega_evo
+Group A mod,Ford Sierra Cosworth RS500 Group A,1988,ford_sierrars500a
+Group A mod,Nissan Skyline GT-R (BNR32) Group A,1991,nissan_skyline_bnr32_groupa
 Group B,Audi Sport quattro S1,1986,audi_sport_quattros1
 Group B,Ford RS200 Evolution Group B,1986,fordrs200
 Group B,Renault 5 Maxi Turbo,1984,renault5_maxi_turbo
@@ -193,10 +198,8 @@ Group C,Sauber Mercedes C9,1989,sauber_c9
 Group C,Jaguar XJR-9,1988,jag_xjr9
 Group C,Mazda 787b,1991,mazda_787b
 Group C,Nissan GTP ZX-Turbo,1988,nis_gtp_zxt
-GT 70,Datsun 240ZG GTS-II,1973,gt70_datsun_240z_gts
-GT 70,Ferrari 365 GTB/4 Competizione,1971,gt70_ferrari_365gtb4
-GT 70,Jaguar E-Type V12 Group 44,1974,gt70_jaguar_etype_g44
-GT 70,Porsche 911 Carrera RSR 2.8,1973,gt70_porsche_911_rsr_73
+Group6,Porsche 936 Spyder,1977,porsche_936s
+Group6,Renault_Alpine A442B,1978,renault_alpine_442
 GT1,McLaren F1 GTR,2019,mclaren_f1_gtr
 GT1,Mercedes-Benz CLK LM,1998,mercedes_clk-lm
 GT1,Nissan R390 GT1,1998,nissan_r390_gt1
@@ -213,9 +216,6 @@ GT1_05,Lister Storm GTM,2005,lister_storm_gtm
 GT1_05,Maserati MC12 GT1,2005,maserati_mc12_gt1
 GT1_05,Milano GT55,2005,milano_gt55
 GT1_05,Saleen S7-R GT1,2005,saleen_s7r_gt1
-GT1SportsClub,Porsche 918 Spyder Weissach Racing,2015,porsche_918_racing
-GT1SportsClub,Aston Martin Vulcan AMR PRO,2016,aston_martin_vulcan
-GT1SportsClub,Lamborghini Aventador LP770-4 SVJ,2018,lamborghini_aventador_svj
 GT1SportsClub,Lamborghini Essenza SCV12,2022,lamborghini_scv12
 GT1SportsClub,Porsche 935,2019,porsche_935_2019
 GT2_05,Milano GT36,2005,milano_gt36
@@ -229,7 +229,6 @@ GT3,McLaren 720S GT3,2017,mclaren_720s_gt3
 GT3,Mercedes-AMG GT3,2015,mercedes_amg_gt3
 GT3,Nissan GT-R Nismo GT3,2016,nissan_gt-r_gt3
 GT3,Porsche 911 GT3 R,2016,porsche_991_gt3r
-GT3,Ferrari 488 GT3,2016,tx12_ferrari_488_gt3
 GT3_Gen0,Mercedes-AMG GT3,2015,amg_gt3
 GT3_Gen0,Cadillac ATS-V.R GT3,2016,cad_ats
 GT3_Gen0,Chevrolet Corvette C7.R,2016,corvette_c7r
@@ -252,6 +251,8 @@ GT3_Gen2,Lamborghini Huracan GT3 EVO2,2016,lamborghini_huracan_gt3_evo2
 GT3_Gen2,McLaren 720S GT3 Evo,2023,mclaren_720s_gt3_evo
 GT3_Gen2,Mercedes-AMG GT3 Evo,2015,mercedes_amg_gt3_evo
 GT3_Gen2,Porsche 992 GT3 R,2023,porsche_992_gt3r
+GT3_Gen2,Ferrari 296 GT3,2023,ferrari_296_gt3_cf
+GT3_Gen2,Ford Mustang GT3,2024,ford_mustang_gt3_trr2
 GT3_Gen2,Lexus RC-F GT3,2016,lex_rcf_gt3
 GT3_LMS_MP412CP,Mercedes-Benz SLS AMG GT3,2012,mb_sls_gt3
 GT3_LMS_MP412CP,Renault Sport R.S. 01 GT3,2016,renaultrs01gt3x
@@ -269,7 +270,6 @@ GT4,McLaren 570S GT4,2017,mclaren_570s_gt4
 GT4,Mercedes-AMG GT4,2015,mercedes_amg_gt4
 GT4,Porsche Cayman GT4 Clubsport MR,2016,porsche_cayman_gt4cs
 GT4,Mazda MX5 NE GT4,2027,mazda_mx5_ne_gt4
-GT4,Nissan Z GT4,2021,nissan_z_proto_racing
 GT4 mod,KTM X-Bow GT4,2016,ktmxbgt4
 GT5,Ginetta G40,2017,ginetta_g40
 GT5,Puma P052,2012,puma_p052
@@ -281,6 +281,7 @@ GT997RSR,Lamborghini Gallardo LP560 GT3,2010,lamborghini_gallardo_gt3
 GT997RSR,Falken Porsche 911 GT3 RSR,2009,porsche_997gt3rsr
 GTClassic_4,BMW 3.0 CSL Gr. 4,1975,bmw_csl_gr4
 GTClassic_4,Ford Capri RS3100 Gr.4,1974,ford_capri_rs3100
+GTCupN,Porsche 911 GT3 Cup,2016,#N/A
 GTE,Aston Martin Vantage GTE,2020,aston_martin_vantage_gte
 GTE,BMW M8 GTE,2019,bmw_m8_gte
 GTE,Chevrolet Corvette C8.R,2020,corvette_c8r
@@ -307,14 +308,10 @@ Hypercars,Brabham BT62,2018,brabham_bt62
 Hypercars,Lamborghini Revuelto,2024,lamborghini_revuelto
 Hypercars,Lamborghini Veneno Roadster,2014,lamborghini_veneno
 Hypercars,McLaren Senna,2018,mclaren_senna
-Hypercars,Ferrari 488 Pista,2018,ferrari_488_pista
 Hypercars,Ferrari LaFerrari,2015,ferrari_laferrari
 Hypercars,McLarenP1,2014,mclaren_p1
 Hypercars,Porsche 918 Spyder Weissach,2015,porsche_918
 iconic,Porsche 919 Hybrid Evo,2018,porsche_919_evo
-IMSA Legends,Audi 90 quattro IMSA GTO,1989,imsa_audi_90_imsa_gto
-IMSA Legends,Ford Mustang Cobra Trans-Am,1997,imsa_ford_mustang_cobra_transam
-IMSA Legends,Nissan 300ZX Turbo IMSA GTS,1994,imsa_nissan_300zx_imsa
 InitD,Initial D - Mitsubishi Lancer Evolution VI T.M.E.,1999,lancer_evovitme
 InitD,Initial D - Mazda RX-7 (FD3S),1994,mazda_rx7_94
 InitD,Initial D - Mazda RX-7 Turbo (FC3S),1988,mazda_rx7_turbo_fcid
@@ -331,6 +328,7 @@ JGTC500,Nissan 300ZX Turbo LM JGTC,1994,nissan_300zx_lm_jgtc
 JGTC500,Nissan Skyline GT-R (BNR32) JGTC,1991,nissan_skyline_bnr32_jgtc
 JGTC500,Porsche 962C JGTC,1987,porsche_962c_jgtc
 JGTC500,Toyota Supra GT500,1994,toyota_supra_1994_racing
+Kart1,Kart physics test,2016,#N/A
 Kart125cc,Kart 2-Stroke 125cc Direct,2016,kart_01
 Kartcross,Kart Cross,2016,rally_kart
 KartGX390,Kart 4-Stroke Race,2016,kart_gx390
@@ -339,42 +337,19 @@ KartShifter,Kart 2-Stroke 125cc Shifter,2016,kart_shifter
 LancerCup,Mitsubishi Lancer R,2017,mitsubishi_lancerr
 LancerCup,Mitsubishi Lancer RS,2017,mitsubishi_lancerrs
 LancerCup,Mitsubishi GTO 97,2000,mitsubishi_gto_97
-Le Mans '02,Audi R8 LMP900,2002,tx12_audi_r8_lmp900
-Le Mans '03,Audi R8 LMP900,2002,tx12_audi_r8_lmp900_champion03
-Le Mans '03,Bentley Speed 8,2003,tx12_bentley_speed_8
-Le Mans '14,Audi R18 e-tron quattro,2014,tx12_audi_r18_etron
-Le Mans '14,Toyota TS040 Hybrid,2014,tx12_toyota_ts040_14
-Le Mans '16,Audi R18 Le Mans,2016,tx12_audi_r18_lm2016
-Le Mans '16,Porsche 919 Hybrid,2016,tx12_porsche_919
-Le Mans '16,Toyota TS050 Hybrid,2016,tx12_toyota_ts050_16
-Le Mans '59,Aston Martin DBR1,1959,lm59_aston_martin_dbr1_1959
-Le Mans '59,Ferrari 250 TR,1959,lm59_ferrari_250_tr
-Le Mans '67,Ferrari 330 P4,1967,ferrari_330_p4
-Le Mans '67,Ford MkIV,1967,ford_gt40_mkiv
-Le Mans '70,Ferrari 512 S,1970,lm71_ferrari_512s_cl
-Le Mans '70,Porsche 917K,1970,lm71_porsche_917k_entry1970
-Le Mans '70,Porsche 917LH,1970,lm71_porsche_917lh_entry1970
-Le Mans '71,Ferrari 512 M,1971,lm71_ferrari_512m
-Le Mans '71,Porsche 917K,1971,lm71_porsche_917k_entry1971
-Le Mans '71,Porsche 917LH,1971,lm71_porsche_917lh_entry1971
-Le Mans '78,Porsche 936,1977,lm78_porsche_936
-Le Mans '78,Renault Alpine A442B,1978,lm78_renault_alpine_a442b
-Le Mans '89,Jaguar XJR-9 LM,1988,tx12_jaguar_xjr9_lm
-Le Mans '89,Nissan R89C LM,1989,tx12_nissan_r89c_lm
-Le Mans '89,Porsche 962C LH,1988,tx12_porsche_962c_lh
-Le Mans '89,Sauber Mercedes C9 LM,1989,tx12_sauber_c9_lm
-Le Mans '99,BMW V12 LMR,1999,tx12_bmw_v12_lmr
-Le Mans '99,Toyota GT-One,1999,tx12_toyota_gt-one
 Legends,LEGENDS_FORD_34_COUPE,1934,legends_ford_34_coupe
 Legends,37_CHEVY_LEGEND_SEDAN,1937,legend_sedan
-LES_2025,Ligier JS P4,2022,ligier_js_p4
 LES_2025,Ligier JS2 R,2023,ligier_js2r
+LES_2025,Ligier JS P4,2022,ligier_js_p4
 LMDh,Alpine A424,2024,alpine_a424
 LMDh,Aston Martin Valkyrie Hypercar,2025,aston_martin_valkyrie_lmh
 LMDh,BMW M Hybrid V8,2023,bmw_m_hybrid_v8
 LMDh,Cadillac V-Series.R,2023,cadillac_v-series_r
 LMDh,Lamborghini SC63,2024,lamborghini_sc63
 LMDh,Porsche 963,2023,porsche_963_gtp
+LMP1 2016,Audi R18 2016,2016,audi_r18lm2016
+LMP1 2016,Porsche 919 Hybrid,2016,porsche919
+LMP1 2016,Toyota TS050 Hybrid,2016,toyotats050_16
 LMP1_05,Audi R8 LMP1,2005,audi_r8_lmp
 LMP1_05,Courage C60 Hybrid,2005,courage_c60
 LMP1_05,Dallara SP1,2005,dallara_sp1
@@ -389,16 +364,18 @@ LMP2_Gen1,Ligier JS P217,2024,ligier_js_p217
 LMP2_Gen1,Oreca 07,2023,oreca_07
 LMP3_Gen1,Ligier LMP3,2016,ligier_jsp3
 LMP3_Gen2,Ligier JSP320,2023,ligier_p320_p3
+LMSeries,Audi R8 (LMP900),2002,audi_r8lmp900
+LMSeries,Bentley Speed 8,2003,bentley_speed8
+LMSeries,BMW V12 LMR,1999,bmw_lmr
+LMSeries,Ferrari 333 SP,1996,ferrari333sp
+LMSeries,Toyota GT-One (1999),1999,toy_gt-one99
 Lotus Cup,Lotus Exige V6 Cup,2018,lotus_exige_430_racing
-Mazda_MX5,Mazda_MX5,2008,mazda_mx5_cup
 MD_LeMans,Ferrari 512 BB LM LeMans,1978,fer512bblmxlm
+MD_LeMans,Porsche 935/78,1978,por_935_78md
 MeganeTrophyV6,RenaultMeganeTrophyV6,2009,megane_trophy2
-Millennium Supercars,Ferrari Enzo,2003,ms_ferrari_enzo
-Millennium Supercars,Porsche Carrera GT,2004,ms_porsche_carrera_gt
 MiniChallenge,MINI Cooper JCW,2020,mini_cooper
 Montana,Copa Montana,2017,montana
-NASCAR 2016,Ford Fusion NASCAR,2016,ffn16_ford_fusion_nascar
-Octavia Cup,Skoda Octavia Cup 2008 2008,2008,skoda_octavia_cup_2008
+Octavia Cup,Skoda Octavia Cup 2008,2008,skoda_octavia_cup_2008
 Octavia Cup,Skoda Octavia Cup,2018,skoda_octavia_cup_2018
 OldStock,Chevrolet Opala Old Stock Race,1981,opala_oldstock
 Opala79,Chevrolet Opala Stock Cars 1979,1979,opala_79
@@ -416,24 +393,19 @@ P1Gen2,MetalMoro AJR Gen2 Nissan,2023,metalmoro_ajr_gen2_nissan
 P1Gen2,Sigma P1 G5,2020,sigma_p1_g5
 P2,MetalMoro MRX Duratec Turbo P2,2019,metalmoro_mrx_sharkfin
 P2,Sigma P1,2020,sigma_p1
-P3,MetalMoro MRX Duratec Turbo P3,2019,metalmoro_mrx_p3
 P3,MetalMoro MRX Honda P3,2019,metalmoro_mrx_honda
+P3,MetalMoro MRX Duratec Turbo P3,2019,metalmoro_mrx_p3
 P3,Roco 001,2019,roco
 P4,MCR S2000,2012,mcr2000
 P4,MetalMoro MRX Duratec P4,2019,metalmoro_mrx
 PaganiX,Pagani Zonda Cinque Roadster,2011,pagzocinque
 Porsche Carrera Cup mod,Porsche 911 GT3 Cup (992),2021,porsche_992_cup
 Procar,BMW M1 Procar,1981,bmw_m1_procar
-Radical SR,Radical SR3 RS,2011,tx12_radical_sr3
-Radical SR,Radical SR8 RX,2011,tx12_radical_sr8
+R5 Turbo Cup,Renault 5 Turbo Europa Cup,1981,renault_5_turbo_cup
 Rally GT,Mazda MX5 NE Rally,2027,mazda_mx5_ne_rallygt
 rb86,Toyota GT-86 Rocket Bunny,2015,toyota_gt86rb
+Road G,Ford_Mustang_Fastback66,1966,fastback66
 Road G,Toyota GT-86,2013,toyota_gt86
-Road GT,Aston Martin Vantage GT12,2015,rgt_aston_martin_vantage_gt12
-Road GT,Jaguar F-Type SVR,2016,rgt_jaguar_f_type_svr
-Road GT,Mercedes-AMG GT R,2017,rgt_mercedes_amg_gt_r
-Road GT,Nissan GT-R Nismo,2017,rgt_nissan_gt_r_nismo
-Road GT,Porsche 911 GT3 RS,2016,rgt_porsche_991_gt3rs
 RX,Citroen DS3 RX,2017,citroen_ds3_rx
 RX,MINI Countryman R60 RX,2016,mini_rx
 RX,Mitsubishi Lancer Evo10 RX,2017,mitsubishi_lancer_rc
@@ -445,7 +417,11 @@ RX mod,RenaultMeganeRSSMSRRallycross,2016,ren_megrx
 RX mod,Audi S1 EKS RX quattro,2017,s1_eks
 RXCCup,Radical RXC Turbo Cup,2015,radicalrxcturbocup
 RXLites,Olsbergs MSE RX Supercar Lite,2016,omserx_scl
+SCCA-Racing,Ford Mustang Cobra TransAm,1997,cobra_transam
 SprintRace,Sprint Race,2019,sprintrace
+SR3,Radical SR3-RS,2011,rad_sr3
+SR8,Radical SR8-RX,2011,radicalsr8
+SR8lm,Radical SR8-LM,2009,radicalsr8lm
 ST96,Lamborghini Diablo SV-R,1996,lamborghini_diablo_svr
 Stock_USA_Gen1,Stock USA Gen1,1984,stock_usa_g1
 Stock_USA_Gen2,Stock USA Gen2,1994,stock_usa_g2
@@ -453,16 +429,16 @@ Stock_USA_Gen3,Stock USA Gen3,2024,stock_usa_g3
 Stock_USA_Gen3_LM,Stock USA Gen3 LM,2024,stock_usa_g3_lm
 StockCar99,Chevrolet Omega Stock Car 1999,2017,stock_omega
 StockCarV8,Chevrolet Cruze Stock Car 2019,2017,stock_cruze
-StockCarV8_2020,Chevrolet Cruze Stock Car 2020,2017,stock_cruze_20
 StockCarV8_2020,Toyota Corolla Stock Car 2020,2020,stock_corolla
-StockCarV8_2021,Chevrolet Cruze Stock Car 2021,2021,stock_cruze_21
+StockCarV8_2020,Chevrolet Cruze Stock Car 2020,2017,stock_cruze_20
 StockCarV8_2021,Toyota Corolla Stock Car 2021,2020,stock_corolla_21
-StockCarV8_2022,Chevrolet Cruze Stock Car 2022,2022,stock_cruze_22
+StockCarV8_2021,Chevrolet Cruze Stock Car 2021,2021,stock_cruze_21
 StockCarV8_2022,Toyota Corolla Stock Car 2022,2022,stock_corolla_22
-StockCarV8_2023,Chevrolet Cruze Stock Car 2023,2023,stock_cruze_23
+StockCarV8_2022,Chevrolet Cruze Stock Car 2022,2022,stock_cruze_22
 StockCarV8_2023,Toyota Corolla Stock Car 2023,2023,stock_corolla_23
-StockCarV8_2024,Chevrolet Cruze Stock Car 2024,2024,stock_cruze_24
+StockCarV8_2023,Chevrolet Cruze Stock Car 2023,2023,stock_cruze_23
 StockCarV8_2024,Toyota Corolla Stock Car 2024,2023,stock_corolla_24
+StockCarV8_2024,Chevrolet Cruze Stock Car 2024,2024,stock_cruze_24
 Street,Chevrolet Camaro SS,2019,camaro_ss
 Street B,Ferrari 458 Italia,2010,ferrari_458
 Street B,Porsche 911 GT3 2018,2018,gt3s2018
@@ -487,14 +463,10 @@ Street C,Ruf CTR Yellowbird,1987,ruf_ctr_yellowbird
 Street D,Nissan 200SX (S14) Tuned,1998,nissan_200sx_s14a
 Street D,Toyota Supra MkIV Turbo,1994,toyota_supra_1994
 Street E,Fiat 500 Abarth Tuned,2013,fiat_500_abarth
-Street Hatchback,Audi A1 quattro,2013,sh_audi_a1_quattro
-Street Hatchback,Ford Focus RS,2009,sh_ford_focus_rs
-Street Hatchback,Honda Civic Type R,2016,sh_honda_civic_typer
-Street Hatchback,Mercedes-AMG A45,2016,sh_mercedes_a45_amg
-Street Hatchback,Renault Megane R.S. 275 Trophy-R,2015,sh_renault_megane_rs275
 STT,Super Trophy Trucks,2019,super_trophy_truck
 Super Trofeo,Lamborghini Huracan Super Trofeo EVO2,2024,lamborghini_huracan_supertrofeo_evo2
 Supercars,Audi R8 V10 GT,2024,audi_r8_v10_gt
+Supercars,Chevrolet Corvette C8 Z06,2020,#N/A
 Supercars,Chevrolet Corvette C8 Z06 (+Z07 Upgrade),2024,corvette_c8_sc
 Supercars,Dodge Viper ACR,2015,dodge_viper_acr
 Supercars,Maserati GT2 Stradale,2024,maserati_gt2_stradale
@@ -504,7 +476,6 @@ Supercars,Porsche Taycan Turbo S,2020,porsche_taycan
 Supercars,Radical RXC Turbo,2015,radicalrxcturbo
 SuperKart,Superkart 250cc,2019,superkart
 SuperV8,Super V8,2019,super_v8
-SuperV8,Ford Falcon FG V8 Supercar,2013,ffg13_ford_falcon_fg_sv8
 SuperV8Gen3,Chevrolet Camaro SV8,2019,SV8Camaro
 TaycanCup,Porsche Taycan R Turbo S,2020,porsche_taycanr
 TC60S,BMW 2002 Turbo,1973,bmw_2002_turbo
@@ -525,8 +496,11 @@ TC70S,Pessio Garage Carpi RS31 Gr.2 Class 5000cc,1974,pessio_carpi_rs31
 TC70S,Pessio Garage Mustard Bull SCCA B Prod. Trans-Am,1969,pessio_mustard_bull
 TCR,Audi RS3 LMS,2021,audi_rs3_lms_tcr_2024
 TCR,Cupra Leon Competicion 2024,2020,cupra_leon_competicion_tcr
-TCR,Cupra Leon Competicion 2022 2022,2022,cupra_leon_competicion_tcr_2022
+TCR,Cupra Leon Competicion 2022,2022,cupra_leon_competicion_tcr_2022
+TCR,Honda Civic Type R TCR v8 s1,2018,honda_civic_typer_tcr
 TCR,Hyundai Elantra N TCR 2024,2020,hyundai_elantra_n_tcr
+TCR,Lynk & Co 03 TCR,2019,lynkco_03_tcr
+TCR,VW Golf GTi TCR,2018,vw_golf_gti_tcr
 TCR_X,Honda Civic TypeR TCR 2016,2016,hocivic_tcr
 TCR_X,Renault Megane R.S. TCR 2019,2019,megane_tcr19
 TCR_X,Mercedes-AMG A45 TCR,2016,merca45_tcr
@@ -534,27 +508,28 @@ TCR_X,Opel Astra TCR,2016,opelastcr
 Timeattack,Mazda MX-5 Radbul,2015,mazda_mx5_radbul
 Timeattack,Mitsubishi Lancer Evolution VI SVA-Evo,2016,mitsubishi_lancersva
 Timeattack,Volkswagen ID.R Time Attack,2019,vw_idr
-Touring 70,Mercedes-Benz 300 SEL 6.8 AMG,1971,tc71_mercedes_300sel_amg
 Track Day A,Ferrari FXX K,2015,ferrari_fxx-k
 Track Day A,McLarenP1GTR,2015,mclaren_p1_gtr
 Track Day A,Porsche 918 Spyder Weissach Track Day,2015,porsche_918r
 trackdB,KTM X-Bow R,2015,ktmxbr
-Trans-American Legends,Chevrolet Camaro Z28 Trans-Am,1969,cm_chevrolet_camaro_ta69
-Trans-American Legends,Ford Mustang 2+2 Fastback Racing,1966,cm_ford_mustang_66_rtr
 Trofeo_2005,Maserati GranSport Trofeo,2005,maserati_gransport_trofeo
 TSICup,Volkswagen Polo,2021,vw_polo
 TSICup,Volkswagen Polo GTS,2021,vw_polo_gts
 TSICup,Volkswagen Virtus,2021,vw_virtus
 TSICup,Volkswagen Virtus GTS,2021,vw_virtus_gts
-Vintage GT,Ferrari 250 GT Berlinetta SWB,1961,vgt_ferrari_250gt_swb
-Vintage GT,Mercedes-Benz 300 SL W194,1952,vgt_mercedes_300sl_w194
 Vintage Indycar,Agajanian_Watson Roadster,1963,a_watson_1963
+Vintage Prototype A,Ferrari 512 M,1970,ferrari512m
+Vintage Prototype A,Ferrari 512 S,1970,ferrari_512scl
+Vintage Prototype A,Porsche 917K,1970,porsche917k
+Vintage Prototype A,Porsche 917 LH,1971,porsche_917lh
 Vintage Prototype B,Ferrari 330 P4,1967,ferrari_330
 Vintage Prototype B,Ford MkIV,1967,ford_gt40mkiv
 Vintage Prototype B,Lotus Type 40 Ford,1965,lotus_4
-Vintage Road,Ford Mustang 2+2 Fastback,1966,ford_mustang_fastback66
-Vintage Road,Ford Escort RS1600 AVO Clubman,1971,vr_ford_escort_rs1600
 Vintage Stockcar,Caper Monterey Stockcar,1990,stockcar90
+Vintage Touring-GT A,Ferrari 365 GTB4 Competizione,1971,ferrari365
+Vintage Touring-GT B,Mercedes-Benz 300 SEL 6.8 AMG,1971,mercedes_300selamg
+Vintage Touring-GT F,Chevrolet Camaro Z/28 69 TransAm,1969,chevroletcamarota69
+Vintage Touring-GT F,Ford Mustang 66 RTR TransAm,1966,ford_mustang66rtr
 Whelen_Mazda,Whelen_Mazda,2015,whelen_mazda
 World_GT_Challenge,Jaguar F-Type SVR Racing,2016,jaguar_f-type_racing2
 World_GT_Challenge,Toyota GR Supra Racing,2020,toyota_gr_supra_racing2

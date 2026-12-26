@@ -48,6 +48,8 @@
         <prop name="GrassParticlesOverride" type="String" />
         <prop name="LeafParticlesOverride" type="String" />
         <prop name="Uses Reflection Flag" type="Bool" />
+		<prop name="TrackTempMediumTyre" type="F32" />
+		<prop name="TrackTempHardTyre" type="F32" />
 		<prop name="AIPitStopEstimationTimeScalar" type="F32" />
 		<prop name="AIScalarForFuelLaptimeLoss" type="F32" />
 		<prop name="MaxPuddleDepthDriven" type="F32" />
@@ -158,6 +160,8 @@
         <prop name="GrassParticlesOverride" data="" />
         <prop name="LeafParticlesOverride" data="" />
         <prop name="Uses Reflection Flag" data="true" />
+		<prop name="TrackTempMediumTyre" data="36.0" />
+		<prop name="TrackTempHardTyre" data="48.0" />
 		<prop name="AIPitStopEstimationTimeScalar" data="0.9" />
 		<prop name="AIScalarForFuelLaptimeLoss" data="2.0" />
 		<prop name="MaxPuddleDepthDriven" data="0.03" />
@@ -177,7 +181,7 @@
         <prop name="ScalarAITTCStraightOvertakeTime" data="1.0" />
         <prop name="AIOvertakeInsideEnabled" data="false" />
         <prop name="AIDirtyAirBehaviourEnabled" data="-1" />
-        <prop name="ScalarAIMaxDraftHuntingDist" data="1.0" /> 
+        <prop name="ScalarAIMaxDraftHuntingDist" data="1.2" /> 
         <prop name="ScalarAIBlueFlagSpeedReductions" data="1.0" />
         <prop name="ScalarAIColdTyreDists" data="1.0" />
         <prop name="AI drift score min" data="100" />

@@ -66,11 +66,11 @@
     </class>
     <data class="VehicleDetails" id="0xD8D56D0">
         <prop name="Name" data="Skoda_Octavia_Cup_2008" />
-        <prop name="Vehicle Name" data="Skoda Octavia Cup 2008 2008" />
-        <prop name="ShortVehicleName" data="Octavia Cup 2008 2008" />
+        <prop name="Vehicle Name" data="Skoda Octavia Cup 2008" />
+        <prop name="ShortVehicleName" data="Octavia Cup 2008" />
         <prop name="XLASTID" data="716" />
         <prop name="VehicleManufacturer" data="Skoda" />
-        <prop name="VehicleModel" data="Octavia Cup 2008 2008" />
+        <prop name="VehicleModel" data="Octavia Cup 2008" />
         <prop name="Vehicle Render Model" data="Skoda_Octavia_Cup_2008.vhf" />
         <prop name="Driver Character" data="Skoda_Octavia_Cup_2008" />
         <prop name="User Overrides Base Helmet" data="helmet_GT_Modern_USER_OVERRIDE" />

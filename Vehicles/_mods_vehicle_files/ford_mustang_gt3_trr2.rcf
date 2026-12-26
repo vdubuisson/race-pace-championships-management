@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<REPLACEMENT_SYSTEM>
+
+	<CONFIG>
+		<ALLOWUSEROVERRIDES VALUE="1" />
+		<USEROVERRIDESFILE VALUE="Vehicles\Textures\CustomLiveries\Overrides\ford_mustang_gt3_trr2\ford_mustang_gt3_trr2.xml" />
+	</CONFIG>
+
+	<BASELIVERIES>
+		<BASELIVERY NAME="Default">
+			<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_rim_ao.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_rim_ao.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_diff.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_diff.dds" NAME="PLATE" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_glow.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_glow.dds" NAME="PLATEG" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_skin_vinilo.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_skin_vinilo.dds" NAME="CARBONVINYL" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+	</BASELIVERIES>
+
+	<INPUTS>
+		<INPUT NAME="LIVERY" OPTIONS="8" />
+		<INPUT NAME="TIRE" OPTIONS="6" />
+		<INPUT NAME="DIRTTYPE" OPTIONS="3" />
+	</INPUTS>
+
+	<NAMES INPUT ="LIVERY">
+		<NAME LIVERY="51" NAME="Ford Mustang GT3 #44 Proton (Le Mans 2024)" HEADLIGHT_PROJ_COLOR_R="1.00" HEADLIGHT_PROJ_COLOR_G="0.90" HEADLIGHT_PROJ_COLOR_B="0.10" />
+		<NAME LIVERY="52" NAME="Ford Mustang GT3 #77 Proton (WEC 2024)" HEADLIGHT_PROJ_COLOR_R="1.00" HEADLIGHT_PROJ_COLOR_G="0.90" HEADLIGHT_PROJ_COLOR_B="0.10" />
+		<NAME LIVERY="53" NAME="Ford Mustang GT3 #88 Proton (WEC 2024)" HEADLIGHT_PROJ_COLOR_R="1.00" HEADLIGHT_PROJ_COLOR_G="0.90" HEADLIGHT_PROJ_COLOR_B="0.10" />
+		<NAME LIVERY="54" NAME="Ford Mustang GT3 #55 Proton (IMSA GTD 2024)" PRESETFILTER="IMSA" HEADLIGHT_PROJ_COLOR_R="1.00" HEADLIGHT_PROJ_COLOR_G="0.90" HEADLIGHT_PROJ_COLOR_B="0.10" />
+		<NAME LIVERY="55" NAME="Ford Mustang GT3 #64 Multimatic (IMSA GTD Pro 2024)" PRESETFILTER="IMSA" />
+		<NAME LIVERY="56" NAME="Ford Mustang GT3 #64 Multimatic (IMSA 2024 Laguna Seca)" PRESETFILTER="IMSA" />
+		<NAME LIVERY="57" NAME="Ford Mustang GT3 #65 Multimatic (IMSA GTD Pro 2024)" PRESETFILTER="IMSA" />
+		<NAME LIVERY="58" NAME="Ford Mustang GT3 #65 Multimatic (IMSA 2024 Laguna Seca)" PRESETFILTER="IMSA" />
+	</NAMES>
+
+	<NAMES INPUT ="TIRE">
+		<NAME TIRE="1" NAME="Soft" />
+		<NAME TIRE="2" NAME="Medium" />
+		<NAME TIRE="3" NAME="Hard" />
+		<NAME TIRE="4" NAME="Intermediate" />
+		<NAME TIRE="5" NAME="Wet" />
+		<NAME TIRE="6" NAME="Extreme" />
+	</NAMES>
+
+	<NAMES INPUT ="DIRTTYPE">
+		<NAME DIRTTYPE="1" NAME="Dirt" />
+		<NAME DIRTTYPE="2" NAME="Snow" />
+		<NAME DIRTTYPE="3" NAME="Mud" />
+	</NAMES>
+
+	<CONDITION LIVERY="51">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_banner_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_44_ext_banner_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_decals_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_44_ext_decals_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_grid_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_44_ext_grid_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_44_ext_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_rim_ao.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_44_ext_rim_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_44_l_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_44_tyre_dry_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_skin_vinilo.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_44_ext_skin_vinilo.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_lightflares.dds" NEWTEXTURE="vehicles\textures\common_lightflares2.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_diff.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_44_plates_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_glow.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_44_plates_glow.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="52">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_banner_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_77_ext_banner_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_decals_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_77_ext_decals_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_grid_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_77_ext_grid_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_77_ext_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_rim_ao.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_77_ext_rim_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_77_l_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_77_tyre_dry_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_skin_vinilo.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_77_ext_skin_vinilo.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_lightflares.dds" NEWTEXTURE="vehicles\textures\common_lightflares2.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_diff.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_77_plates_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_glow.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_77_plates_glow.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="53">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_banner_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_88_ext_banner_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_decals_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_88_ext_decals_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_grid_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_88_ext_grid_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_88_ext_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_rim_ao.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_88_ext_rim_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_88_l_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_88_tyre_dry_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_skin_vinilo.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_88_ext_skin_vinilo.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_lightflares.dds" NEWTEXTURE="vehicles\textures\common_lightflares2.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_diff.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_88_plates_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_glow.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\2024_wec_proton_88_plates_glow.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="54">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_banner_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\55_proton_competition_ext_banner_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_decals_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\55_proton_competition_ext_decals_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_grid_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\55_proton_competition_ext_grid_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\55_proton_competition_ext_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_rim_ao.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\55_proton_competition_ext_rim_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\55_proton_competition_l_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\55_proton_competition_tyre_dry_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_skin_vinilo.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\55_proton_competition_ext_skin_vinilo.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_lightflares.dds" NEWTEXTURE="vehicles\textures\common_lightflares2.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_diff.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\55_proton_competition_plates_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_glow.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\55_proton_competition_plates_glow.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="55">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_banner_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_ext_banner_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_decals_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_ext_decals_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_grid_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_ext_grid_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_ext_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_rim_ao.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_ext_rim_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_l_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_tyre_dry_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_skin_vinilo.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_ext_skin_vinilo.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_diff.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_plates_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_glow.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_plates_glow.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="56">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_banner_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_laguna_seca_detroit_ext_banner_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_decals_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_laguna_seca_detroit_ext_decals_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_grid_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_laguna_seca_detroit_ext_grid_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_laguna_seca_detroit_ext_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_rim_ao.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_laguna_seca_detroit_ext_rim_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_laguna_seca_detroit_l_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_laguna_seca_detroit_tyre_dry_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_skin_vinilo.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\64_multimatic_laguna_seca_detroit_ext_skin_vinilo.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="57">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_banner_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_ext_banner_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_decals_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_ext_decals_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_grid_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_ext_grid_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_ext_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_rim_ao.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_ext_rim_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_l_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_tyre_dry_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_skin_vinilo.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_ext_skin_vinilo.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_diff.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_plates_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\plates_glow.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_plates_glow.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="58">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_banner_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_laguna_seca_detroit_ext_banner_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_decals_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_laguna_seca_detroit_ext_decals_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_grid_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_laguna_seca_detroit_ext_grid_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_laguna_seca_detroit_ext_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_rim_ao.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_laguna_seca_detroit_ext_rim_ao.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_laguna_seca_detroit_l_numberplate.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_laguna_seca_detroit_tyre_dry_colour.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_skin_vinilo.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\liveries\65_multimatic_laguna_seca_detroit_ext_skin_vinilo.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\ext_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\l_numberplate__h0.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\hidden_blank.dds" />
+	</CONDITION>
+	<CONDITION TIRE="1">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="2">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="3">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="4">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="5">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="6">
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\ford_mustang_gt3_trr2\tyre_dry_colour_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="1">
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_dirt.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="2">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_snow_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_snow.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_snow_droplets.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="3">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_mud_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_mud.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_mud_droplets.dds" />
+	</CONDITION>
+
+</REPLACEMENT_SYSTEM>

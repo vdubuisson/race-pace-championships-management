@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<REPLACEMENT_SYSTEM>
+
+	<CONFIG>
+		<ALLOWUSEROVERRIDES VALUE="1" />
+		<USEROVERRIDESFILE VALUE="Vehicles\Textures\CustomLiveries\Overrides\honda_civic_typer_tcr\honda_civic_typer_tcr.xml" />
+	</CONFIG>
+
+	<BASELIVERIES>
+		<BASELIVERY NAME="Default">
+			<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="Matte">
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="Chrome">
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="GreenMetallic">
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="RedMetallic">
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="BlueMetallic">
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="SilverMetallic">
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_75f39ca3_dds_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_001_steeringwheel_a_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_carbonfiber_005_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody" NEWMATERIAL="vehicles\honda_civic_typer_tcr\civtcr_wccarbody_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+	</BASELIVERIES>
+
+	<INPUTS>
+		<INPUT NAME="LIVERY" OPTIONS="32" />
+		<INPUT NAME="TIRE" OPTIONS="6" />
+		<INPUT NAME="DIRTTYPE" OPTIONS="3" />
+	</INPUTS>
+
+	<NAMES INPUT ="LIVERY">
+		<NAME LIVERY="51" NAME="07 Castrol" />
+		<NAME LIVERY="52" NAME="08 Castrol" />
+		<NAME LIVERY="53" NAME="13 Castrol" />
+		<NAME LIVERY="54" NAME="14 Castrol" />
+		<NAME LIVERY="55" NAME="26 mugen" />
+		<NAME LIVERY="56" NAME="27 mugen" />
+		<NAME LIVERY="57" NAME="44 mugen" />
+		<NAME LIVERY="58" NAME="45 mugen" />
+		<NAME LIVERY="59" NAME="56 Lap 57" />
+		<NAME LIVERY="60" NAME="57_lap57" />
+		<NAME LIVERY="61" NAME="62 camozzi" />
+		<NAME LIVERY="62" NAME="63 camozzi" />
+		<NAME LIVERY="63" NAME="72 camozzi" />
+		<NAME LIVERY="64" NAME="73 camozzi" />
+		<NAME LIVERY="65" NAME="87 Lap 57" />
+		<NAME LIVERY="66" NAME="88 Lap 57" />
+		<NAME LIVERY="67" NAME="Car Studio 1" />
+		<NAME LIVERY="68" NAME="Car Studio 2" />
+		<NAME LIVERY="69" NAME="Car Studio 3" />
+		<NAME LIVERY="70" NAME="Car Studio 4" />
+		<NAME LIVERY="71" NAME="Car Studio 5" />
+		<NAME LIVERY="72" NAME="Car Studio 6" />
+		<NAME LIVERY="73" NAME="Car Studio 7" />
+		<NAME LIVERY="74" NAME="Car Studio 8" />
+		<NAME LIVERY="75" NAME="Car Studio 9" />
+		<NAME LIVERY="76" NAME="Car Studio 10" />
+		<NAME LIVERY="77" NAME="Car Studio 11" />
+		<NAME LIVERY="78" NAME="Car Studio 12" />
+		<NAME LIVERY="79" NAME="Car Studio 13" />
+		<NAME LIVERY="80" NAME="Car Studio 14" />
+		<NAME LIVERY="81" NAME="Car Studio 15" />
+		<NAME LIVERY="82" NAME="Car Studio 16" />
+	</NAMES>
+
+	<NAMES INPUT ="TIRE">
+		<NAME TIRE="1" NAME="Soft" />
+		<NAME TIRE="2" NAME="Medium" />
+		<NAME TIRE="3" NAME="Hard" />
+		<NAME TIRE="4" NAME="Intermediate" />
+		<NAME TIRE="5" NAME="Wet" />
+		<NAME TIRE="6" NAME="Extreme" />
+	</NAMES>
+
+	<NAMES INPUT ="DIRTTYPE">
+		<NAME DIRTTYPE="1" NAME="Dirt" />
+		<NAME DIRTTYPE="2" NAME="Snow" />
+		<NAME DIRTTYPE="3" NAME="Mud" />
+	</NAMES>
+
+	<CONDITION LIVERY="51">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\07_castrol_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\07_castrol_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="52">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\08_castrol_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\08_castrol_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="53">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\13_castrol_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\13_castrol_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="54">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\14_castrol_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\14_castrol_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="55">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\26_mugen_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\26_mugen_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="56">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\27_mugen_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\27_mugen_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="57">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\44_mugen_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\44_mugen_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\44_mugen_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\44_mugen_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\44_mugen_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="58">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\45_mugen_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\45_mugen_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\45_mugen_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\45_mugen_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\45_mugen_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="59">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\common_black.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_common_black.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="60">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\common_black.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_common_black.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="61">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\62_camozzi_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windows.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\62_camozzi_ngtc_civic_windows.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\62_camozzi_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="62">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\63_camozzi_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windows.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\63_camozzi_ngtc_civic_windows.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\63_camozzi_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="63">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\72_camozzi_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windows.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\72_camozzi_ngtc_civic_windows.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\72_camozzi_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="64">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\73_camozzi_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windows.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\73_camozzi_ngtc_civic_windows.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\73_camozzi_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="65">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\common_black.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_common_black.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="66">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\common_black.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_common_black.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="67">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\07_castrol_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\07_castrol_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="68">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\08_castrol_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\08_castrol_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="69">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\13_castrol_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\13_castrol_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="70">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\14_castrol_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\14_castrol_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="71">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\26_mugen_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\26_mugen_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="72">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\27_mugen_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\27_mugen_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="73">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\44_mugen_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\44_mugen_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\44_mugen_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\44_mugen_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\44_mugen_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="74">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\45_mugen_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\45_mugen_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\45_mugen_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\45_mugen_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\45_mugen_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="75">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\common_black.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_common_black.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\56_lap57_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="76">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\common_black.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_common_black.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\57_lap57_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="77">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\62_camozzi_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windows.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\62_camozzi_ngtc_civic_windows.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\62_camozzi_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="78">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\63_camozzi_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windows.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\63_camozzi_ngtc_civic_windows.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\63_camozzi_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="79">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\72_camozzi_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windows.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\72_camozzi_ngtc_civic_windows.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\72_camozzi_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="80">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\73_camozzi_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windows.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\73_camozzi_ngtc_civic_windows.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\73_camozzi_ngtc_civic_windshield.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="81">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\common_black.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_common_black.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\87_lap57_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="82">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\common_black.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_common_black.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_body_d.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_ngtc_civic_body_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\ngtc_civic_windshield.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_ngtc_civic_windshield.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_rim.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_rim_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\rim_lip.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\liveries\88_lap57_rim_lip.dds" />
+	</CONDITION>
+	<CONDITION TIRE="1">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="2">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="3">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="4">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="5">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="6">
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tread_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\honda_civic_typer_tcr\tire_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="1">
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_dirt.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="2">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_snow_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_snow.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_snow_droplets.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="3">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_mud_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_mud.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_mud_droplets.dds" />
+	</CONDITION>
+
+</REPLACEMENT_SYSTEM>

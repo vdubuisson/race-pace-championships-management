@@ -163,8 +163,8 @@
 		<prop name="MaxPuddleDepthDriven" data="0.03" />
 		<prop name="MaxPuddleDepthRoad" data="0.04" />
 		<prop name="MaxPuddleDepthOffroad" data="0.20" />
-        <prop name="GripBase" data="0.998" />
-        <prop name="GripRange" data="0.014" />
+        <prop name="GripBase" data="0.980" />
+        <prop name="GripRange" data="0.020" />
         <prop name="Track_Location" data="Daytona" />
         <prop name="Track_Variation" data="Daytona_Speedway_Tri_Oval" />
         <prop name="AI Grip" data="1.02" />

@@ -17,6 +17,7 @@
         <prop name="TrackGradeFilter" type="String" />
         <prop name="PresetFilter" type="String" />
         <prop name="Track Type" type="String" />
+        <prop name="Oval Type" type="U32" />		
         <prop name="Allowed Weather" type="String" />
         <prop name="Weather Weights" type="String" />
         <prop name="Allowed TimeOfDay" type="String" />
@@ -118,6 +119,7 @@
         <prop name="TrackGradeFilter" data="Historic" />
         <prop name="PresetFilter" data="70sG2_Historic,FormulaRetro,VTC" />
         <prop name="Track Type" data="Circuit" />
+        <prop name="Oval Type" data="3" />		
         <prop name="Allowed Weather" data="Weather_Clear,Weather_LightCloud,Weather_MedCloud,Weather_HeavyCloud,Weather_Overcast,Weather_LightRain,Weather_Rainy,Weather_Stormy,Weather_SuperStorm,Weather_Foggy,weather_fog_with_rain,weather_heavy_fog,weather_heavy_fog_with_rain,Weather_Hazy,Weather_Random" />
         <prop name="Weather Weights" data="10,20,20,10,10,4,2,1,1,0.5,0.5,0.0,0.0,0.5,0.0" />
         <prop name="Allowed TimeOfDay" data="All" />
@@ -158,8 +160,8 @@
 		<prop name="ScalarAILappedCarDistanceAhead" data="1.0" />
 		<prop name="ScalarAISlowCarDistanceAhead" data="1.0" />
 		<prop name="ScalarAISteerScalarCornerCut" data="1.0" />
-		<prop name="ScalarAIPassComplexityCutoffMaxAggression" data="1.0" />
-		<prop name="ScalarAIPassComplexityCutoffMinAggression" data="1.0" />
+		<prop name="ScalarAIPassComplexityCutoffMaxAggression" data="1.1" />
+		<prop name="ScalarAIPassComplexityCutoffMinAggression" data="1.1" />
 		<prop name="ScalarAITTCStraightOvertakeDist" data="1.0" />
         <prop name="ScalarAITTCStraightOvertakeTime" data="1.0" />
         <prop name="AIOvertakeInsideEnabled" data="true" />

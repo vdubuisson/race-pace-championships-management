@@ -9,6 +9,7 @@
 	<BASELIVERIES>
 		<BASELIVERY NAME="Default">
 			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NAME="CARBONVINYL" ALLOWUSEROVERRIDE="1"/>
 		</BASELIVERY>
 
 		<BASELIVERY NAME="Matte">
@@ -17,6 +18,7 @@
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NAME="CARBONVINYL" ALLOWUSEROVERRIDE="1"/>
 		</BASELIVERY>
 
 		<BASELIVERY NAME="Chrome">
@@ -25,6 +27,7 @@
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NAME="CARBONVINYL" ALLOWUSEROVERRIDE="1"/>
 		</BASELIVERY>
 
 		<BASELIVERY NAME="GreenMetallic">
@@ -33,6 +36,7 @@
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NAME="CARBONVINYL" ALLOWUSEROVERRIDE="1"/>
 		</BASELIVERY>
 
 		<BASELIVERY NAME="RedMetallic">
@@ -41,6 +45,7 @@
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NAME="CARBONVINYL" ALLOWUSEROVERRIDE="1"/>
 		</BASELIVERY>
 
 		<BASELIVERY NAME="BlueMetallic">
@@ -49,6 +54,7 @@
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NAME="CARBONVINYL" ALLOWUSEROVERRIDE="1"/>
 		</BASELIVERY>
 
 		<BASELIVERY NAME="SilverMetallic">
@@ -57,6 +63,7 @@
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE MATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2" NEWMATERIAL="vehicles\alfa_romeo_155_dtm\a155_carpaint2_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
 			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NAME="CARBONVINYL" ALLOWUSEROVERRIDE="1"/>
 		</BASELIVERY>
 	</BASELIVERIES>
 
@@ -100,7 +107,7 @@
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\11_danner_skin_00.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_01.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\11_danner_skin_01.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\windows_d.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\11_danner_windows_d.dds" />
-		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00__mat_carbon_media.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\11_danner_skin_00__mat_carbon_media.dds" />
+		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\11_danner_skin_00_vinilo.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\bulloni_loghi__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\metal_detail_rim__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\rim_1__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\11_danner_rim_1.dds" />
@@ -117,7 +124,7 @@
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\12_alboreto_skin_00.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_01.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\12_alboreto_skin_01.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\windows_d.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\12_alboreto_windows_d.dds" />
-		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00__mat_carbon_media.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\12_alboreto_skin_00__mat_carbon_media.dds" />
+		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\12_alboreto_skin_00_vinilo.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\bulloni_loghi__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\metal_detail_rim__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\rim_1__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\12_alboreto_rim_1.dds" />
@@ -134,7 +141,7 @@
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\13_giudici_skin_00.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_01.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\13_giudici_skin_01.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\windows_d.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\13_giudici_windows_d.dds" />
-		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00__mat_carbon_media.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\13_giudici_skin_00__mat_carbon_media.dds" />
+		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\13_giudici_skin_00_vinilo.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\bulloni_loghi__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\metal_detail_rim__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\misc__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
@@ -152,7 +159,7 @@
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\18_modena_skin_00.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_01.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\18_modena_skin_01.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\windows_d.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\18_modena_windows_d.dds" />
-		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00__mat_carbon_media.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\18_modena_skin_00__mat_carbon_media.dds" />
+		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\18_modena_skin_00_vinilo.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\bulloni_loghi__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\18_modena_bulloni_loghi.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\misc__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\rim_1__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
@@ -168,7 +175,7 @@
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\19_bartels_skin_00.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_01.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\19_bartels_skin_01.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\windows_d.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\19_bartels_windows_d.dds" />
-		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00__mat_carbon_media.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\19_bartels_skin_00__mat_carbon_media.dds" />
+		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\19_bartels_skin_00_vinilo.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\bulloni_loghi__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\metal_detail_rim__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\rim_1__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\19_bartels_rim_1.dds" />
@@ -185,7 +192,7 @@
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\26_fisichella_skin_00.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_01.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\26_fisichella_skin_01.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\windows_d.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\26_fisichella_windows_d.dds" />
-		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00__mat_carbon_media.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\26_fisichella_skin_00__mat_carbon_media.dds" />
+		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\26_fisichella_skin_00_vinilo.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\bulloni_loghi__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\metal_detail_rim__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\misc__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
@@ -203,7 +210,7 @@
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\27_alen_skin_00.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_01.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\27_alen_skin_01.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\windows_d.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\27_alen_windows_d.dds" />
-		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00__mat_carbon_media.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\27_alen_skin_00__mat_carbon_media.dds" />
+		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\27_alen_skin_00_vinilo.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\bulloni_loghi__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\metal_detail_rim__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\misc__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
@@ -221,7 +228,7 @@
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\7_nannini_skin_00.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_01.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\7_nannini_skin_01.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\windows_d.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\7_nannini_windows_d.dds" />
-		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00__mat_carbon_media.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\7_nannini_skin_00__mat_carbon_media.dds" />
+		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\7_nannini_skin_00_vinilo.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\bulloni_loghi__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\7_nannini_bulloni_loghi.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\misc__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\rim_1__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
@@ -237,7 +244,7 @@
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\8_larini_skin_00.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_01.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\8_larini_skin_01.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\windows_d.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\8_larini_windows_d.dds" />
-		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00__mat_carbon_media.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\8_larini_skin_00__mat_carbon_media.dds" />
+		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\skin_00_vinilo.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\8_larini_skin_00_vinilo.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\bulloni_loghi__h0.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\liveries\8_larini_bulloni_loghi.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\misc__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />
 		<REPLACE TEXTURE="vehicles\textures\alfa_romeo_155_dtm\rim_1__h2.dds" NEWTEXTURE="vehicles\textures\alfa_romeo_155_dtm\hidden_blank.dds" />

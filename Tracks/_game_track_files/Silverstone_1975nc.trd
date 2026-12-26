@@ -18,6 +18,7 @@
         <prop name="TrackGradeFilter" type="String" />
         <prop name="PresetFilter" type="String" />
         <prop name="Track Type" type="String" />
+        <prop name="Oval Type" type="U32" />		
         <prop name="Allowed Weather" type="String" />
         <prop name="Weather Weights" type="String" />
         <prop name="Allowed TimeOfDay" type="String" />
@@ -45,6 +46,11 @@
         <prop name="GrassParticlesOverride" type="String" />
         <prop name="LeafParticlesOverride" type="String" />
         <prop name="Uses Reflection Flag" type="Bool" />
+		<prop name="TrackTempMediumTyre" type="F32" />
+		<prop name="TrackTempHardTyre" type="F32" />
+		<prop name="Track Surface Grip" type="U32" />
+		<prop name="Track Surface Abrasiveness" type="U32" />
+        <prop name="TyreWearScalar" type="F32" />
 		<prop name="AIPitStopEstimationTimeScalar" type="F32" />
 		<prop name="AIScalarForFuelLaptimeLoss" type="F32" />
 		<prop name="MaxPuddleDepthDriven" type="F32" />
@@ -119,6 +125,7 @@
         <prop name="TrackGradeFilter" data="Historic" />
         <prop name="PresetFilter" data="70sG2_Historic,FormulaVintage,FormulaJNR" />
         <prop name="Track Type" data="Circuit" />
+        <prop name="Oval Type" data="3" />		
         <prop name="Allowed Weather" data="Weather_Clear,Weather_LightCloud,Weather_MedCloud,Weather_HeavyCloud,Weather_Overcast,Weather_LightRain,Weather_Rainy,Weather_Stormy,Weather_SuperStorm,Weather_Foggy,weather_fog_with_rain,weather_heavy_fog,weather_heavy_fog_with_rain,Weather_Hazy,Weather_Random" />
         <prop name="Weather Weights" data="10,16,16,16,12,8,3,2,1,1,0.5,0.5,0.5,0.5,0.0" />  
         <prop name="Allowed TimeOfDay" data="All" />
@@ -135,7 +142,7 @@
         <prop name="Track Group" data="Silverstone" />
         <prop name="Track Description" data="" />
         <prop name="LeaderboardID" data="01" />
-        <prop name="Max AI participants" data="35" />
+        <prop name="Max AI participants" data="43" />
         <prop name="Class" data="Race,Street" />
         <prop name="DirtSkidmarksOverride" data="" />
         <prop name="DrySkidmarksOverride" data="" />
@@ -146,6 +153,11 @@
         <prop name="GrassParticlesOverride" data="" />
         <prop name="LeafParticlesOverride" data="" />
         <prop name="Uses Reflection Flag" data="true" />
+		<prop name="TrackTempMediumTyre" data="36.0" />
+		<prop name="TrackTempHardTyre" data="48.0" />
+		<prop name="Track Surface Grip" data="3" />
+		<prop name="Track Surface Abrasiveness" data="3" />
+        <prop name="TyreWearScalar" data="1.0" />
 		<prop name="AIPitStopEstimationTimeScalar" data="0.9" />
 		<prop name="AIScalarForFuelLaptimeLoss" data="1.0" />
 		<prop name="MaxPuddleDepthDriven" data="0.03" />
@@ -165,7 +177,7 @@
         <prop name="ScalarAITTCStraightOvertakeTime" data="1.0" />
         <prop name="AIOvertakeInsideEnabled" data="false" />
         <prop name="AIDirtyAirBehaviourEnabled" data="-1" />
-        <prop name="ScalarAIMaxDraftHuntingDist" data="1.0" /> 
+        <prop name="ScalarAIMaxDraftHuntingDist" data="1.2" /> 
         <prop name="ScalarAIBlueFlagSpeedReductions" data="1.0" />
         <prop name="ScalarAIColdTyreDists" data="1.0" />
         <prop name="AI drift score min" data="100" />

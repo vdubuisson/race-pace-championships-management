@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<REPLACEMENT_SYSTEM>
+
+	<CONFIG>
+		<ALLOWUSEROVERRIDES VALUE="1" />
+		<USEROVERRIDESFILE VALUE="Vehicles\Textures\CustomLiveries\Overrides\abarth_500_cup\abarth_500_cup.xml" />
+	</CONFIG>
+
+	<BASELIVERIES>
+		<BASELIVERY NAME="Default">
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="Matte">
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap_livery_matte.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="Chrome">
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap_livery_chrome.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="GreenMetallic">
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap_livery_greenmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="RedMetallic">
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap_livery_redmetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="BlueMetallic">
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap_livery_bluemetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+
+		<BASELIVERY NAME="SilverMetallic">
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_car_carpaint_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE MATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap" NEWMATERIAL="vehicles\abarth_500_cup\abt500c_ext_details_multimap_livery_silvermetallic.mtx" NAME="PAINT" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NAME="BODY" ALLOWUSEROVERRIDE="1"/>
+			<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_flanco_ofi.dds" NAME="SIDEWALL" ALLOWUSEROVERRIDE="1"/>
+		</BASELIVERY>
+	</BASELIVERIES>
+
+	<INPUTS>
+		<INPUT NAME="LIVERY" OPTIONS="27" />
+		<INPUT NAME="TIRE" OPTIONS="6" />
+		<INPUT NAME="DIRTTYPE" OPTIONS="3" />
+	</INPUTS>
+
+	<NAMES INPUT ="LIVERY">
+		<NAME LIVERY="51" NAME="Official (0_official)" />
+		<NAME LIVERY="52" NAME="Official (1_official)" />
+		<NAME LIVERY="53" NAME="Official (2_official)" />
+		<NAME LIVERY="54" NAME="#1" />
+		<NAME LIVERY="55" NAME="#2" />
+		<NAME LIVERY="56" NAME="#3" />
+		<NAME LIVERY="57" NAME="#5" />
+		<NAME LIVERY="58" NAME="#7" />
+		<NAME LIVERY="59" NAME="#8" />
+		<NAME LIVERY="60" NAME="#10" />
+		<NAME LIVERY="61" NAME="#11" />
+		<NAME LIVERY="62" NAME="#12" />
+		<NAME LIVERY="63" NAME="#14" />
+		<NAME LIVERY="64" NAME="#17" />
+		<NAME LIVERY="65" NAME="#20" />
+		<NAME LIVERY="66" NAME="#21" />
+		<NAME LIVERY="67" NAME="#22" />
+		<NAME LIVERY="68" NAME="#23" />
+		<NAME LIVERY="69" NAME="#24" />
+		<NAME LIVERY="70" NAME="#25" />
+		<NAME LIVERY="71" NAME="#32" />
+		<NAME LIVERY="72" NAME="#34" />
+		<NAME LIVERY="73" NAME="#50" />
+		<NAME LIVERY="74" NAME="#66" />
+		<NAME LIVERY="75" NAME="#94" />
+		<NAME LIVERY="76" NAME="#95" />
+		<NAME LIVERY="77" NAME="#99" />
+	</NAMES>
+
+	<NAMES INPUT ="TIRE">
+		<NAME TIRE="1" NAME="Soft" />
+		<NAME TIRE="2" NAME="Medium" />
+		<NAME TIRE="3" NAME="Hard" />
+		<NAME TIRE="4" NAME="Intermediate" />
+		<NAME TIRE="5" NAME="Wet" />
+		<NAME TIRE="6" NAME="Extreme" />
+	</NAMES>
+
+	<NAMES INPUT ="DIRTTYPE">
+		<NAME DIRTTYPE="1" NAME="Dirt" />
+		<NAME DIRTTYPE="2" NAME="Snow" />
+		<NAME DIRTTYPE="3" NAME="Mud" />
+	</NAMES>
+
+	<CONDITION LIVERY="51">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\0_official_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\0_official_skin00.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\maps_skin00_map_255_050.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\0_official_maps_skin00_map_255_050.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="52">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\1_official_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\1_official_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="53">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\2_official_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\2_official_skin00.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\maps_skin00_map_255_050.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\2_official_maps_skin00_map_255_050.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="54">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z01_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\black001.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z01_black001.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z01_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="55">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z02_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\black001.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z02_black001.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z02_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z02_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="56">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z03_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z03_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="57">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z04_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z04_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="58">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z05_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z05_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="59">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z06_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z06_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="60">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z07_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z07_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z07_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="61">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z08_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\black001.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z08_black001.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z08_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z08_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="62">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z09_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z09_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="63">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_abarth_racing_grid_white_d.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z10_500_abarth_racing_grid_white_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z10_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z10_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="64">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z11_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500racing_glass.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z11_500racing_glass.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\black001.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z11_black001.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z11_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z11_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="65">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z12_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\black001.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z12_black001.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z12_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z12_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="66">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z13_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\black001.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z13_black001.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z13_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z13_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="67">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z14_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500racing_glass.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z14_500racing_glass.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z14_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z14_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="68">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z15_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z15_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z15_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="69">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z16_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\black001.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z16_black001.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z16_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z16_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="70">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z17_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z17_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="71">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_abarth_racing_grid_white_d.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z18_500_abarth_racing_grid_white_d.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z18_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\black001.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z18_black001.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z18_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z18_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="72">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z19_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\loghi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z19_loghi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z19_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="73">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z20_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="74">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z21_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\black001.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z21_black001.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z21_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="75">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z22_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\loghi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z22_loghi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\rim_base.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z22_rim_base.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z22_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="76">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\500_racing_controlli.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z23_500_racing_controlli.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z23_skin00.dds" />
+	</CONDITION>
+	<CONDITION LIVERY="77">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\skin00.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\liveries\z24_skin00.dds" />
+	</CONDITION>
+	<CONDITION TIRE="1">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="2">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="3">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_nm.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="4">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="5">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+	<CONDITION TIRE="6">
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi.dds" NEWTEXTURE="vehicles\textures\common_tread_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_nm.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_nmp8888.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_spec.dds" />
+		<REPLACE TEXTURE="vehicles\textures\abarth_500_cup\tire_d_banda_ofi_tread_blur_spec.dds" NEWTEXTURE="vehicles\textures\common_tread_blur_spec.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="1">
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_dirt.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="2">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_snow_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_snow.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_snow_droplets.dds" />
+	</CONDITION>
+
+	<CONDITION DIRTTYPE="3">
+		<REPLACE TEXTURE="vehicles\textures\common_body_dirt_diff.dds" NEWTEXTURE="vehicles\textures\common_body_mud_diff.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_wheel_dirt.dds" NEWTEXTURE="vehicles\textures\common_wheel_mud.dds" />
+		<REPLACE TEXTURE="vehicles\textures\common_dirt_droplets.dds" NEWTEXTURE="vehicles\textures\common_dirt_mud_droplets.dds" />
+	</CONDITION>
+
+</REPLACEMENT_SYSTEM>

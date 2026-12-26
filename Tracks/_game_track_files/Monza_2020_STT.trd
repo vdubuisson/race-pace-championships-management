@@ -47,6 +47,11 @@
         <prop name="GrassParticlesOverride" type="String" />
         <prop name="LeafParticlesOverride" type="String" />
         <prop name="Uses Reflection Flag" type="Bool" />
+		<prop name="TrackTempMediumTyre" type="F32" />
+		<prop name="TrackTempHardTyre" type="F32" />
+		<prop name="Track Surface Grip" type="U32" />
+		<prop name="Track Surface Abrasiveness" type="U32" />
+        <prop name="TyreWearScalar" type="F32" />
 		<prop name="AIScalarForFuelLaptimeLoss" type="F32" />
 		<prop name="MaxPuddleDepthDriven" type="F32" />
 		<prop name="MaxPuddleDepthRoad" type="F32" />
@@ -157,12 +162,17 @@
         <prop name="GrassParticlesOverride" data="" />
         <prop name="LeafParticlesOverride" data="" />
         <prop name="Uses Reflection Flag" data="true" />
+		<prop name="TrackTempMediumTyre" data="38.0" />
+		<prop name="TrackTempHardTyre" data="50.0" />
+		<prop name="Track Surface Grip" data="3" />
+		<prop name="Track Surface Abrasiveness" data="3" />
+        <prop name="TyreWearScalar" data="1.0" />
 		<prop name="AIScalarForFuelLaptimeLoss" data="1.0" />
 		<prop name="MaxPuddleDepthDriven" data="0.02" />
 		<prop name="MaxPuddleDepthRoad" data="0.03" />
 		<prop name="MaxPuddleDepthOffroad" data="0.10" />
-        <prop name="GripBase" data="0.950" />
-        <prop name="GripRange" data="0.0625" />
+        <prop name="GripBase" data="0.962" />
+        <prop name="GripRange" data="0.058" />
         <prop name="Track_Location" data="Monza" />
         <prop name="Track_Variation" data="Monza_2020_STT" />
         <prop name="AI Grip" data="1.0" />

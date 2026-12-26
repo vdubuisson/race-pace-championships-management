@@ -15,7 +15,8 @@ const PROPERTIES_TO_EXTRACT = [
   'Country',
   'Length',
   'Number Of Turns',
-  'Year'
+  'Year',
+  'Track_Location',
 ];
 
 async function parseXmlFile(filePath) {
@@ -37,7 +38,7 @@ function extractPropertiesFromData(data) {
     const propArray = data.Reflection.data.prop;
 
     if (Array.isArray(propArray)) {
-      propArray.forEach(prop => {
+      propArray.forEach((prop) => {
         if (PROPERTIES_TO_EXTRACT.includes(prop.$.name)) {
           props[prop.$.name] = prop.$.data || '';
         }
@@ -58,7 +59,7 @@ async function processTrdFiles() {
   // Process both _game_track_files and _mods_track_files
   const directories = [
     { path: GAME_TRACK_FILES_DIR, isGameFile: true },
-    { path: path.join(TRACKS_DIR, '_mods_track_files'), isGameFile: false }
+    { path: path.join(TRACKS_DIR, '_mods_track_files'), isGameFile: false },
   ];
 
   for (const dir of directories) {
@@ -67,7 +68,7 @@ async function processTrdFiles() {
       continue;
     }
 
-    const files = fs.readdirSync(dir.path).filter(file => file.endsWith('.trd'));
+    const files = fs.readdirSync(dir.path).filter((file) => file.endsWith('.trd'));
 
     for (const file of files) {
       const filePath = path.join(dir.path, file);
@@ -83,7 +84,7 @@ async function processTrdFiles() {
         };
 
         // Fill missing properties with empty strings
-        PROPERTIES_TO_EXTRACT.forEach(prop => {
+        PROPERTIES_TO_EXTRACT.forEach((prop) => {
           if (!(prop in row)) {
             row[prop] = '';
           }
@@ -104,7 +105,7 @@ function writeCsv(data) {
 
   const output = stringify(data, {
     header: true,
-    columns: columns
+    columns: columns,
   });
 
   fs.writeFileSync(OUTPUT_FILE, output, 'utf8');

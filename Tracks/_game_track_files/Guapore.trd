@@ -46,11 +46,20 @@
         <prop name="GrassParticlesOverride" type="String" />
         <prop name="LeafParticlesOverride" type="String" />
         <prop name="Uses Reflection Flag" type="Bool" />
+		<prop name="TrackTempMediumTyre" type="F32" />
+		<prop name="TrackTempHardTyre" type="F32" />
+		<prop name="AIAggroSlipScalar" type="F32" />
+		<prop name="AIAggroOddsScalar" type="F32" />
+		<prop name="Track Surface Grip" type="U32" />
+		<prop name="Track Surface Abrasiveness" type="U32" />
+        <prop name="TyreWearScalar" type="F32" />
 		<prop name="AIPitStopEstimationTimeScalar" type="F32" />
 		<prop name="AIScalarForFuelLaptimeLoss" type="F32" />
 		<prop name="MaxPuddleDepthDriven" type="F32" />
 		<prop name="MaxPuddleDepthRoad" type="F32" />
 		<prop name="MaxPuddleDepthOffroad" type="F32" />
+        <prop name="GripBase" type="F32" />
+        <prop name="GripRange" type="F32" />		
         <prop name="Track_Location" type="String" />
         <prop name="Track_Variation" type="String" />
         <prop name="AI Grip" type="F32" />
@@ -148,11 +157,20 @@
         <prop name="GrassParticlesOverride" data="" />
         <prop name="LeafParticlesOverride" data="" />
         <prop name="Uses Reflection Flag" data="true" />
+		<prop name="TrackTempMediumTyre" data="34.0" />
+		<prop name="TrackTempHardTyre" data="46.0" />
+		<prop name="AIAggroSlipScalar" data="0.9" />
+		<prop name="AIAggroOddsScalar" data="1.0" />
+		<prop name="Track Surface Grip" data="3" />
+		<prop name="Track Surface Abrasiveness" data="4" />
+        <prop name="TyreWearScalar" data="1.10" />
 		<prop name="AIPitStopEstimationTimeScalar" data="0.9" />
 		<prop name="AIScalarForFuelLaptimeLoss" data="0.85" />
 		<prop name="MaxPuddleDepthDriven" data="0.03" />
 		<prop name="MaxPuddleDepthRoad" data="0.04" />
 		<prop name="MaxPuddleDepthOffroad" data="0.20" />
+        <prop name="GripBase" data="0.962" />
+        <prop name="GripRange" data="0.058" />			
         <prop name="Track_Location" data="Guapore" />
         <prop name="Track_Variation" data="Guapore" />
         <prop name="AI Grip" data="1.0" />

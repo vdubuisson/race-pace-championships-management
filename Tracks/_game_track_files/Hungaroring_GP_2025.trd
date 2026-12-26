@@ -48,6 +48,13 @@
         <prop name="GrassParticlesOverride" type="String" />
         <prop name="LeafParticlesOverride" type="String" />
         <prop name="Uses Reflection Flag" type="Bool" />
+		<prop name="TrackTempMediumTyre" type="F32" />
+		<prop name="TrackTempHardTyre" type="F32" />
+		<prop name="AIAggroSlipScalar" type="F32" />
+		<prop name="AIAggroOddsScalar" type="F32" />
+		<prop name="Track Surface Grip" type="U32" />
+		<prop name="Track Surface Abrasiveness" type="U32" />
+        <prop name="TyreWearScalar" type="F32" />
 		<prop name="AIScalarForFuelLaptimeLoss" type="F32" />
 		<prop name="MaxPuddleDepthDriven" type="F32" />
 		<prop name="MaxPuddleDepthRoad" type="F32" />
@@ -130,7 +137,7 @@
         <prop name="Location" data="Hungary" />
         <prop name="Country" data="HU" />
         <prop name="TrackGradeFilter" data="Grade1" />
-        <prop name="PresetFilter" data="Grade1,FormulaV10Gen3,FormulaV8Gen1,FormulaV8Gen2,FormulaReiza,FormulaUltimateGen1,FormulaUltimateGen2,FormulaUltimateGen3,EuroEnduro19,EuroEnduro24,GT3,GT4,LES2025,TrofeoEUSeries2005" />
+        <prop name="PresetFilter" data="Grade1,FormulaV10Gen3,FormulaV8Gen1,FormulaV8Gen2,FormulaReiza,FormulaUltimateGen1,FormulaUltimateGen2,FormulaUltimateGen3,EuroEnduro19,EuroEnduro24,GT1,GT3,GT4,LES2025,TrofeoEUSeries2005" />
         <prop name="Track Type" data="Circuit" />
         <prop name="Oval Type" data="7" />			
         <prop name="Allowed Weather" data="Weather_Clear,Weather_LightCloud,Weather_MedCloud,Weather_HeavyCloud,Weather_Overcast,Weather_LightRain,Weather_Rainy,Weather_Stormy,Weather_SuperStorm,Weather_Foggy,weather_fog_with_rain,weather_heavy_fog,weather_heavy_fog_with_rain,Weather_Hazy,Weather_Random" />
@@ -162,12 +169,19 @@
         <prop name="GrassParticlesOverride" data="" />
         <prop name="LeafParticlesOverride" data="" />
         <prop name="Uses Reflection Flag" data="true" />
+		<prop name="TrackTempMediumTyre" data="36.0" />
+		<prop name="TrackTempHardTyre" data="48.0" />
+		<prop name="AIAggroSlipScalar" data="1.0" />
+		<prop name="AIAggroOddsScalar" data="1.1" />
+		<prop name="Track Surface Grip" data="4" />
+		<prop name="Track Surface Abrasiveness" data="3" />
+        <prop name="TyreWearScalar" data="1.0" />
 		<prop name="AIScalarForFuelLaptimeLoss" data="1.0" />
 		<prop name="MaxPuddleDepthDriven" data="0.02" />
 		<prop name="MaxPuddleDepthRoad" data="0.03" />
 		<prop name="MaxPuddleDepthOffroad" data="0.10" />
-        <prop name="GripBase" data="0.950" />
-        <prop name="GripRange" data="0.0625" />
+        <prop name="GripBase" data="0.960" />
+        <prop name="GripRange" data="0.060" />
         <prop name="Track_Location" data="Hungaroring" />
         <prop name="Track_Variation" data="Hungaroring_GP_2025" />
         <prop name="AI Grip" data="1.0" />
@@ -175,7 +189,7 @@
 		<prop name="ScalarBlueFlagMinDistBack" data="1.0" />
 		<prop name="ScalarAILappedCarDistanceAhead" data="1.1" />
 		<prop name="ScalarAISlowCarDistanceAhead" data="1.0" />
-		<prop name="ScalarAISteerScalarCornerCut" data="0.92" />
+		<prop name="ScalarAISteerScalarCornerCut" data="1.0" />
 		<prop name="ScalarAIPassComplexityCutoffMaxAggression" data="1.25" />
 		<prop name="ScalarAIPassComplexityCutoffMinAggression" data="1.2" />
 		<prop name="ScalarAITTCStraightOvertakeDist" data="1.0" />

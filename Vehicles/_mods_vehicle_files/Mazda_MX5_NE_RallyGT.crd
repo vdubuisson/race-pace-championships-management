@@ -89,7 +89,7 @@
         <prop name="Shadow Texture" data="Mazda_MX5_NE_RallyGT_ambsh.dds" />
         <prop name="Grid Grouping" data="26" />
         <prop name="Vehicle Class" data="Rally GT" />
-        <prop name="Vehicle Group" data="GT4" />
+        <prop name="Vehicle Group" data="WRX" />
         <prop name="Vehicle Shape" data="GT" />
         <prop name="Engine Placement" data="Mid-Front" />
         <prop name="Number of Exhausts" data="2" />

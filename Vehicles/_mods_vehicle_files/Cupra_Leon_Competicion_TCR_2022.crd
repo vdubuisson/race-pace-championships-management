@@ -66,11 +66,11 @@
     </class>
     <data class="VehicleDetails" id="0xD8D56D0">
         <prop name="Name" data="Cupra_Leon_Competicion_TCR_2022" />
-        <prop name="Vehicle Name" data="Cupra Leon Competicion 2022 2022" />
-        <prop name="ShortVehicleName" data="Leon Competicion 2022 2022" />
+        <prop name="Vehicle Name" data="Cupra Leon Competicion 2022" />
+        <prop name="ShortVehicleName" data="Leon Competicion 2022" />
         <prop name="XLASTID" data="636" />
         <prop name="VehicleManufacturer" data="Cupra" />
-        <prop name="VehicleModel" data="Leon Competicion 2022 2022" />
+        <prop name="VehicleModel" data="Leon Competicion 2022" />
         <prop name="Vehicle Render Model" data="Cupra_Leon_Competicion_TCR_2022.vhf" />
         <prop name="Driver Character" data="Cupra_Leon_Competicion_TCR_2022" />
         <prop name="User Overrides Base Helmet" data="helmet_GT_Modern_USER_OVERRIDE" />

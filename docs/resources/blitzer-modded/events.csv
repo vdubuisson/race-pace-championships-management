@@ -42,6 +42,24 @@ ARCA Menards Series (Gen 4),Gateway_OVAL,3 Amigos 250,11,2,TRUE,laps,200,,FALSE
 ARCA Menards Series (Gen 4),Gateway_RC2,Garden State ARCA 150,11,3,FALSE,laps,75,,FALSE
 ARCA Menards Series (Gen 4),Road_America_RC,ModSpace 150,12,1,FALSE,laps,37,,FALSE
 ARCA Menards Series (Gen 4),Indianapolis_2022_Oval,Finale at Indiana,12,3,TRUE,laps,200,,FALSE
+Audi TT Cup Germany,Hockenheim_ShortA,Hockenheim Spring Race Weekend,5,1,TRUE,time,30,,FALSE
+Audi TT Cup Germany,Nurb_GP_2020_Sprint,Nürburgring Spring Race Weekend,5,4,TRUE,time,30,,FALSE
+Audi TT Cup Germany,Red_Bull_Ring_Club,Red Bull Ring Summer Race Weekend,6,4,FALSE,time,30,,FALSE
+Audi TT Cup Germany,Circuit_Zandvoort,Zandvoort Summer Race Weekend,7,2,FALSE,time,30,,FALSE
+Audi TT Cup Germany,Hockenheim_National,Hockenheim Summer Race Weekend,8,1,FALSE,time,30,,FALSE
+Audi TT Cup Germany,Hungaroring_GP_2025,Hungaroring Summer Race Weekend,8,4,FALSE,time,30,,FALSE
+Audi TT Cup Germany,Oschersleben_B_Course,Oschersleben Summer Race Weekend,9,2,FALSE,time,30,,FALSE
+Audi TT Cup Germany,Spielberg_Short,Red Bull Ring Autumn Race Weekend,9,4,TRUE,time,30,,FALSE
+Audi TT Cup Germany,Nurb_GP_2025,Nürburgring Finals Race Weekend,10,2,TRUE,time,30,,FALSE
+Audi TT Cup UK,BrandsHatch_Indy,Brands Hatch Spring Race Weekend,4,2,TRUE,time,30,,FALSE
+Audi TT Cup UK,Snetterton_100,Snetterton Spring Race Weekend,5,4,TRUE,time,30,,FALSE
+Audi TT Cup UK,OultonPark_Island,Oulton Park Spring Weekend,6,1,FALSE,time,30,,FALSE
+Audi TT Cup UK,Donington_Nat,Donington Park Summer Race Weekend,6,2,FALSE,time,30,,FALSE
+Audi TT Cup UK,Knockhill_International,Knockhill Summer Race Weekend,7,3,FALSE,time,30,,FALSE
+Audi TT Cup UK,Silverstone_Natl_2019,Silverstone Summer Race Weekend,8,2,FALSE,time,30,,FALSE
+Audi TT Cup UK,CadwellPark,Cadwell Park Summer Race Weekend,8,3,TRUE,time,30,,FALSE
+Audi TT Cup UK,Snetterton_200,Snetterton Autumn Race Weekend,9,2,FALSE,time,30,,FALSE
+Audi TT Cup UK,Silverstone_GP,Silverstone Finals Race Weekend,10,1,TRUE,time,30,,FALSE
 Aussie Racing Cars Super Series,Bathurst_2020,Mount Panorama First Round,3,1,TRUE,time,20,,FALSE
 Aussie Racing Cars Super Series,Adelaide_Modern,Adelaide Challenge,4,1,TRUE,time,20,,FALSE
 Aussie Racing Cars Super Series,Ruapuna_Park_GP,New Zealand Trip,5,1,TRUE,time,20,,FALSE
@@ -241,6 +259,18 @@ Champ Car World Series,Pocono_RC3,Pocono 300,9,4,TRUE,laps,120,,FALSE
 Champ Car World Series,Indianapolis_2001_Oval,Indianapolis 500,10,1,TRUE,laps,200,,FALSE
 Champ Car World Series,GoianiaOuter,Goiânia 300,10,3,TRUE,laps,185,,FALSE
 Champ Car World Series,Road_Atlanta_2005,Grand Prix of Atlanta,11,1,TRUE,laps,120,,FALSE
+Clio Cup Series,Autodromo_Internacional_do_Algarve,Algarve Cup,4,4,FALSE,time,25,,FALSE
+Clio Cup Series,Hockenheim_National,Hockenheimring Cup,5,2,FALSE,time,25,,FALSE
+Clio Cup Series,Misano_World_Circuit,Misano Cup,5,3,FALSE,time,25,,FALSE
+Clio Cup Series,Spa_Francorchamps_2022,Spa Cup,6,1,FALSE,time,25,,FALSE
+Clio Cup Series,Imola_GP_2018,Imola Cup,7,1,FALSE,time,25,,FALSE
+Clio Cup Series,Mugello_GP,Mugello Cup,7,2,FALSE,time,25,,FALSE
+Clio Cup Series,Circuit_Zandvoort,Zandvoort Cup,7,3,FALSE,time,25,,FALSE
+Clio Cup Series,Circuit_de_Nevers_Magny-Cours,Magny-Cours Cup,8,4,FALSE,time,25,,FALSE
+Clio Cup Series,Circuit_de_Catalunya_NATL_NC,Barcelona Cup,9,2,FALSE,time,25,,FALSE
+Clio Cup Series,Circuit_Ricardo_Tormo_National,Ricardo Tormo Cup,9,3,FALSE,time,25,,FALSE
+Clio Cup Series,Paul_Ricard,Paul Ricard Cup,10,1,FALSE,time,25,,FALSE
+Clio Cup Series,Monza_2020,Monza Cup,10,3,FALSE,time,25,,FALSE
 Copa Classic RS,Taruma_Chicane,Chicane das Relíquias,3,1,TRUE,time,30,,FALSE
 Copa Classic RS,Guapore,A Volta dos Clássicos do Sul,4,2,FALSE,time,30,,FALSE
 Copa Classic RS,Taruma_Internacional,Grande Prêmio dos Clássicos RS,4,3,FALSE,time,30,,FALSE
@@ -311,6 +341,61 @@ F1600,Daytona_Road_Course,Tri-Oval Tussle,6,3,TRUE,time,25,,FALSE
 F1600,Virginia_South,Piedmont Pursuit,7,2,TRUE,time,25,,FALSE
 F1600,Watkins_Glen_S,Finger Lakes Flyer,8,3,TRUE,time,25,,FALSE
 F1600,Road_America_RC,The Kettle Moraine Cup,9,1,TRUE,laps,13,,FALSE
+F2000 Championship Series,Sebring,F2000 Sebring,2,3,FALSE,laps,10,,FALSE
+F2000 Championship Series,Watkins_Glen_GPIL,F2000 Watkins Glen,3,2,FALSE,laps,12,,FALSE
+F2000 Championship Series,Virginia_South,F2000 Virginia South,4,2,FALSE,laps,15,,FALSE
+F2000 Championship Series,Road_Atlanta_2005_short,F2000 Road Atlanta,5,1,FALSE,laps,16,,FALSE
+F2000 Championship Series,Indianapolis_2022_RC,F2000 Indianapolis,6,1,FALSE,laps,14,,FALSE
+F2000 Championship Series,Mosport,F2000 Mosport,6,2,FALSE,laps,12,,FALSE
+F2000 Championship Series,Watkins_Glen_SIL,F2000 Watkins Short,7,1,FALSE,laps,13,,FALSE
+F2000 Championship Series,Road_America_RC,F2000 Road America,8,1,FALSE,laps,10,,FALSE
+F2000 Championship Series,Virginia_North,F2000 Virginia North,8,3,FALSE,laps,13,,FALSE
+Ferrari Challenge Europe (F355),Spa_Francorchamps_1993,Spa Ferrari Days,5,1,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F355),Enna_Pergusa,Pergusa Ferrari Days,6,1,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F355),Circuit_Zandvoort,Zandvoort Ferrari Days,6,4,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F355),Oschersleben_A_Course,Oschersleben Ferrari Days,7,1,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F355),Nurb_GP_2020_Sprint,Nürburgring Ferrari Days,7,3,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F355),Imola_GP_2001,Imola Ferrari Days,8,2,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F355),Donington_GP,Donington Ferrari Days,9,1,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F355),Hockenheim_1988,Hockenheim Ferrari Days,9,4,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F355),Mugello_GP,Finale Internazionale F355,10,2,TRUE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Nurb_GP_2020,Nürburgring Ferrari Days,3,3,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Brno_GP,Brno Ferrari Days,4,2,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Spa_Francorchamps_2020,Spa Ferrari Days,5,2,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Circuit_de_Catalunya_GP,Catalunya Ferrari Days,5,3,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Misano_World_Circuit,Misano Ferrari Days,6,1,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Monza_2020,Monza Ferrari Days,6,2,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Hungaroring_GP_2025,Hungaroging Ferrari Days,6,4,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Circuit_Ricardo_Tormo_National,Valencia Ferrari Days,7,1,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Paul_Ricard,Paul Ricard Ferrari Days,7,3,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Spielberg_Modern,Red Bull Ring Ferrari Days,8,2,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Le_Mans_24h,Le Mans Ferrari Days,9,1,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Silverstone_Intl_2019,Silverstone Ferrari Days,9,4,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Imola_GP_2018,Imola Ferrari Days,10,1,FALSE,time,30,,FALSE
+Ferrari Challenge Europe (F488),Mugello_GP,Finali Mondiali,10,4,TRUE,time,30,,FALSE
+Ferrari Challenge North America (F355),Willow_Springs_International_Raceway,Willow Springs Ferrari Days,3,1,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Sebring,Sebring Ferrari Days,3,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Cleveland_GP,Cleveland Ferrari Days,4,1,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Road_Atlanta_2005,Atlanta Ferrari Days,4,4,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Road_America_RC,America Ferrari Days,5,4,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Montreal_Historic_1991,Montreal Ferrari Days,6,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Watkins_Glen_GP,The Glen Ferrari Days,6,4,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Sonoma_Raceway_National,Sonoma Ferrari Days,7,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Daytona_Road_Course,Daytona Ferrari Days,7,4,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Mosport,Mosport Ferrari Days,8,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Laguna_Seca_2020,Laguna Seca Ferrai Days,9,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F355),Mugello_GP,Finale Internazionale F355,10,2,TRUE,time,30,,FALSE
+Ferrari Challenge North America (F488),Daytona_Road_Course,Daytona Ferrari Days,2,1,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F488),Road_Atlanta,Atlanta Ferrari Days,3,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F488),Sebring,Sebring Ferrari Days,4,1,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F488),Laguna_Seca_2020,Laguna Seca Ferrai Days,5,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F488),Montreal_Modern,Montreal Ferrari Days,6,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F488),Mosport,Mosport Ferrari Days,7,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F488),Watkins_Glen_GP,The Glen Ferrari Days,7,4,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F488),Road_America_RC,Road America Ferrari Days,8,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F488),Indianapolis_2022_RC,Indianapolis Ferrari Days,8,4,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F488),Circuit_of_the_Americas_GP,Americas Ferrari Days,9,2,FALSE,time,30,,FALSE
+Ferrari Challenge North America (F488),Mugello_GP,Finali Mondiali,10,4,TRUE,time,30,,FALSE
 FIA GT Championship,Autodromo_Internacional_do_Algarve,Super Racing Weekend Algarve,2,2,FALSE,laps,107,14:00,FALSE
 FIA GT Championship,CuritibaInternacional,Super Racing Weekend Curitiba,2,3,FALSE,laps,136,13:00,FALSE
 FIA GT Championship,Brno_GP,Super Racing Weekend Brno,3,1,FALSE,laps,93,15:00,FALSE
@@ -882,6 +967,29 @@ Formula Junior Historics North America,Virginia_Full,Virginia Classics,6,1,FALSE
 Formula Junior Historics North America,Circuit_of_the_Americas_GP,Vintage America,6,2,FALSE,time,25,,FALSE
 Formula Junior Historics North America,Laguna_Seca_2020,Corkscrew Classic,7,1,FALSE,time,25,,FALSE
 Formula Junior Historics North America,Sonoma_Raceway_GP,Classic Finale,7,2,FALSE,time,25,,FALSE
+Formula Renault 3.5 Series,Paul_Ricard,3.5 Series Paul Ricard,3,3,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Autodromo_Internacional_do_Algarve,3.5 Series Algarve,4,2,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Circuit_Ricardo_Tormo,3.5 Series Valencia,4,3,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Zolder,3.5 Series Zolder,4,4,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Hungaroring_GP_2025,3.5 Series Hungaroring,5,2,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Azure_Circuit_2021,3.5 Series Monaco,5,3,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Istanbul_GP,3.5 Series Istanbul,5,4,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Silverstone_Intl_2019,3.5 Series Silverstone,6,1,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Brno_GP,3.5 Series Brno,6,3,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Le_Mans_Circuit_Bugatti,3.5 Series Bugatti,7,1,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Misano_World_Circuit,3.5 Series Misano,7,2,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Spielberg_Modern,3.5 Series Spielberg,7,3,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Spa_Francorchamps_2020,3.5 Series Spa,7,4,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Oschersleben_A_Course,3.5 Series Oschersleben,8,1,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Nurb_GP_2020_Sprint,3.5 Series Nürburgring,8,2,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Circuit_of_the_Americas_GP,3.5 Series CotA,8,4,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Hockenheim_GP,3.5 Series Hockenheimring,9,1,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Donington_GP,3.5 Series Donington,9,2,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Circuit_de_Nevers_Magny-Cours,3.5 Series Magny-Cours,9,3,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Cascais,3.5 Series Estoril,10,1,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Monza_2020,3.5 Series Monza,10,2,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Jerez_GP2019,3.5 Series Jerez,10,3,FALSE,time,44,,FALSE
+Formula Renault 3.5 Series,Circuit_de_Catalunya_GP_NC,3.5 Series Barcelona,10,4,FALSE,time,44,,FALSE
 Formula Vee Brasil,Interlagos_GP,Autódromo José Carlos Pace 1,4,1,TRUE,time,15,,FALSE
 Formula Vee Brasil,VeloCitta1,Autódromo Velo Città 1,5,1,TRUE,time,15,,FALSE
 Formula Vee Brasil,Interlagos_GP,Autódromo José Carlos Pace 2,6,2,TRUE,time,15,,FALSE
@@ -981,6 +1089,12 @@ Gold Classic,Taruma_Internacional,Grande Prêmio Internacional de Tarumã,6,2,FA
 Gold Classic,Guapore,O Rugido do Sul Gaúcho,7,1,FALSE,time,30,,FALSE
 Gold Classic,VeloCitta1,A Corrida da Cidade Veloz,7,3,FALSE,time,30,,FALSE
 Gold Classic,CampoGrande1,O Desafio do Pantanal,8,1,TRUE,time,30,,FALSE
+GR Yaris Cup,Zhejiang_International_Circuit,GR Yaris Cup Zhejiang,4,2,TRUE,time,25,,FALSE
+GR Yaris Cup,Zhuhai_International_Circuit,GR Yaris Cup Zhuhai,5,2,TRUE,time,25,,FALSE
+GR Yaris Cup,Fuji_GP,GR Yaris Cup Fuji,6,2,TRUE,time,25,,FALSE
+GR Yaris Cup,Kansai_West,GR Yaris Cup Suzuka,7,2,TRUE,time,25,,FALSE
+GR Yaris Cup,Sportsland_SUGO,GR Yaris Cup SUGO,8,2,TRUE,time,25,,FALSE
+GR Yaris Cup,Losail_International_Circuit,GR Yaris Cup Lusail,9,2,TRUE,time,25,,FALSE
 Gran Turismo Hyper Series,Termas_Rio_Hondo,GT Hyper at Rio Hondo,2,2,FALSE,time,40,10:00,FALSE
 Gran Turismo Hyper Series,VeloCitta1,GT Hyper at Velo Cittá,3,1,FALSE,time,40,15:00,FALSE
 Gran Turismo Hyper Series,Sebring,GT Hyper at Sebring,3,3,FALSE,time,40,20:00,TRUE
@@ -1363,6 +1477,28 @@ Ligier European Series,Le_Mans_24h,Road to Le Mans,6,2,TRUE,time,60,,FALSE
 Ligier European Series,Spa_Francorchamps_2022,Ardennes Endurance Trophy,8,4,TRUE,time,60,,FALSE
 Ligier European Series,Silverstone_GP,British Endurance Masters,9,2,TRUE,time,60,,FALSE
 Ligier European Series,Nurb_GP_2020,Eifel Championship Finale,10,2,TRUE,time,60,,FALSE
+Lotus Cup Europe,Hockenheim_National,Lotus Cup Hockenheim,4,3,FALSE,time,30,,FALSE
+Lotus Cup Europe,Oschersleben_B_Course,Lotus Cup Oschersleben,5,2,FALSE,time,30,,FALSE
+Lotus Cup Europe,Paul_Ricard,Lotus Cup Paul Ricard,5,3,FALSE,time,30,,FALSE
+Lotus Cup Europe,Spa_Francorchamps_2022,Lotus Cup Spa-Francorchamps,6,1,TRUE,time,50,,FALSE
+Lotus Cup Europe,Monza_2020,Lotus Cup Monza,6,2,FALSE,time,30,,FALSE
+Lotus Cup Europe,Imola_GP_2018,Lotus Cup Imola,6,3,FALSE,time,30,,FALSE
+Lotus Cup Europe,Circuit_de_Nevers_Magny-Cours,Lotus Cup Magny-Cours,7,1,FALSE,time,30,,FALSE
+Lotus Cup Europe,TT_Circuit_Assen_2001,Lotus Cup Assen,7,3,FALSE,time,30,,FALSE
+Lotus Cup Europe,Zolder,Lotus Cup Zolder,8,2,FALSE,time,30,,FALSE
+Lotus Cup Europe,BrandsHatch_Indy,Lotus Cup Brands Hatch,8,2,FALSE,time,30,,FALSE
+Lotus Cup Europe,Silverstone_Intl_2019,Lotus Cup Silverstone,9,1,FALSE,time,30,,FALSE
+Lotus Cup Europe,Nurb_GP_2025,Lotus Cup Nürburgring,9,2,TRUE,time,50,,FALSE
+Lotus Cup Europe,Le_Mans_Circuit_Bugatti,Lotus Cup Le Mans Bugatti,9,4,FALSE,time,30,,FALSE
+Lotus Cup USA,Willow_Springs_International_Raceway,Lotus Cup Willow Springs,3,2,FALSE,time,30,,FALSE
+Lotus Cup USA,Circuit_of_the_Americas_National,Lotus Cup CotA,4,4,FALSE,time,30,,FALSE
+Lotus Cup USA,Texas_Motor_Speedway_Road_Course,Lotus Cup Texas,5,2,FALSE,time,30,,FALSE
+Lotus Cup USA,Laguna_Seca_2020,Lotus Cup Laguna Seca,6,4,FALSE,time,30,,FALSE
+Lotus Cup USA,Watkins_Glen_S,Lotus Cup Watkins,7,2,FALSE,time,30,,FALSE
+Lotus Cup USA,Sebring_School,Lotus Cup Sebring,8,4,FALSE,time,30,,FALSE
+Lotus Cup USA,Fontana_SCC,Lotus Cup Auto Club,9,2,FALSE,time,30,,FALSE
+Lotus Cup USA,Virginia_Grand,Lotus Cup Virginia,10,1,FALSE,time,30,,FALSE
+Lotus Cup USA,Sonoma_Raceway_National,Lotus Cup Sonoma,10,4,FALSE,time,30,,FALSE
 Lurani Trophy Formula Junior,Hockenheim_GP,Hockenheim Historic,3,1,FALSE,time,25,,FALSE
 Lurani Trophy Formula Junior,Nurb_GP_2025,Nürburgring Classic,3,2,FALSE,time,25,,FALSE
 Lurani Trophy Formula Junior,Mugello_GP,Gran Premio Storico d'Italia,4,1,FALSE,time,25,,FALSE
@@ -1387,6 +1523,11 @@ Mini Challenge,OultonPark_Fosters,The Island Bend Duel,6,4,FALSE,time,20,,FALSE
 Mini Challenge,Snetterton_300,The Norfolk Flat-Out,7,3,FALSE,time,20,,FALSE
 Mini Challenge,CadwellPark,The Mountain Scramble,8,3,FALSE,time,20,,FALSE
 Mini Challenge,Silverstone_2001_National,Stowe Circuit Shootout,9,4,FALSE,time,20,,FALSE
+Mitsubishi Cup,Zhejiang_International_Circuit,Mitsubishi at Zhejiang,4,3,TRUE,time,20,,FALSE
+Mitsubishi Cup,Zhuhai_International_Circuit,Mitsubishi at Zhuhai,5,3,TRUE,time,20,,FALSE
+Mitsubishi Cup,Fuji_GP,Mitsubishi at Fuji,6,3,TRUE,time,20,,FALSE
+Mitsubishi Cup,Kansai_West,Mitsubishi at Suzuka,7,3,TRUE,time,20,,FALSE
+Mitsubishi Cup,Sportsland_SUGO,Mitsubishi at SUGO,8,3,TRUE,time,20,,FALSE
 Mitsubishi Lancer Cup Brasil Light,GoianiaShort,Lancer Cup Goiânia,2,1,FALSE,time,25,10:00,FALSE
 Mitsubishi Lancer Cup Brasil Light,Cordoba_NATL,Lancer Cup Córdoba,2,2,FALSE,time,25,10:00,FALSE
 Mitsubishi Lancer Cup Brasil Light,Velopark_2010,Lancer Cup Velopark,2,3,FALSE,time,25,10:00,FALSE
@@ -1752,6 +1893,20 @@ Rolex Sports Car Series,Montreal_Modern,Montreal 400k,8,4,FALSE,laps,68,16:00,FA
 Rolex Sports Car Series,Watkins_Glen_GP,Crown Royal 250 at the Glen,9,3,FALSE,laps,166,15:00,FALSE
 Rolex Sports Car Series,Virginia_Full,VIR 400,10,1,FALSE,laps,77,13:00,FALSE
 Rolex Sports Car Series,Road_Atlanta_2005,Grand Prix of Atlanta,11,1,FALSE,time,165,16:00,TRUE
+Škoda Octavia Cup,Hockenheim_National,Hockenheim Weekend,4,1,FALSE,time,25,,FALSE
+Škoda Octavia Cup,Hungaroring_GP_2025,Hungaroring Weekend,5,2,FALSE,time,25,,FALSE
+Škoda Octavia Cup,Spielberg_Modern,Spielberg Weekend,6,1,FALSE,time,25,,FALSE
+Škoda Octavia Cup,Nurb_GP_2020_Sprint,Nürburgring Weekend,7,1,FALSE,time,25,,FALSE
+Škoda Octavia Cup,Brno_GP,Brno Weekend,8,2,FALSE,time,25,,FALSE
+Škoda Octavia Cup,Slovakia_Ring,Slovakia Ring Weekend,9,1,FALSE,time,25,,FALSE
+Škoda Octavia Cup,Oschersleben_B_Course,Oschersleben Weekend,10,2,FALSE,time,25,,FALSE
+Škoda Octavia RS Cup,Hockenheim_National,Hockenheim Weekend,4,1,FALSE,time,25,,FALSE
+Škoda Octavia RS Cup,Hungaroring_GP_2025,Hungaroring Weekend,5,2,FALSE,time,25,,FALSE
+Škoda Octavia RS Cup,Spielberg_Modern,Spielberg Weekend,6,1,FALSE,time,25,,FALSE
+Škoda Octavia RS Cup,Nurb_GP_2020_Sprint,Nürburgring Weekend,7,1,FALSE,time,25,,FALSE
+Škoda Octavia RS Cup,Brno_GP,Brno Weekend,8,2,FALSE,time,25,,FALSE
+Škoda Octavia RS Cup,Slovakia_Ring,Slovakia Ring Weekend,9,1,FALSE,time,25,,FALSE
+Škoda Octavia RS Cup,Oschersleben_B_Course,Oschersleben Weekend,10,2,FALSE,time,25,,FALSE
 Southern Europe GT Championship,Cascais,Estoril Euro Race,3,2,FALSE,time,120,10:00,FALSE
 Southern Europe GT Championship,Monza_2020_Junior,Monza Sprint,4,2,FALSE,laps,20,,FALSE
 Southern Europe GT Championship,Circuit_de_Catalunya_GP,Catalunya Euro Race,5,2,FALSE,time,120,12:00,TRUE

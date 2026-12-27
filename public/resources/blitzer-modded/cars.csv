@@ -91,22 +91,25 @@ team_name,category,model,livery,championship_names,livery_id,model_folder
 ,GT3,Porsche 911 GT3 R,Porsche 911 GT3 R #93,Império Endurance Brasil (2020),57,porsche_991_gt3r
 ,GT3_Gen2,Aston Martin Vantage GT3 Evo,AMR Vantage GT3 Evo #27 (IMSA 2024),"British GT Championship,GT World Challenge America,GT World Challenge Europe,GT World Challenge Sprint,Intercontinental GT Challenge",52,aston_martin_vantage_gt3_evo
 ,GT3_Gen2,Audi R8 LMS GT3 evo II,Audi R8 LMS GT3 evo II #181,Império Endurance Brasil (2023),56,audi_r8_lms_gt3_evo2
-,GT3_Gen2,Audi R8 LMS GT3 evo II,Audi R8 LMS GT3 evo II #24,"IMSA WeatherTech SportsCar Championship,World Endurance Championship",51,audi_r8_lms_gt3_evo2
+,GT3_Gen2,Audi R8 LMS GT3 evo II,Audi R8 LMS GT3 evo II #24,World Endurance Championship,51,audi_r8_lms_gt3_evo2
 ,GT3_Gen2,Audi R8 LMS GT3 evo II,Audi R8 LMS GT3 evo II #33,"Império Endurance Brasil (2023),World Endurance Championship",53,audi_r8_lms_gt3_evo2
 ,GT3_Gen2,BMW M4 GT3,BMW M4 GT3 #10,Império Endurance Brasil (2023),55,bmw_m4_gt3
 ,GT3_Gen2,BMW M4 GT3,BMW M4 GT3 #1a (IMSA 2024),"British GT Championship,GT World Challenge America,GT World Challenge Europe,GT World Challenge Sprint,IMSA WeatherTech SportsCar Championship,Intercontinental GT Challenge,World Endurance Championship",51,bmw_m4_gt3
 ,GT3_Gen2,BMW M4 GT3,BMW M4 GT3 #1b (IMSA 2024),"British GT Championship,GT World Challenge America,GT World Challenge Europe,GT World Challenge Sprint,Intercontinental GT Challenge,World Endurance Championship",52,bmw_m4_gt3
 ,GT3_Gen2,BMW M4 GT3,BMW M4 GT3 #55,Império Endurance Brasil (2023),56,bmw_m4_gt3
-,GT3_Gen2,Lamborghini Huracan GT3 EVO2,Lamborghini Huracan GT3 EVO2 #78 (IMSA 2024),World Endurance Championship,54,lamborghini_huracan_gt3_evo2
-,GT3_Gen2,Lamborghini Huracan GT3 EVO2,Lamborghini Huracan GT3 EVO2 #83 (IMSA 2024),World Endurance Championship,55,lamborghini_huracan_gt3_evo2
+,GT3_Gen2,Ferrari 296 GT3,2023 Cetilar Racing #47 IMSA - Rolex 24 at Daytona,IMSA WeatherTech SportsCar Championship,56,ferrari_296_gt3_cf
+,GT3_Gen2,Ferrari 296 GT3,2024 50 ELMS Formula Racing,World Endurance Championship,58,ferrari_296_gt3_cf
+,GT3_Gen2,Ferrari 296 GT3,2024 57 ELMS Kessel Racing,World Endurance Championship,59,ferrari_296_gt3_cf
+,GT3_Gen2,Ferrari 296 GT3,IMSA 2023 #61 AF Corse,IMSA WeatherTech SportsCar Championship,55,ferrari_296_gt3_cf
+,GT3_Gen2,Ford Mustang GT3,Ford Mustang GT3 #64 Multimatic (IMSA GTD Pro 2024),IMSA WeatherTech SportsCar Championship,55,ford_mustang_gt3_trr2
+,GT3_Gen2,Ford Mustang GT3,Ford Mustang GT3 #65 Multimatic (IMSA GTD Pro 2024),IMSA WeatherTech SportsCar Championship,57,ford_mustang_gt3_trr2
+,GT3_Gen2,Ford Mustang GT3,Ford Mustang GT3 #77 Proton (WEC 2024),World Endurance Championship,52,ford_mustang_gt3_trr2
+,GT3_Gen2,Ford Mustang GT3,Ford Mustang GT3 #88 Proton (WEC 2024),World Endurance Championship,53,ford_mustang_gt3_trr2
 ,GT3_Gen2,McLaren 720S GT3 Evo,McLaren 720S GT3 Evo #25,Império Endurance Brasil (2023),53,mclaren_720s_gt3_evo
 ,GT3_Gen2,McLaren 720S GT3 Evo,McLaren 720S GT3 Evo #32,Império Endurance Brasil (2023),54,mclaren_720s_gt3_evo
 ,GT3_Gen2,McLaren 720S GT3 Evo,McLaren 720S GT3 Evo #41,World Endurance Championship,55,mclaren_720s_gt3_evo
 ,GT3_Gen2,McLaren 720S GT3 Evo,McLaren 720S GT3 Evo #59,World Endurance Championship,56,mclaren_720s_gt3_evo
-,GT3_Gen2,Mercedes-AMG GT3 Evo,Mercedes-AMG GT3 Evo #80 (IMSA 2024),IMSA WeatherTech SportsCar Championship,54,mercedes_amg_gt3_evo
-,GT3_Gen2,Porsche 992 GT3 R,Porsche 992 GT3 R #120 (IMSA 2024),"British GT Championship,GT World Challenge America,GT World Challenge Europe,GT World Challenge Sprint,Intercontinental GT Challenge,World Endurance Championship",55,porsche_992_gt3r
-,GT3_Gen2,Porsche 992 GT3 R,Porsche 992 GT3 R #43 (IMSA 2024),"IMSA WeatherTech SportsCar Championship,World Endurance Championship",51,porsche_992_gt3r
-,GT3_Gen2,Porsche 992 GT3 R,Porsche 992 GT3 R #77 (IMSA 2024),IMSA WeatherTech SportsCar Championship,52,porsche_992_gt3r
+,GT3_Gen2,Porsche 992 GT3 R,Porsche 992 GT3 R #120 (IMSA 2024),"British GT Championship,GT World Challenge America,GT World Challenge Europe,GT World Challenge Sprint,Intercontinental GT Challenge",55,porsche_992_gt3r
 ,GT4,Alpine A110 GT4 Evo,Alpine A110 GT4 Evo #36b,"British GT Championship,GT4 America,GT4 European Series,IMSA Michelin Pilot Challenge,IMSA VP Racing SportsCar Challenge",52,alpine_a110_gt4_evo
 ,GT4,Aston Martin Vantage GT4 Evo,AMR Vantage GT4 Evo #305,"GT4 America,GT4 European Series,IMSA Michelin Pilot Challenge,IMSA VP Racing SportsCar Challenge",55,aston_martin_vantage_gt4_evo
 ,GT4,Audi R8 LMS GT4,Audi R8 LMS GT4 #00,"British GT Championship,GT4 America,GT4 European Series,IMSA Michelin Pilot Challenge,IMSA VP Racing SportsCar Challenge",51,audi_r8_lms_gt4
@@ -244,6 +247,8 @@ A. J. Foyt Racing,F-USA_Gen2,Lola T98/00 Ford-Cosworth,Lola T98 Ford-Cosworth #7
 A. J. Foyt Racing,F-USA_Gen2,Lola T98/00 Ford-Cosworth,Lola T98 Ford-Cosworth #88,CART Championship Series,53,cart_lola_t98
 A. J. Foyt Racing,F-USA_Gen3,Lola B2K00 Ford-Cosworth,Lola B2K00 Ford-Cosworth #11,"Champ Car World Series,Indy NXT,IndyCar Series",52,cart_lola_b2k00_ford
 A. J. Foyt Racing,F-USA_Gen3,Lola B2K00 Ford-Cosworth,Lola B2K00 Ford-Cosworth #29,"Champ Car World Series,Indy NXT,IndyCar Series",53,cart_lola_b2k00_ford
+A. J. Foyt Racing,F2000,Skip Barber Formula 2000 (Regional),Samsung,F2000 Championship Series,73,skip_barber_f2000
+A. J. Foyt Racing,F2000,Skip Barber Formula 2000 (Regional),Samsung,F2000 Championship Series,74,skip_barber_f2000
 A. J. Foyt Racing,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #82,NASCAR Cup Series (Gen 3),83,stock_usa_g1
 A. J. Foyt Racing,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #84,NASCAR Cup Series (Gen 3),84,stock_usa_g1
 A. J. Foyt Racing,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #81,NASCAR Cup Series (Gen 4),83,stock_usa_g2
@@ -266,6 +271,12 @@ Abel Motorsports,F-Vee,Formula Vee Gen1,Elisio Netto #12,Formula Vee North Ameri
 Abel Motorsports,F-Vee,Formula Vee Gen1,Thiago Vaz #2,Formula Vee North America,52,formula_vee
 Abel Motorsports,F-Vee_Gen2,Formula Vee Gen2,Andre Crocci #6,Formula Vee North America (Gen 2),54,formula_vee_gen2
 Abel Motorsports,F-Vee_Gen2,Formula Vee Gen2,Davi Osachuki #35,Formula Vee North America (Gen 2),60,formula_vee_gen2
+Abel Motorsports,F2000,Skip Barber Formula 2000 (Regional),AMD,F2000 Championship Series,51,skip_barber_f2000
+Abel Motorsports,F2000,Skip Barber Formula 2000 (Regional),BlackMagic,F2000 Championship Series,52,skip_barber_f2000
+Action Racing,Octavia Cup,Skoda Octavia Cup,ac_octavia_83,Škoda Octavia RS Cup,72,skoda_octavia_cup_2018
+Action Racing,Octavia Cup,Skoda Octavia Cup,ac_octavia_90,Škoda Octavia RS Cup,73,skoda_octavia_cup_2018
+Action Racing,Octavia Cup 2008,Skoda Octavia Cup 2008,Vorba 23,Škoda Octavia Cup,65,
+Action Racing,Octavia Cup 2008,Skoda Octavia Cup 2008,Vrsinsky 69,Škoda Octavia Cup,66,
 Alan Mann Racing,Procar,BMW M1 Procar,Gold Seal Racing #81,BMW M1 Procar,73,bmw_m1_procar
 Alan Mann Racing,Procar,BMW M1 Procar,Gold Seal Racing #82,BMW M1 Procar,74,bmw_m1_procar
 Alan Mann Racing,TC60S,Chevrolet Corvette C3,Chevrolet Corvette C3 #43,International Championship for Makes,59,corvette_73
@@ -314,6 +325,8 @@ Alpine Track Operations,Super Trofeo,Lamborghini Huracan Super Trofeo EVO2,Lambo
 Alpine Track Operations,Super Trofeo,Lamborghini Huracan Super Trofeo EVO2,Lamborghini Huracan Super Trofeo EVO2 #64,Lamborghini Super Trofeo Europe,68,lamborghini_huracan_supertrofeo_evo2
 Alpine Track Operations,Supercars,McLaren F1 LM,McLaren F1 LM #03,Gran Turismo Super Series,53,mclaren_f1_lm
 Alpine Track Operations,Supercars,McLaren F1 LM,McLaren F1 LM #04,Gran Turismo Super Series,54,mclaren_f1_lm
+Andretti Global,Clio Cup,Renault Clio 5 Cup Phase 2,LFM Martini,Clio Cup Series,67,renault_clio_cup_v
+Andretti Global,Clio Cup,Renault Clio 5 Cup Phase 2,LFM Pink,Clio Cup Series,68,renault_clio_cup_v
 Andretti Global,DPI,Cadillac DPi-VR,Cadillac DPi-V.R #07,IMSA WeatherTech SportsCar Championship (DPi),57,cadillac_dpi-vr
 Andretti Global,DPI,Cadillac DPi-VR,Cadillac DPi-V.R #08,IMSA WeatherTech SportsCar Championship (DPi),58,cadillac_dpi-vr
 Andretti Global,F-3,Dallara F309,Granado Racing #59,USF Pro 2000,64,f309
@@ -331,6 +344,10 @@ Andretti Global,F-USA_Gen1,Lola T95/00 Mercedes-Benz,Lola T95/00 Mercedes-Benz #
 Andretti Global,F-USA_Gen1,Lola T95/00 Mercedes-Benz,Lola T95/00 Mercedes-Benz #14,CART Indy Car World Series,55,cart_lola_t95_mercedes
 Andretti Global,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #22,"Champ Car World Series,IndyCar Series",55,cart_reynard_2ki_ford
 Andretti Global,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #77,"Champ Car World Series,IndyCar Series",56,cart_reynard_2ki_ford
+Andretti Global,f355 series,Ferrari F355 Challenge,Giallo Blu #18,Ferrari Challenge Europe (F355),51,f355_challenge
+Andretti Global,f355 series,Ferrari F355 Challenge,Giallo Blu #19,Ferrari Challenge Europe (F355),52,f355_challenge
+Andretti Global,f488 series,Ferrari 488 Challenge (EU),Formula Racing #157,Ferrari Challenge North America (F488),68,fer488_cha
+Andretti Global,f488 series,Ferrari 488 Challenge (EU),Penske Sportwagen Hamburg #127,Ferrari Challenge North America (F488),67,fer488_cha
 Andretti Global,Group C,Chevrolet Corvette GTP,Chevrolet Corvette GTP #3,World Sports-Prototype Championship,52,corvette_gtp
 Andretti Global,Group C,Chevrolet Corvette GTP,Chevrolet Corvette GTP #4,World Sports-Prototype Championship,53,corvette_gtp
 Andretti Global,GT1_05,Milano GT55,Milano GT55 #11,"American Le Mans Series,Southern Europe GT Championship",53,milano_gt55
@@ -343,6 +360,8 @@ Andretti Global,Hypercars,McLaren Senna,British Racing Green,Gran Turismo Hyper 
 Andretti Global,Hypercars,McLaren Senna,Vision Pure White,Gran Turismo Hyper Series,54,mclaren_senna
 Andretti Global,LMDh,Cadillac V-Series.R,Cadillac V-Series.R #01 (IMSA 2024),"IMSA WeatherTech SportsCar Championship,World Endurance Championship,World Endurance Championship (2023)",51,cadillac_v-series_r
 Andretti Global,LMDh,Cadillac V-Series.R,Cadillac V-Series.R #31 (IMSA 2024),"IMSA WeatherTech SportsCar Championship,World Endurance Championship,World Endurance Championship (2023)",52,cadillac_v-series_r
+Andretti Global,Lotus Cup,Lotus Exige V6 Cup,Team Red Line #26,Lotus Cup USA,75,lotus_exige_430_racing
+Andretti Global,Lotus Cup,Lotus Exige V6 Cup,Team Red Line #27,Lotus Cup USA,76,lotus_exige_430_racing
 Andretti Global,P1,MetalMoro AJR Chevrolet,JLM Racing #28,World Endurance Championship (LMP),51,metalmoro_ajr_chevy
 Andretti Global,P1,MetalMoro AJR Chevrolet,JLM Racing #43,World Endurance Championship (LMP),52,metalmoro_ajr_chevy
 Andretti Global,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #03,Lamborghini Diablo Trophy Anniversary,53,lamborghini_diablo_svr
@@ -369,6 +388,10 @@ Apex Motorsports,SuperV8,Super V8,Apex Motorsports #25,Supercars Championship,61
 Apex Motorsports,SuperV8,Super V8,Apex Motorsports #26,Supercars Championship,62,super_v8
 Apex Precision Competizione,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #20,"Porsche Carrera Cup North America,Porsche Carrera Supercup",55,porsche_991_gt3_2
 Apex Precision Competizione,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #29,"Porsche Carrera Cup North America,Porsche Carrera Supercup",56,porsche_991_gt3_2
+Apex Precision Competizione,f355 series,Ferrari F355 Challenge,Rosso Blu #22,Ferrari Challenge Europe (F355),53,f355_challenge
+Apex Precision Competizione,f355 series,Ferrari F355 Challenge,Rosso Blu #23,Ferrari Challenge Europe (F355),54,f355_challenge
+Apex Precision Competizione,f488 series,Ferrari 488 Challenge (EU),Formula Racing #157,Ferrari Challenge Europe (F488),68,fer488_cha
+Apex Precision Competizione,f488 series,Ferrari 488 Challenge (EU),Penske Sportwagen Hamburg #127,Ferrari Challenge Europe (F488),67,fer488_cha
 Apex Precision Competizione,Group A,BMW M3 Sport Evo Group A,BMW Motorsport #11,Deutsche Tourenwagen Meisterschaft,51,bmw_m3_e30_a
 Apex Precision Competizione,Group A,BMW M3 Sport Evo Group A,BMW Motorsport #22,Deutsche Tourenwagen Meisterschaft,52,bmw_m3_e30_a
 Apex Precision Competizione,GT1_05,Chevrolet Corvette C5-R,Chevrolet Corvette C5-R #50,Speed World Challenge,54,corvette_c5r
@@ -425,8 +448,8 @@ Arcane Racing Group,GT2_05,TVR Tuscan T400R GT2,TVR Tuscan T400R GT2 #5,"Le Mans
 Arcane Racing Group,GT2_05,TVR Tuscan T400R GT2,TVR Tuscan T400R GT2 #6,"Le Mans Endurance Series,Northern Europe GT Championship",52,tvr_tuscan_t400r_gt2
 Arcane Racing Group,GT3,Audi R8 LMS GT3,Audi R8 LMS GT3 #79,"European Le Mans Series,Michelin Le Mans Cup",53,audi_r8_lms_gt3
 Arcane Racing Group,GT3,Audi R8 LMS GT3,Audi R8 LMS GT3 #86,"European Le Mans Series,Michelin Le Mans Cup",54,audi_r8_lms_gt3
-Arcane Racing Group,GT3_Gen2,Chevrolet Corvette Z06 GT3.R,Chevrolet Corvette Z06 GT3.R #3 (IMSA 2024),"GT World Challenge Europe,Intercontinental GT Challenge,Nürburgring Langstrecken-Serie",51,corvette_z06_gt3r
-Arcane Racing Group,GT3_Gen2,Chevrolet Corvette Z06 GT3.R,Chevrolet Corvette Z06 GT3.R #4 (IMSA 2024),"GT World Challenge Europe,Intercontinental GT Challenge,Nürburgring Langstrecken-Serie",52,corvette_z06_gt3r
+Arcane Racing Group,GT3_Gen2,Ford Mustang GT3,Ford Mustang GT3 #77 Proton (WEC 2024),"GT World Challenge Europe,Intercontinental GT Challenge,Nürburgring Langstrecken-Serie",52,ford_mustang_gt3_trr2
+Arcane Racing Group,GT3_Gen2,Ford Mustang GT3,Ford Mustang GT3 #88 Proton (WEC 2024),"GT World Challenge Europe,Intercontinental GT Challenge,Nürburgring Langstrecken-Serie",53,ford_mustang_gt3_trr2
 Arcane Racing Group,GT4,Chevrolet Camaro GT4.R,Camaro GT4.R #49,"GT4 European Series,Nürburgring Langstrecken-Serie",51,camaro_gt4r
 Arcane Racing Group,GT4,Chevrolet Camaro GT4.R,Camaro GT4.R #53,"GT4 European Series,Nürburgring Langstrecken-Serie",52,camaro_gt4r
 Arcane Racing Group,GTE,Chevrolet Corvette C8.R,Chevrolet Corvette C8.R #17,"World Endurance Championship (2023),World Endurance Championship (LMP)",53,corvette_c8r
@@ -457,6 +480,8 @@ Aston Martin,F-Reiza,Formula V8 Gen3,Reizoil G.P. #24,"Formula 1 (V8 Gen 3),Form
 Aston Martin,F-Reiza,Formula V8 Gen3,Reizoil G.P. #25,"Formula 1 (V8 Gen 3),Formula 2",74,formula_reiza
 Aston Martin,F-Ultimate_Gen2,Formula Ultimate Hybrid Gen3,Bond G.P. #3,Formula 1 (Hybrid Gen 3),55,formula_ultimate_2024
 Aston Martin,F-Ultimate_Gen2,Formula Ultimate Hybrid Gen3,Bond G.P. #5,Formula 1 (Hybrid Gen 3),56,formula_ultimate_2024
+Aston Martin,Formula Renault,Formula Renault 3.5,Zeta Corse #21 R. Mavlanov,Formula Renault 3.5 Series,68,formula_renault35
+Aston Martin,Formula Renault,Formula Renault 3.5,Zeta Corse #22 R. Mehri,Formula Renault 3.5 Series,69,formula_renault35
 Astraea Endurance,CopaTruck,Vulkan Truck,Vulkan #83,European Truck Racing Championship,53,ftruck_vulkan
 Astraea Endurance,CopaTruck,Vulkan Truck,Vulkan #85,European Truck Racing Championship,54,ftruck_vulkan
 Astraea Endurance,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #46,Ginetta Junior Championship Europe,65,ginetta_g40_cup
@@ -477,6 +502,8 @@ Astraea Endurance,TSICup,Volkswagen Polo,VW Polo #4,TSI Cup Europe,55,vw_polo
 Astraea Endurance,TSICup,Volkswagen Polo GTS,VW Polo GTS #6,TSI Cup World,57,vw_polo_gts
 Astraea Endurance,TSICup,Volkswagen Virtus,VW Virtus #018,TSI Cup Europe,51,vw_virtus
 Astraea Endurance,TSICup,Volkswagen Virtus GTS,VW Virtus GTS #018,TSI Cup World,51,vw_virtus_gts
+Atlantic Racing Union,f488 series,Ferrari 488 Challenge (EU),Formula Racing #160,Ferrari Challenge North America (F488),69,fer488_cha
+Atlantic Racing Union,f488 series,Ferrari 488 Challenge (EU),Team Zenith Sion - Lausanne #162,Ferrari Challenge North America (F488),70,fer488_cha
 Atlantic Racing Union,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #62,"Ginetta Junior Championship Europe,Ginetta Junior Championship North America,Ginetta Junior Championship UK",69,ginetta_g40_cup
 Atlantic Racing Union,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #66,"Ginetta Junior Championship Europe,Ginetta Junior Championship North America,Ginetta Junior Championship UK",70,ginetta_g40_cup
 Atlantic Racing Union,G55Supercup,Ginetta G55 GT4 Supercup,Valerio Racing #13,Ginetta GT4 Supercup,53,ginetta_g55_gt4
@@ -501,6 +528,8 @@ Atlas Racing Group,GTOpen,Ultima GTR Race,Interlink M-Sport #5,British GT Open,5
 Atlas Racing Group,GTOpen,Ultima GTR Race,Simmersons Motorsports #4,British GT Open,56,ultima_race
 Atlas Racing Group,P4,MCR S2000,MCR S2000 #15,Radical Cup North America,63,mcr2000
 Atlas Racing Group,P4,MCR S2000,MCR S2000 #29,Radical Cup North America,74,mcr2000
+Audi,audittscup,Audi TT Cup,Team Recaro #7,"Audi TT Cup Germany,Audi TT Cup UK",91,audi_tts_racing
+Audi,audittscup,Audi TT Cup,Team Recaro #8,"Audi TT Cup Germany,Audi TT Cup UK",92,audi_tts_racing
 Audi,F-3,Dallara F309,Power On Racing #86,Formula 3,67,f309
 Audi,F-3,Dallara F309,Prop Racing #17,Formula 3,58,f309
 Audi,F-Reiza,Formula V8 Gen3,Zir-Win Motorsport #1,Formula 2,51,formula_reiza
@@ -509,6 +538,10 @@ Audi,F-Ultimate,Formula Ultimate Hybrid Gen2,Racing Edge #28,Formula 1 (Hybrid G
 Audi,F-Ultimate,Formula Ultimate Hybrid Gen2,Racing Edge #29,Formula 1 (Hybrid Gen 2),62,formula_ultimate_2019
 Audi,F-Ultimate_Gen2,Formula Ultimate Hybrid Gen3,Zir-Win Motorsport #17,Formula 1 (Hybrid Gen 3),61,formula_ultimate_2024
 Audi,F-Ultimate_Gen2,Formula Ultimate Hybrid Gen3,Zir-Win Motorsport #28,Formula 1 (Hybrid Gen 3),62,formula_ultimate_2024
+Automotoklub Most,Octavia Cup,Skoda Octavia Cup,ac_octavia_59,Škoda Octavia RS Cup,68,skoda_octavia_cup_2018
+Automotoklub Most,Octavia Cup,Skoda Octavia Cup,ac_octavia_66,Škoda Octavia RS Cup,69,skoda_octavia_cup_2018
+Automotoklub Most,Octavia Cup 2008,Skoda Octavia Cup 2008,Martínek 22,Škoda Octavia Cup,61,
+Automotoklub Most,Octavia Cup 2008,Skoda Octavia Cup 2008,Navrátil 11,Škoda Octavia Cup,62,
 Azzurra Motorsport,Kart125cc,Kart 2-Stroke 125cc Direct,Kart 2-Stroke 125cc Direct #23,OK Karting World Championship,59,kart_01
 Azzurra Motorsport,Kart125cc,Kart 2-Stroke 125cc Direct,Kart 2-Stroke 125cc Direct #25,OK Karting World Championship,60,kart_01
 Azzurra Motorsport,KartGX390,Kart 4-Stroke Race,Kart 4-Stroke Race #60,Ortona Karting Club,73,kart_gx390
@@ -517,6 +550,12 @@ Azzurra Motorsport,KartShifter,Kart 2-Stroke 125cc Shifter,Kart 2-Stroke 125cc S
 Azzurra Motorsport,KartShifter,Kart 2-Stroke 125cc Shifter,Kart 2-Stroke 125cc Shifter #10,KZ Karting World Championship,60,kart_shifter
 Azzurra Motorsport,SuperKart,Superkart 250cc,Superkart 250cc #13,SuperKart World Championship,55,superkart
 Azzurra Motorsport,SuperKart,Superkart 250cc,Superkart 250cc #14,SuperKart World Championship,56,superkart
+Bayside Trackside Services,audittscup,Audi TT Cup,Double Impact Motorsport #78,Audi TT Cup Germany,85,audi_tts_racing
+Bayside Trackside Services,audittscup,Audi TT Cup,Double Impact Motorsport #79,Audi TT Cup Germany,86,audi_tts_racing
+Bayside Trackside Services,f355 series,Ferrari F355 Challenge,Rosso Giallo #86,"Ferrari Challenge Europe (F355),Ferrari Challenge North America (F355)",73,f355_challenge
+Bayside Trackside Services,f355 series,Ferrari F355 Challenge,Rosso Giallo #87,"Ferrari Challenge Europe (F355),Ferrari Challenge North America (F355)",74,f355_challenge
+Bayside Trackside Services,f488 series,Ferrari 488 Challenge (EU),CDP #20,"Ferrari Challenge Europe (F488),Ferrari Challenge North America (F488)",51,fer488_cha
+Bayside Trackside Services,f488 series,Ferrari 488 Challenge (EU),CDP #25,"Ferrari Challenge Europe (F488),Ferrari Challenge North America (F488)",53,fer488_cha
 Bayside Trackside Services,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #50,Ginetta Junior Championship North America,66,ginetta_g40_cup
 Bayside Trackside Services,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #53,Ginetta Junior Championship North America,67,ginetta_g40_cup
 Bayside Trackside Services,Group A,BMW M3 Sport Evo Group A,Schneider Sports #20,Deutsche Tourenwagen Meisterschaft,55,bmw_m3_e30_a
@@ -525,6 +564,10 @@ Bayside Trackside Services,GTR_04,BMW M3 E46 GTR,BMW M3 E46 GTR #58,"BFGoodrich 
 Bayside Trackside Services,GTR_04,BMW M3 E46 GTR,BMW M3 E46 GTR #64,"BFGoodrich Langstreckenmeisterschaft,Rolex Sports Car Series",58,bmw_m3_gtr
 Bayside Trackside Services,Hypercars,Aston Martin Valkyrie,Carbon Red,Gran Turismo Hyper Series,61,aston_martin_valkyrie
 Bayside Trackside Services,Hypercars,Aston Martin Valkyrie,Magnetic Silver,Gran Turismo Hyper Series,56,aston_martin_valkyrie
+Bayside Trackside Services,Lotus Cup,Lotus Exige V6 Cup,Team Alpinestars #17,Lotus Cup Europe,71,lotus_exige_430_racing
+Bayside Trackside Services,Lotus Cup,Lotus Exige V6 Cup,Team Alpinestars #18,Lotus Cup Europe,72,lotus_exige_430_racing
+Bayside Trackside Services,Lotus Cup,Lotus Exige V6 Cup,Team Momo #34,Lotus Cup USA,79,lotus_exige_430_racing
+Bayside Trackside Services,Lotus Cup,Lotus Exige V6 Cup,Team Momo #35,Lotus Cup USA,80,lotus_exige_430_racing
 Bayside Trackside Services,Street,Chevrolet Camaro SS,Chevrolet Camaro SS #05,Gran Turismo Street Series,55,camaro_ss
 Bayside Trackside Services,Street,Chevrolet Camaro SS,Chevrolet Camaro SS #06,Gran Turismo Street Series,56,camaro_ss
 Bayside Trackside Services,Supercars,Audi R8 V10 GT,Goodwood Green,Gran Turismo Super Series,55,audi_r8_v10_gt
@@ -533,14 +576,30 @@ Bebeto Tyres,ARC_Cam,ARC Camaro,Bebeto Tyres #41,Aussie Racing Cars Super Series
 Bebeto Tyres,ARC_Cam,ARC Camaro,Bebeto Tyres #42,Aussie Racing Cars Super Series,66,arc_camaro
 Bebeto Tyres,SuperV8,Super V8,Bebeto Tyres #36,Supercars Championship,71,super_v8
 Bebeto Tyres,SuperV8,Super V8,Bebeto Tyres #37,Supercars Championship,72,super_v8
+Bersmann Motorsport,audittscup,Audi TT Cup,Bersmann Motorsport #25,Audi TT Cup Germany,83,audi_tts_racing
+Bersmann Motorsport,audittscup,Audi TT Cup,Bersmann Motorsport #26,Audi TT Cup Germany,84,audi_tts_racing
+Bersmann Motorsport,Clio Cup,Renault Clio 5 Cup Phase 2,1 Pekar Bohemia,Clio Cup Series,52,renault_clio_cup_v
+Bersmann Motorsport,Clio Cup,Renault Clio 5 Cup Phase 2,Clio Cup Series,Clio Cup Series,51,renault_clio_cup_v
+Bersmann Motorsport,Octavia Cup,Skoda Octavia Cup,11_tomas_pekar,Škoda Octavia RS Cup,51,skoda_octavia_cup_2018
+Bersmann Motorsport,Octavia Cup,Skoda Octavia Cup,Maciej Laszkiewicz 17,Škoda Octavia RS Cup,52,skoda_octavia_cup_2018
+Bersmann Motorsport,Octavia Cup 2008,Skoda Octavia Cup 2008,Brejla 4,Škoda Octavia Cup,51,
+Bersmann Motorsport,Octavia Cup 2008,Skoda Octavia Cup 2008,Promo Car,Škoda Octavia Cup,52,
+Bill B. Motorsport,Lotus Cup,Lotus Exige V6 Cup,Team KN #68,Lotus Cup USA,89,lotus_exige_430_racing
+Bill B. Motorsport,Lotus Cup,Lotus Exige V6 Cup,Team KN #69,Lotus Cup USA,90,lotus_exige_430_racing
 Black Wolf RX,F-Dirt,Formula Dirt,Formula Dirt #001,Autocross World Championship,51,formula_dirt
 Black Wolf RX,F-Dirt,Formula Dirt,Formula Dirt #05,Autocross World Championship,52,formula_dirt
 Black Wolf RX,Kartcross,Kart Cross,Kart Cross #1,Kart Cross World Championship,51,rally_kart
 Black Wolf RX,Kartcross,Kart Cross,Kart Cross #2,Kart Cross World Championship,52,rally_kart
 Black Wolf RX,RX,Citroen DS3 RX,Citroen DS3 RX #10,World Rallycross Championship,51,citroen_ds3_rx
 Black Wolf RX,RX,Citroen DS3 RX,Citroen DS3 RX #18,World Rallycross Championship,52,citroen_ds3_rx
+Blackhawk Apex Racing,f355 series,Ferrari F355 Challenge,Rosso Bianco #2,Ferrari Challenge North America (F355),57,f355_challenge
+Blackhawk Apex Racing,f355 series,Ferrari F355 Challenge,Rosso Bianco #3,Ferrari Challenge North America (F355),58,f355_challenge
+Blackwood Racing Systems,audittscup,Audi TT Cup,Descksbern Motorsport #80,Audi TT Cup Germany,81,audi_tts_racing
+Blackwood Racing Systems,audittscup,Audi TT Cup,Descksbern Motorsport #81,Audi TT Cup Germany,82,audi_tts_racing
 Blackwood Racing Systems,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #16,"Porsche Carrera Cup North America,Porsche Carrera Cup UK,Porsche Carrera Supercup",54,porsche_991_gt3
 Blackwood Racing Systems,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #14,"Porsche Carrera Cup North America,Porsche Carrera Cup UK,Porsche Carrera Supercup",54,porsche_991_gt3_2
+Blackwood Racing Systems,f355 series,Ferrari F355 Challenge,Nero Verde #8,Ferrari Challenge North America (F355),65,f355_challenge
+Blackwood Racing Systems,f355 series,Ferrari F355 Challenge,Nero Verde #9,Ferrari Challenge North America (F355),66,f355_challenge
 Blackwood Racing Systems,Group A,Audi V8 quattro DTM,Audi V8 quattro DTM #1,Deutsche Tourenwagen Meisterschaft,51,audi_v8_dtm
 Blackwood Racing Systems,Group A,Audi V8 quattro DTM,Audi V8 quattro DTM #2,Deutsche Tourenwagen Meisterschaft,52,audi_v8_dtm
 Blackwood Racing Systems,GT1_05,Dodge Viper GTS-R,Dodge Viper GTS-R #36,"BFGoodrich Langstreckenmeisterschaft,Speed World Challenge",55,dodge_viper_gts_r
@@ -601,6 +660,10 @@ Blau Motorsport,StockCarV8_2023,Chevrolet Cruze Stock Car 2023,Blau Motorsport -
 Blau Motorsport,StockCarV8_2023,Chevrolet Cruze Stock Car 2023,Blau Motorsport - F.Fraga #74,"Stock Car Pro Series (2023),Turismo Carretera",64,stock_cruze_23
 Blau Motorsport,StockCarV8_2024,Chevrolet Cruze Stock Car 2024,Blau Motorsport - A.Khodair #18,Stock Car Pro Series,63,stock_cruze_24
 Blau Motorsport,StockCarV8_2024,Chevrolet Cruze Stock Car 2024,Blau Motorsport - F.Fraga #88,Stock Car Pro Series,64,stock_cruze_24
+Blue Cross Co.,f488 series,Ferrari 488 Challenge (EU),Formula Racing #198,Ferrari Challenge North America (F488),74,fer488_cha
+Blue Cross Co.,f488 series,Ferrari 488 Challenge (EU),Rossocorsa #193,Ferrari Challenge North America (F488),73,fer488_cha
+Blue Cross Co.,Lotus Cup,Lotus Exige V6 Cup,Team HR #49,Lotus Cup USA,85,lotus_exige_430_racing
+Blue Cross Co.,Lotus Cup,Lotus Exige V6 Cup,Team HR #50,Lotus Cup USA,86,lotus_exige_430_racing
 Blue Ridge Mini Team,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #1,"IMSA Michelin Pilot Challenge,Mini Challenge",52,mini_cooper
 Blue Ridge Mini Team,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #3,"IMSA Michelin Pilot Challenge,Mini Challenge",53,mini_cooper
 Blue Ridge Speed Co.,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #10,"ARCA Menards Series (Gen 3),NASCAR Cup Series (Gen 3),NASCAR Second Division (Gen 3)",58,stock_usa_g1
@@ -637,6 +700,8 @@ Brabham Racing Organisation,F-Vintage_Gen2,Formula Vintage Gen2 Model4,Bradley M
 Brabham Racing Organisation,F-Vintage_Gen2,Formula Vintage Gen2 Model4,Bradley Motorsports #4,Formula 1 (Vintage Gen 2),52,brabham_bt26
 Brabham Racing Organisation,FE-G1,Formula Edge Model1,EuroTech Racing #11,Formula 1 (Edge),51,formula_edge_g1m1
 Brabham Racing Organisation,FE-G1,Formula Edge Model1,EuroTech Racing #12,Formula 1 (Edge),52,formula_edge_g1m1
+Breakell-Lane Engineering,audittscup,Audi TT Cup,Team SuperPro #35,Audi TT Cup UK,75,audi_tts_racing
+Breakell-Lane Engineering,audittscup,Audi TT Cup,Team SuperPro #36,Audi TT Cup UK,76,audi_tts_racing
 Breakell-Lane Engineering,Cat_Academy,Caterham Academy,Caterham Academy - Mark Roberts #02,Caterham Academy,54,caterham_academy
 Breakell-Lane Engineering,Cat_Academy,Caterham Academy,Caterham Academy - Omar Uppen #01,Caterham Academy,53,caterham_academy
 Breakell-Lane Engineering,Cat_Superlight,Caterham Superlight,Caterham Superlight #1,Caterham Seven Championship,53,caterham_superlight
@@ -655,6 +720,8 @@ Breakell-Lane Engineering,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #32,Mini
 Breakell-Lane Engineering,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #60,Mini Challenge,68,mini_cooper
 Brickyard Performance Lab,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #65,Porsche Carrera Cup North America,57,porsche_991_gt3
 Brickyard Performance Lab,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #70,Porsche Carrera Cup North America,59,porsche_991_gt3_2
+Brickyard Performance Lab,f488 series,Ferrari 488 Challenge (EU),HR Owen #93,Ferrari Challenge North America (F488),60,fer488_cha
+Brickyard Performance Lab,f488 series,Ferrari 488 Challenge (EU),Stratstone #92,Ferrari Challenge North America (F488),59,fer488_cha
 Brickyard Performance Lab,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #17,Ginetta Junior Championship North America,56,ginetta_g40_cup
 Brickyard Performance Lab,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #22,Ginetta Junior Championship North America,57,ginetta_g40_cup
 Brickyard Performance Lab,GT2_05,Porsche 996 GT3 RSR,Porsche 996 GT3 RSR #52,Rolex Sports Car Series,55,porsche_996_gt3rsr
@@ -703,6 +770,8 @@ British Racing Motors,F-V8_Gen2,Formula V8 Gen2 Model1,Deutsch Zir-Win Motorspor
 British Racing Motors,F-V8_Gen2,Formula V8 Gen2 Model1,Deutsch Zir-Win Motorsport #4,Formula 1 (V8 Gen 2),54,formula_v8_g2
 British Racing Motors,FE-G1,Formula Edge Model3,Zir-Win Motorsport #29,Formula 1 (Edge),59,formula_edge_g1m3
 British Racing Motors,FE-G1,Formula Edge Model3,Zir-Win Motorsport #30,Formula 1 (Edge),60,formula_edge_g1m3
+British Racing Motors,Formula Renault,Formula Renault 3.5,DAMS #1 C. Sainz Jr.,Formula Renault 3.5 Series,51,formula_renault35
+British Racing Motors,Formula Renault,Formula Renault 3.5,DAMS #2 N. Nato,Formula Renault 3.5 Series,52,formula_renault35
 Brookfield Motorsports,ARC_Cam,ARC Camaro,Brookfield Motorsports #72,Aussie Racing Cars Super Series,69,arc_camaro
 Brookfield Motorsports,ARC_Cam,ARC Camaro,Brookfield Motorsports #73,Aussie Racing Cars Super Series,70,arc_camaro
 Brookfield Motorsports,SuperV8,Super V8,Brookfield Motorsports #27,Supercars Championship,63,super_v8
@@ -725,6 +794,12 @@ Cape Motorsports,F-Vee,Formula Vee Gen1,2018 Promo livery #7,Formula Vee North A
 Cape Motorsports,F-Vee,Formula Vee Gen1,Trevor Carmody #3,Formula Vee North America,53,formula_vee
 Cape Motorsports,F-Vee_Gen2,Formula Vee Gen2,David D'amico #77,Formula Vee North America (Gen 2),62,formula_vee_gen2
 Cape Motorsports,F-Vee_Gen2,Formula Vee Gen2,Gabriel Andrade #99,Formula Vee North America (Gen 2),64,formula_vee_gen2
+Cape Motorsports,F2000,Skip Barber Formula 2000 (Regional),Lenovo,F2000 Championship Series,54,skip_barber_f2000
+Cape Motorsports,F2000,Skip Barber Formula 2000 (Regional),Lenovo,F2000 Championship Series,55,skip_barber_f2000
+Carpek Service,Octavia Cup,Skoda Octavia Cup,Jonas Karklys 22,Škoda Octavia RS Cup,58,skoda_octavia_cup_2018
+Carpek Service,Octavia Cup,Skoda Octavia Cup,Tereza Zajíčková 69,Škoda Octavia RS Cup,60,skoda_octavia_cup_2018
+Carpek Service,Octavia Cup 2008,Skoda Octavia Cup 2008,Hájková 77,Škoda Octavia Cup,55,
+Carpek Service,Octavia Cup 2008,Skoda Octavia Cup 2008,Janák 1,Škoda Octavia Cup,56,
 Catalyst Motorsports,GT1_05,Milano GT55,Milano GT55 #4,Southern Europe GT Championship,51,milano_gt55
 Catalyst Motorsports,GT1_05,Milano GT55,Milano GT55 #6,Southern Europe GT Championship,52,milano_gt55
 Catalyst Motorsports,GT2_05,Milano GT36,Milano GT36 #31,British GT Championship (00's),55,milano_gt36
@@ -804,6 +879,10 @@ Cavaleiro Sports,StockCarV8_2024,Chevrolet Cruze Stock Car 2024,Cavaleiro Sports
 Cavaleiro Sports,StockCarV8_2024,Chevrolet Cruze Stock Car 2024,Cavaleiro Sports - N.Piquet Jr. #33,Stock Car Pro Series,60,stock_cruze_24
 Cavaleiro Sports,STT,Super Trophy Trucks,Super Trophy Trucks #8,Super Trophy Trucks,55,super_trophy_truck
 Cavaleiro Sports,STT,Super Trophy Trucks,Super Trophy Trucks #9,Super Trophy Trucks,56,super_trophy_truck
+Cavalieri Rosso Group,f355 series,Ferrari F355 Challenge,Rosso Bianco #2,Ferrari Challenge Europe (F355),57,f355_challenge
+Cavalieri Rosso Group,f355 series,Ferrari F355 Challenge,Rosso Bianco #3,Ferrari Challenge Europe (F355),58,f355_challenge
+Cavalieri Rosso Group,f488 series,Ferrari 488 Challenge (EU),Kessel Racing #102,"Ferrari Challenge Europe (F488),Ferrari Challenge North America (F488)",63,fer488_cha
+Cavalieri Rosso Group,f488 series,Ferrari 488 Challenge (EU),Kessel Racing #112,"Ferrari Challenge Europe (F488),Ferrari Challenge North America (F488)",64,fer488_cha
 Cavalieri Rosso Group,GT1,McLaren F1 GTR,McLaren F1 GTR #01,BPR Global GT Series,51,mclaren_f1_gtr
 Cavalieri Rosso Group,GT1,McLaren F1 GTR,McLaren F1 GTR #02,BPR Global GT Series,52,mclaren_f1_gtr
 Cavalieri Rosso Group,GT1_05,Maserati MC12 GT1,Maserati MC12 GT1 #61,"FIA GT Championship,FIA GT1 World Championship",53,maserati_mc12_gt1
@@ -841,6 +920,8 @@ Chip Ganassi Racing,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #85,NASCAR Cup 
 Chip Ganassi Racing,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #88,NASCAR Cup Series (Next Gen),86,stock_usa_g3
 Circuitus Legacy Racing,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #00,"Porsche Carrera Cup North America,Porsche Carrera Supercup",52,porsche_991_gt3
 Circuitus Legacy Racing,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #98,"Porsche Carrera Cup North America,Porsche Carrera Supercup",62,porsche_991_gt3
+Circuitus Legacy Racing,f355 series,Ferrari F355 Challenge,Azzurro #177,Ferrari Challenge North America (F355),77,f355_challenge
+Circuitus Legacy Racing,f355 series,Ferrari F355 Challenge,Azzurro #178,Ferrari Challenge North America (F355),78,f355_challenge
 Circuitus Legacy Racing,Group A,Audi V8 quattro DTM,Audi V8 quattro DTM #46,Deutsche Tourenwagen Meisterschaft,53,audi_v8_dtm
 Circuitus Legacy Racing,Group A,Audi V8 quattro DTM,Audi V8 quattro DTM #7,Deutsche Tourenwagen Meisterschaft,54,audi_v8_dtm
 Circuitus Legacy Racing,GT1_05,Dodge Viper GTS-R,Dodge Viper GTS-R #12,"American Le Mans Series,BFGoodrich Langstreckenmeisterschaft,Northern Europe GT Championship,Speed World Challenge",53,dodge_viper_gts_r
@@ -923,6 +1004,8 @@ Cotswold Precision Racing,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #10,Mini
 Cotswold Precision Racing,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #6,Mini Challenge,55,mini_cooper
 Cotswold Precision Racing,P4,MCR S2000,MCR S2000 #21,Radical Cup Europe,67,mcr2000
 Cotswold Precision Racing,P4,MCR S2000,MCR S2000 #22,Radical Cup Europe,68,mcr2000
+Crescent Ridge Speedworks,f355 series,Ferrari F355 Challenge,Rosso Blu #22,Ferrari Challenge North America (F355),53,f355_challenge
+Crescent Ridge Speedworks,f355 series,Ferrari F355 Challenge,Rosso Blu #23,Ferrari Challenge North America (F355),54,f355_challenge
 Crown Racing,CopaClassicB,Gol Classic B,Gol Classic B #18,Copa Classic RS,53,gol_classicb
 Crown Racing,CopaClassicB,Gol Classic B,Gol Classic B #19,Copa Classic RS,54,gol_classicb
 Crown Racing,CopaClassicFL,Gol Classic FL,Gol Classic FL #28,Gold Classic,54,gol_classica
@@ -990,6 +1073,8 @@ Cusick Morgan Motorsports,F-Vee,Formula Vee Gen1,Renan Casseta #08,Formula Vee N
 Cusick Morgan Motorsports,F-Vee,Formula Vee Gen1,Saulo Soares #09,Formula Vee North America,56,formula_vee
 Cusick Morgan Motorsports,F-Vee_Gen2,Formula Vee Gen2,Guilherme Putnoki #7,Formula Vee North America (Gen 2),55,formula_vee_gen2
 Cusick Morgan Motorsports,F-Vee_Gen2,Formula Vee Gen2,Jackson Brito #3,Formula Vee North America (Gen 2),53,formula_vee_gen2
+Cusick Morgan Motorsports,F2000,Skip Barber Formula 2000 (Regional),Lenovo,F2000 Championship Series,56,skip_barber_f2000
+Cusick Morgan Motorsports,F2000,Skip Barber Formula 2000 (Regional),Lenovo,F2000 Championship Series,57,skip_barber_f2000
 Dale Coyne Racing,F-3,Dallara F301,Anderson Motorsport #19,USF Pro 2000,51,f301
 Dale Coyne Racing,F-3,Dallara F301,Anderson Motorsport #21,USF Pro 2000,52,f301
 Dale Coyne Racing,F-Inter,Formula Inter MG-15,F.Inter MG-15 #6,USF2000,57,formula_inter
@@ -1006,6 +1091,8 @@ Dale Coyne Racing,F-USA_Gen2,Reynard 98i Toyota,Reynard 98i Toyota #25,CART Cham
 Dale Coyne Racing,F-USA_Gen2,Reynard 98i Toyota,Reynard 98i Toyota #36,CART Championship Series,54,cart_reynard_98i_toyota
 Dale Coyne Racing,F-USA_Gen3,Lola B2K00 Toyota,Lola B2K00 Toyota #1,"Champ Car World Series,Indy NXT,IndyCar Series",51,cart_lola_b2k00_toyota
 Dale Coyne Racing,F-USA_Gen3,Lola B2K00 Toyota,Lola B2K00 Toyota #9,"Champ Car World Series,Indy NXT,IndyCar Series",52,cart_lola_b2k00_toyota
+Dale Coyne Racing,F2000,Skip Barber Formula 2000 (Regional),Canon,F2000 Championship Series,53,skip_barber_f2000
+Dale Coyne Racing,F2000,Skip Barber Formula 2000 (Regional),McLaren,F2000 Championship Series,58,skip_barber_f2000
 Delta Racing Academy,Kart125cc,Kart 2-Stroke 125cc Direct,Kart 2-Stroke 125cc Direct #98,OK Karting World Championship,69,kart_01
 Delta Racing Academy,Kart125cc,Kart 2-Stroke 125cc Direct,Kart 2-Stroke 125cc Direct #99,OK Karting World Championship,70,kart_01
 Delta Racing Academy,KartShifter,Kart 2-Stroke 125cc Shifter,Kart 2-Stroke 125cc Shifter #23,KZ Karting World Championship,69,kart_shifter
@@ -1028,6 +1115,8 @@ Dreyer & Reinbold Racing,F-USA_Gen2,Reynard 98i Ford-Cosworth,Reynard 98i Ford-C
 Dreyer & Reinbold Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #22,Indy NXT,55,cart_reynard_2ki_ford
 Dreyer & Reinbold Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #40,"Champ Car World Series,Indy NXT,IndyCar Series",51,cart_reynard_2ki_ford
 Dreyer & Reinbold Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #41,"Champ Car World Series,IndyCar Series",52,cart_reynard_2ki_ford
+Dreyer & Reinbold Racing,F2000,Skip Barber Formula 2000 (Regional),Heikki360,F2000 Championship Series,59,skip_barber_f2000
+Dreyer & Reinbold Racing,F2000,Skip Barber Formula 2000 (Regional),MonsterEnergy,F2000 Championship Series,60,skip_barber_f2000
 Dreyer & Reinbold Racing,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #88,NASCAR Cup Series (Gen 3),87,stock_usa_g1
 Dreyer & Reinbold Racing,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #89,NASCAR Cup Series (Gen 3),88,stock_usa_g1
 Dreyer & Reinbold Racing,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #90,NASCAR Cup Series (Gen 4),87,stock_usa_g2
@@ -1056,6 +1145,8 @@ Ecurie Francorchamps,TC60S2,MINI Cooper S 1965,MINI Cooper S #4,International Ch
 Ecurie Francorchamps,TC60S2,MINI Cooper S 1965,MINI Cooper S #5,International Championship for GT Manufacturers,54,mini_coopers_1965
 Ecurie Francorchamps,TC70S,Pessio Garage Carpi RS31 Gr.2 Class 5000cc,mille_3,World Championship for Makes,53,pessio_carpi_rs31
 Ecurie Francorchamps,TC70S,Pessio Garage Carpi RS31 Gr.2 Class 5000cc,nigiri_123,World Championship for Makes,54,pessio_carpi_rs31
+Ecurie Jacquelin,Clio Cup,Renault Clio 5 Cup Phase 2,LFM R.S.,Clio Cup Series,71,renault_clio_cup_v
+Ecurie Jacquelin,Clio Cup,Renault Clio 5 Cup Phase 2,LFM Shell,Clio Cup Series,72,renault_clio_cup_v
 Ed Carpenter Racing,F-Junior,Formula Junior,F-Junior #22,Formula Junior Historics North America,61,formula_junior
 Ed Carpenter Racing,F-Junior,Formula Junior,F-Junior #33,Formula Junior Historics North America,62,formula_junior
 Ed Carpenter Racing,F-USA_2023,Formula USA 2023,F-USA 2023 #09,NTT IndyCar,60,formula_usa_2023
@@ -1197,6 +1288,14 @@ Eurofarma RC,StockCarV8_2023,Chevrolet Cruze Stock Car 2023,Eurofarma RC - D.Ser
 Eurofarma RC,StockCarV8_2023,Chevrolet Cruze Stock Car 2023,Eurofarma RC - R.Mauricio #90,"Stock Car Pro Series (2023),Turismo Carretera",66,stock_cruze_23
 Eurofarma RC,StockCarV8_2024,Chevrolet Cruze Stock Car 2024,Eurofarma RC - D.Serra #29,Stock Car Pro Series,65,stock_cruze_24
 Eurofarma RC,StockCarV8_2024,Chevrolet Cruze Stock Car 2024,Eurofarma RC - R.Mauricio #90,Stock Car Pro Series,66,stock_cruze_24
+Evans Racing,audittscup,Audi TT Cup,Descksbern Motorsport #80,Audi TT Cup UK,81,audi_tts_racing
+Evans Racing,audittscup,Audi TT Cup,Descksbern Motorsport #81,Audi TT Cup UK,82,audi_tts_racing
+Evans Racing,Clio Cup,Renault Clio 5 Cup Phase 2,23 Gustin Bohemia,Clio Cup Series,53,renault_clio_cup_v
+Evans Racing,Clio Cup,Renault Clio 5 Cup Phase 2,29 Dziwok Bohemia,Clio Cup Series,54,renault_clio_cup_v
+Evans Racing,Lotus Cup,Lotus Exige V6 Cup,Team Momo #34,Lotus Cup Europe,79,lotus_exige_430_racing
+Evans Racing,Lotus Cup,Lotus Exige V6 Cup,Team Momo #35,Lotus Cup Europe,80,lotus_exige_430_racing
+Exotic Motors Alliance,f355 series,Ferrari F355 Challenge,Bianco Rosso #66,Ferrari Challenge North America (F355),69,f355_challenge
+Exotic Motors Alliance,f355 series,Ferrari F355 Challenge,Bianco Rosso #67,Ferrari Challenge North America (F355),70,f355_challenge
 Exotic Motors Alliance,GT1_05,Lamborghini Murcielago R-GT,Lamborghini Murcielago R-GT #42,GT Revival Series,55,lamborghini_murcielago_r_gt
 Exotic Motors Alliance,GT1_05,Lamborghini Murcielago R-GT,Lamborghini Murcielago R-GT #45,GT Revival Series,56,lamborghini_murcielago_r_gt
 Exotic Motors Alliance,GT1_05,Saleen S7-R GT1,Saleen S7-R GT1 #90,"American Le Mans Series,FIA GT Championship,FIA GT1 World Championship,Le Mans Endurance Series,Southern Europe GT Championship,Speed World Challenge",51,saleen_s7r_gt1
@@ -1209,6 +1308,10 @@ Exotic Motors Alliance,LMP1_05,Courage C60 Hybrid,Courage C60 Hybrid #00,Le Mans
 Exotic Motors Alliance,LMP1_05,Courage C60 Hybrid,Courage C60 Hybrid #5,Le Mans Endurance Series,52,courage_c60
 Exotic Motors Alliance,Super Trofeo,Lamborghini Huracan Super Trofeo EVO2,Lamborghini Huracan Super Trofeo EVO2 #10,"Lamborghini Super Trofeo Europe,Lamborghini Super Trofeo North America",55,lamborghini_huracan_supertrofeo_evo2
 Exotic Motors Alliance,Super Trofeo,Lamborghini Huracan Super Trofeo EVO2,Lamborghini Huracan Super Trofeo EVO2 #15,"Lamborghini Super Trofeo Europe,Lamborghini Super Trofeo North America",56,lamborghini_huracan_supertrofeo_evo2
+Feihu Racing,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 11,GR Yaris Cup,61,toyota_gr_yaris_todos
+Feihu Racing,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 12,GR Yaris Cup,62,toyota_gr_yaris_todos
+Feihu Racing,LancerCup,Mitsubishi Lancer R,Carbons #30,Mitsubishi Cup,60,mitsubishi_lancerr
+Feihu Racing,LancerCup,Mitsubishi Lancer R,Hakino Motorsport #27,Mitsubishi Cup,59,mitsubishi_lancerr
 Flatland Autosport,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #22,"ARCA Menards Series (Gen 3),NASCAR Cup Series (Gen 3),NASCAR Second Division (Gen 3)",65,stock_usa_g1
 Flatland Autosport,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #25,"ARCA Menards Series (Gen 3),NASCAR Cup Series (Gen 3),NASCAR Second Division (Gen 3)",66,stock_usa_g1
 Flatland Autosport,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #25,"ARCA Menards Series (Gen 4),NASCAR Cup Series (Gen 4),NASCAR Euro Series (Gen 4),NASCAR Second Division (Gen 4)",65,stock_usa_g2
@@ -1223,16 +1326,24 @@ Flint Hills Raceworks,F-Vee,Formula Vee Gen1,Antonio Vieira Souza #17,Formula Ve
 Flint Hills Raceworks,F-Vee,Formula Vee Gen1,Luis Albinati #13,Formula Vee North America,57,formula_vee
 Flint Hills Raceworks,F-Vee_Gen2,Formula Vee Gen2,Jairo Rozenblit #18,Formula Vee North America (Gen 2),56,formula_vee_gen2
 Flint Hills Raceworks,F-Vee_Gen2,Formula Vee Gen2,Joao Dante #128,Formula Vee North America (Gen 2),65,formula_vee_gen2
+Flint Hills Raceworks,F2000,Skip Barber Formula 2000 (Regional),Nikon,F2000 Championship Series,61,skip_barber_f2000
+Flint Hills Raceworks,F2000,Skip Barber Formula 2000 (Regional),Nikon,F2000 Championship Series,62,skip_barber_f2000
+Fox-Davies Preparations,audittscup,Audi TT Cup,Team Alpinestars #20,Audi TT Cup UK,73,audi_tts_racing
+Fox-Davies Preparations,audittscup,Audi TT Cup,Team Alpinestars #21,Audi TT Cup UK,74,audi_tts_racing
 Fox-Davies Preparations,Cat_Academy,Caterham Academy,Caterham Academy - Ben Gilles #35,Caterham Academy,63,caterham_academy
 Fox-Davies Preparations,Cat_Academy,Caterham Academy,Caterham Academy - Paul Verne #27,Caterham Academy,64,caterham_academy
 Fox-Davies Preparations,Cat_Superlight,Caterham Superlight,Caterham Superlight #18,Caterham Seven Championship,63,caterham_superlight
 Fox-Davies Preparations,Cat_Superlight,Caterham Superlight,Caterham Superlight #23,Caterham Seven Championship,64,caterham_superlight
 Fox-Davies Preparations,Cat_Supersport,Caterham Supersport,Caterham Supersport #18,Caterham Roadsport,63,caterham_supersport
 Fox-Davies Preparations,Cat_Supersport,Caterham Supersport,Caterham Supersport #23,Caterham Roadsport,64,caterham_supersport
+Fox-Davies Preparations,f488 series,Ferrari 488 Challenge (EU),Ferrari Budapest  #30,Ferrari Challenge Europe (F488),55,fer488_cha
+Fox-Davies Preparations,f488 series,Ferrari 488 Challenge (EU),Kessel Racing #42,Ferrari Challenge Europe (F488),56,fer488_cha
 Fox-Davies Preparations,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #01,Ginetta Junior Championship UK,51,ginetta_g40_cup
 Fox-Davies Preparations,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #02,Ginetta Junior Championship UK,52,ginetta_g40_cup
 Fox-Davies Preparations,G55Supercup,Ginetta G55 GT4 Supercup,Veloce Racing #59,Ginetta GT4 Supercup,59,ginetta_g55_gt4
 Fox-Davies Preparations,G55Supercup,Ginetta G55 GT4 Supercup,Veloce Racing #60,Ginetta GT4 Supercup,60,ginetta_g55_gt4
+Fox-Davies Preparations,Lotus Cup,Lotus Exige V6 Cup,Team PWR #22,Lotus Cup Europe,73,lotus_exige_430_racing
+Fox-Davies Preparations,Lotus Cup,Lotus Exige V6 Cup,Team PWR #23,Lotus Cup Europe,74,lotus_exige_430_racing
 Fox-Davies Preparations,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #00,"IMSA Michelin Pilot Challenge,Mini Challenge",51,mini_cooper
 Fox-Davies Preparations,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #5,"IMSA Michelin Pilot Challenge,Mini Challenge",54,mini_cooper
 Frontier Speed Works,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #47,"ARCA Menards Series (Gen 3),NASCAR Cup Series (Gen 3),NASCAR Second Division (Gen 3)",73,stock_usa_g1
@@ -1241,6 +1352,8 @@ Frontier Speed Works,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #45,"ARCA Mena
 Frontier Speed Works,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #52,"ARCA Menards Series (Gen 4),NASCAR Cup Series (Gen 4),NASCAR Euro Series (Gen 4),NASCAR Second Division (Gen 4)",74,stock_usa_g2
 Frontier Speed Works,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #60,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",73,stock_usa_g3
 Frontier Speed Works,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #62,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",74,stock_usa_g3
+Frontier Thunder Motors,f355 series,Ferrari F355 Challenge,Bianco Blu #161,Ferrari Challenge North America (F355),61,f355_challenge
+Frontier Thunder Motors,f355 series,Ferrari F355 Challenge,Bianco Blu #162,Ferrari Challenge North America (F355),62,f355_challenge
 Full Time Bassani,CopaClassicB,Gol Classic B,Gol Classic B #36,Copa Classic RS,55,gol_classicb
 Full Time Bassani,CopaClassicB,Gol Classic B,Gol Classic B #37,Copa Classic RS,56,gol_classicb
 Full Time Bassani,CopaClassicFL,Gol Classic FL,Gol Classic FL #77,Gold Classic,55,gol_classica
@@ -1270,6 +1383,10 @@ Full Time Bassani,StockCarV8_2023,Toyota Corolla Stock Car 2023,Full Time Sports
 Full Time Bassani,StockCarV8_2023,Toyota Corolla Stock Car 2023,Full Time Sports - M.Rossi #117,Stock Car Pro Series (2023),63,stock_corolla_23
 Full Time Bassani,StockCarV8_2024,Toyota Corolla Stock Car 2024,Full Time Bassani - A.Leist #81,Stock Car Pro Series,57,stock_corolla_24
 Full Time Bassani,StockCarV8_2024,Toyota Corolla Stock Car 2024,Full Time Bassani - G.Petecof #101,Stock Car Pro Series,58,stock_corolla_24
+FULLINRACE Academy,Octavia Cup,Skoda Octavia Cup,ac_octavia_68,Škoda Octavia RS Cup,70,skoda_octavia_cup_2018
+FULLINRACE Academy,Octavia Cup,Skoda Octavia Cup,ac_octavia_69,Škoda Octavia RS Cup,71,skoda_octavia_cup_2018
+FULLINRACE Academy,Octavia Cup 2008,Skoda Octavia Cup 2008,Pilný 15,Škoda Octavia Cup,63,
+FULLINRACE Academy,Octavia Cup 2008,Skoda Octavia Cup 2008,Skalický 24,Škoda Octavia Cup,64,
 Garnet Motorsport,GT1_05,Milano GT55,Milano GT55 #11,Le Mans Endurance Series,53,milano_gt55
 Garnet Motorsport,GT1_05,Milano GT55,Milano GT55 #13,Le Mans Endurance Series,54,milano_gt55
 Garnet Motorsport,GT2_05,Milano GT36,Milano GT36 #20,"British GT Championship (00's),FIA GT Championship,Rolex Sports Car Series",53,milano_gt36
@@ -1302,20 +1419,34 @@ Garrison-Hague Motorsport,F-Vee,Formula Vee Gen1 + Fin,Joao Pedro Maia #200,Form
 Garrison-Hague Motorsport,F-Vee,Formula Vee Gen1 + Fin,Ricardo Cury #01,Formula Vee North America,52,formula_vee_fin
 Garrison-Hague Motorsport,F-Vee_Gen2,Formula Vee Gen2,Joao Ramalho #1,Formula Vee North America (Gen 2),52,formula_vee_gen2
 Garrison-Hague Motorsport,F-Vee_Gen2,Formula Vee Gen2,Kleber Rocha #00,Formula Vee North America (Gen 2),51,formula_vee_gen2
+Garrison-Hague Motorsport,F2000,Skip Barber Formula 2000 (Regional),Puma,F2000 Championship Series,63,skip_barber_f2000
+Garrison-Hague Motorsport,F2000,Skip Barber Formula 2000 (Regional),Puma,F2000 Championship Series,64,skip_barber_f2000
+Giallo Racing,Clio Cup,Renault Clio 5 Cup Phase 2,33 Faye Europe,Clio Cup Series,55,renault_clio_cup_v
+Giallo Racing,Clio Cup,Renault Clio 5 Cup Phase 2,39 Honzik Europe,Clio Cup Series,56,renault_clio_cup_v
+Giallo Racing,f488 series,Ferrari 488 Challenge (EU),Formula Racing #198,Ferrari Challenge Europe (F488),74,fer488_cha
+Giallo Racing,f488 series,Ferrari 488 Challenge (EU),Rossocorsa #193,Ferrari Challenge Europe (F488),73,fer488_cha
+Golden Gate Racing Group,f488 series,Ferrari 488 Challenge (EU),Ferrari Budapest  #30,Ferrari Challenge North America (F488),55,fer488_cha
+Golden Gate Racing Group,f488 series,Ferrari 488 Challenge (EU),Kessel Racing #42,Ferrari Challenge North America (F488),56,fer488_cha
 Golden Gate Racing Group,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #42,Ginetta Junior Championship North America,64,ginetta_g40_cup
 Golden Gate Racing Group,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #46,Ginetta Junior Championship North America,65,ginetta_g40_cup
 Golden Gate Racing Group,GT1_05,Saleen S7-R GT1,Saleen S7-R GT1 #92,Speed World Challenge,53,saleen_s7r_gt1
 Golden Gate Racing Group,GT1_05,Saleen S7-R GT1,Saleen S7-R GT1 #93,Speed World Challenge,54,saleen_s7r_gt1
 Golden Gate Racing Group,Hypercars,Aston Martin Valkyrie,Ethanol Silver,Gran Turismo Hyper Series,54,aston_martin_valkyrie
 Golden Gate Racing Group,Hypercars,Aston Martin Valkyrie,Maximum Orange,Gran Turismo Hyper Series,53,aston_martin_valkyrie
+Golden Gate Racing Group,Lotus Cup,Lotus Exige V6 Cup,Team Alpinestars #17,Lotus Cup USA,71,lotus_exige_430_racing
+Golden Gate Racing Group,Lotus Cup,Lotus Exige V6 Cup,Team Alpinestars #18,Lotus Cup USA,72,lotus_exige_430_racing
 Golden Gate Racing Group,Street,Chevrolet Camaro SS,Chevrolet Camaro SS #03,Gran Turismo Street Series,53,camaro_ss
 Golden Gate Racing Group,Street,Chevrolet Camaro SS,Chevrolet Camaro SS #04,Gran Turismo Street Series,54,camaro_ss
 Golden Gate Racing Group,Supercars,Audi R8 V10 GT,Daytona Grey Metallic,Gran Turismo Super Series,54,audi_r8_v10_gt
 Golden Gate Racing Group,Supercars,Audi R8 V10 GT,Tango Red Metallic,Gran Turismo Super Series,53,audi_r8_v10_gt
+Granite State Garage,f488 series,Ferrari 488 Challenge (EU),Graypaul Nottingham #80,Ferrari Challenge North America (F488),57,fer488_cha
+Granite State Garage,f488 series,Ferrari 488 Challenge (EU),Rossocorsa #91,Ferrari Challenge North America (F488),58,fer488_cha
 Granite State Garage,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #28,Ginetta Junior Championship North America,60,ginetta_g40_cup
 Granite State Garage,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #32,Ginetta Junior Championship North America,61,ginetta_g40_cup
 Granite State Garage,Hypercars,Aston Martin Valkyrie,Almond Green,Gran Turismo Hyper Series,51,aston_martin_valkyrie
 Granite State Garage,Hypercars,Aston Martin Valkyrie,Zaffre Blue,Gran Turismo Hyper Series,52,aston_martin_valkyrie
+Granite State Garage,Lotus Cup,Lotus Exige V6 Cup,Team Recaro #43,Lotus Cup USA,83,lotus_exige_430_racing
+Granite State Garage,Lotus Cup,Lotus Exige V6 Cup,Team Recaro #44,Lotus Cup USA,84,lotus_exige_430_racing
 Granite State Garage,Street,Chevrolet Camaro SS,Chevrolet Camaro SS #01,Gran Turismo Street Series,51,camaro_ss
 Granite State Garage,Street,Chevrolet Camaro SS,Chevrolet Camaro SS #02,Gran Turismo Street Series,52,camaro_ss
 Granite State Garage,Supercars,Audi R8 V10 GT,Mythos Black Metallic,Gran Turismo Super Series,52,audi_r8_v10_gt
@@ -1326,10 +1457,14 @@ Gravel Pit Racing,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #77,"ARCA Menards
 Gravel Pit Racing,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #78,"ARCA Menards Series (Gen 4),NASCAR Cup Series (Gen 4),NASCAR Euro Series (Gen 4),NASCAR Second Division (Gen 4)",82,stock_usa_g2
 Gravel Pit Racing,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #75,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",81,stock_usa_g3
 Gravel Pit Racing,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #78,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",82,stock_usa_g3
+Green Group,audittscup,Audi TT Cup,Bersmann Motorsport #25,Audi TT Cup UK,83,audi_tts_racing
+Green Group,audittscup,Audi TT Cup,Bersmann Motorsport #26,Audi TT Cup UK,84,audi_tts_racing
+Green Group,Lotus Cup,Lotus Exige V6 Cup,Team CSF #41,Lotus Cup Europe,81,lotus_exige_430_racing
+Green Group,Lotus Cup,Lotus Exige V6 Cup,Team CSF #42,Lotus Cup Europe,82,lotus_exige_430_racing
 Gulf Coast Competition,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #25,Ginetta Junior Championship North America,58,ginetta_g40_cup
 Gulf Coast Competition,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #27,Ginetta Junior Championship North America,59,ginetta_g40_cup
-Gulf Coast Competition,Group A,Alfa Romeo 155 Ti V6 DTM,1995 Bartels 19,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",55,alfa_romeo_155_dtm
-Gulf Coast Competition,Group A,Alfa Romeo 155 Ti V6 DTM,1995 Fisichella 26,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",56,alfa_romeo_155_dtm
+Gulf Coast Competition,Group A,BMW M3 Sport Evo Group A,BKAF Autosports #33,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",57,bmw_m3_e30_a
+Gulf Coast Competition,Group A,BMW M3 Sport Evo Group A,BKAF Autosports #34,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",58,bmw_m3_e30_a
 Gulf Coast Competition,GT2_05,Panoz Esperante GTLM,Panoz Esperante GTLM #21,Southern Europe GT Championship,51,panoz_esperante_gtlm
 Gulf Coast Competition,GT2_05,Panoz Esperante GTLM,Panoz Esperante GTLM #22,Southern Europe GT Championship,52,panoz_esperante_gtlm
 Gulf Coast Competition,GT2_05,Panoz Esperante GTLM,Panoz Esperante GTLM #78,American Le Mans Series,53,panoz_esperante_gtlm
@@ -1352,6 +1487,8 @@ Haas,F-Ultimate_Gen1,Formula Ultimate Hybrid Gen1,oX-HORN Racing #31,Formula 1 (
 Haas,F-Ultimate_Gen1,Formula Ultimate Hybrid Gen1,oX-HORN Racing #94,Formula 1 (Hybrid Gen 1),72,formula_ultimate_2016
 Haas,F-Ultimate_Gen2,Formula Ultimate Hybrid Gen3,DNA-US #4,Formula 1 (Hybrid Gen 3),57,formula_ultimate_2024
 Haas,F-Ultimate_Gen2,Formula Ultimate Hybrid Gen3,DNA-US #7,Formula 1 (Hybrid Gen 3),58,formula_ultimate_2024
+Haas,Formula Renault,Formula Renault 3.5,Pons Racing #25 O. Webb,Formula Renault 3.5 Series,70,formula_renault35
+Haas,Formula Renault,Formula Renault 3.5,Pons Racing #26 M van Buuren,Formula Renault 3.5 Series,71,formula_renault35
 Hardtack Motorsports,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #49,"ARCA Menards Series (Gen 3),NASCAR Cup Series (Gen 3),NASCAR Second Division (Gen 3)",75,stock_usa_g1
 Hardtack Motorsports,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #55,"ARCA Menards Series (Gen 3),NASCAR Cup Series (Gen 3),NASCAR Second Division (Gen 3)",76,stock_usa_g1
 Hardtack Motorsports,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #54,"ARCA Menards Series (Gen 4),NASCAR Cup Series (Gen 4),NASCAR Euro Series (Gen 4),NASCAR Second Division (Gen 4)",75,stock_usa_g2
@@ -1372,6 +1509,12 @@ Helvetia Junior Team,F-Vee,Formula Vee Gen1,2018 Promo livery #7,"Formula Vee Ge
 Helvetia Junior Team,F-Vee,Formula Vee Gen1,Trevor Carmody #3,"Formula Vee Germany,Formula Vee UK",53,formula_vee
 Helvetia Junior Team,F-Vee_Gen2,Formula Vee Gen2,David D'amico #77,"Formula Vee Germany (Gen 2),Formula Vee UK (Gen 2)",62,formula_vee_gen2
 Helvetia Junior Team,F-Vee_Gen2,Formula Vee Gen2,Gabriel Andrade #99,"Formula Vee Germany (Gen 2),Formula Vee UK (Gen 2)",64,formula_vee_gen2
+Helvetia Junior Team,Formula Renault,Formula Renault 3.5,SMS Besmone Racing Team #30,Formula Renault 3.5 Series,74,formula_renault35
+Helvetia Junior Team,Formula Renault,Formula Renault 3.5,SMS T-Rexergie Racing #31,Formula Renault 3.5 Series,75,formula_renault35
+Heritage Racing Collective,f355 series,Ferrari F355 Challenge,Giallo Blu #18,Ferrari Challenge North America (F355),51,f355_challenge
+Heritage Racing Collective,f355 series,Ferrari F355 Challenge,Giallo Blu #19,Ferrari Challenge North America (F355),52,f355_challenge
+Heritage Racing Collective,f488 series,Ferrari 488 Challenge (EU),Graypaul Nottingham #80,Ferrari Challenge Europe (F488),57,fer488_cha
+Heritage Racing Collective,f488 series,Ferrari 488 Challenge (EU),Rossocorsa #91,Ferrari Challenge Europe (F488),58,fer488_cha
 Heritage Racing Collective,GT1_05,Chevrolet Corvette C5-R,Chevrolet Corvette C5-R #63,"American Le Mans Series,Speed World Challenge",55,corvette_c5r
 Heritage Racing Collective,GT1_05,Chevrolet Corvette C5-R,Chevrolet Corvette C5-R #70,"American Le Mans Series,Speed World Challenge",56,corvette_c5r
 Heritage Racing Collective,GT1_05,Lamborghini Murcielago R-GT,Lamborghini Murcielago R-GT #10,GT Revival Series,51,lamborghini_murcielago_r_gt
@@ -1380,6 +1523,8 @@ Heritage Racing Collective,GT4,Aston Martin Vantage GT4 Evo,AMR Vantage GT4 Evo 
 Heritage Racing Collective,GT4,Aston Martin Vantage GT4 Evo,AMR Vantage GT4 Evo #304,GT4 European Series,54,aston_martin_vantage_gt4_evo
 Heritage Racing Collective,LMP2_05,Lola B05/40 V8,Lola B05/40 V8 #95,American Le Mans Series,57,lola_b0540_lmp2_v8
 Heritage Racing Collective,LMP2_05,Lola B05/40 V8,Lola B05/40 V8 #96,American Le Mans Series,58,lola_b0540_lmp2_v8
+Heritage Racing Collective,Lotus Cup,Lotus Exige V6 Cup,Team Red Line #26,Lotus Cup Europe,75,lotus_exige_430_racing
+Heritage Racing Collective,Lotus Cup,Lotus Exige V6 Cup,Team Red Line #27,Lotus Cup Europe,76,lotus_exige_430_racing
 Heritage Racing Collective,Super Trofeo,Lamborghini Huracan Super Trofeo EVO2,Lamborghini Huracan Super Trofeo EVO2 #27,"Lamborghini Super Trofeo Europe,Lamborghini Super Trofeo North America",59,lamborghini_huracan_supertrofeo_evo2
 Heritage Racing Collective,Super Trofeo,Lamborghini Huracan Super Trofeo EVO2,Lamborghini Huracan Super Trofeo EVO2 #28,"Lamborghini Super Trofeo Europe,Lamborghini Super Trofeo North America",60,lamborghini_huracan_supertrofeo_evo2
 Heritage Racing Collective,TSICup,Volkswagen Virtus,VW Virtus #3,TSI Cup Europe,54,vw_virtus
@@ -1424,18 +1569,26 @@ Hesketh Racing,F-V8_Gen2,Formula V8 Gen2 Model1,Didcot Racing #7,Formula 1 (V8 G
 Hesketh Racing,F-V8_Gen2,Formula V8 Gen2 Model1,Didcot Racing #8,Formula 1 (V8 Gen 2),56,formula_v8_g2
 Hesketh Racing,FE-G1,Formula Edge Model2,Didcot Racing #5,Formula 1 (Edge),55,formula_edge_g1m2
 Hesketh Racing,FE-G1,Formula Edge Model2,Didcot Racing #6,Formula 1 (Edge),56,formula_edge_g1m2
+Hesketh Racing,Formula Renault,Formula Renault 3.5,Fortec Motorsports #3 S. Sirotkin,Formula Renault 3.5 Series,53,formula_renault35
+Hesketh Racing,Formula Renault,Formula Renault 3.5,Fortec Motorsports #4 O. Rowland,Formula Renault 3.5 Series,54,formula_renault35
+High Plains Speedworks,audittscup,Audi TT Cup,Team Billcker #4,Audi TT Cup UK,77,audi_tts_racing
+High Plains Speedworks,audittscup,Audi TT Cup,Team Billcker #5,Audi TT Cup UK,78,audi_tts_racing
 High Plains Speedworks,Cat_Academy,Caterham Academy,Caterham Academy - Mark Askith #12,Caterham Academy,59,caterham_academy
 High Plains Speedworks,Cat_Academy,Caterham Academy,Caterham Academy - Stephen Jill #22,Caterham Academy,60,caterham_academy
 High Plains Speedworks,Cat_Superlight,Caterham Superlight,Caterham Superlight #11,Caterham Seven Championship,59,caterham_superlight
 High Plains Speedworks,Cat_Superlight,Caterham Superlight,Caterham Superlight #33,Caterham Seven Championship,60,caterham_superlight
 High Plains Speedworks,Cat_Supersport,Caterham Supersport,Caterham Supersport #11,Caterham Roadsport,59,caterham_supersport
 High Plains Speedworks,Cat_Supersport,Caterham Supersport,Caterham Supersport #33,Caterham Roadsport,60,caterham_supersport
+High Plains Speedworks,f488 series,Ferrari 488 Challenge (EU),HR Owen #93,Ferrari Challenge Europe (F488),60,fer488_cha
+High Plains Speedworks,f488 series,Ferrari 488 Challenge (EU),Stratstone #92,Ferrari Challenge Europe (F488),59,fer488_cha
 High Plains Speedworks,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #01,Ginetta Junior Championship North America,51,ginetta_g40_cup
 High Plains Speedworks,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #88,Ginetta Junior Championship North America,72,ginetta_g40_cup
 High Plains Speedworks,GT5,Ginetta G40,Ginetta G40 GT5 #66,GT5 Intercontinental Clash,67,ginetta_g40
 High Plains Speedworks,GT5,Ginetta G40,Ginetta G40 GT5 #77,GT5 Intercontinental Clash,68,ginetta_g40
 High Plains Speedworks,GTOpen,Ultima GTR Race,Shenway GT #1,British GT Open,51,ultima_race
 High Plains Speedworks,GTOpen,Ultima GTR Race,Team eXtreme #2,British GT Open,52,ultima_race
+High Plains Speedworks,Lotus Cup,Lotus Exige V6 Cup,Team AEM #32,Lotus Cup Europe,77,lotus_exige_430_racing
+High Plains Speedworks,Lotus Cup,Lotus Exige V6 Cup,Team AEM #33,Lotus Cup Europe,78,lotus_exige_430_racing
 High Plains Speedworks,P4,MCR S2000,MCR S2000 #23,Radical Cup North America,69,mcr2000
 High Plains Speedworks,P4,MCR S2000,MCR S2000 #31,Radical Cup North America,76,mcr2000
 High Plains Speedworks,STT,Super Trophy Trucks,Super Trophy Trucks #17,Super Trophy Trucks,59,super_trophy_truck
@@ -1455,6 +1608,8 @@ HMD Motorsports,F-USA_Gen2,Reynard 98i Mercedes-Benz,Reynard 98i Mercedes-Benz #
 HMD Motorsports,F-USA_Gen3,Reynard 2Ki Mercedes-Benz,Reynard 2Ki Mercedes-Benz #18,Indy NXT,51,cart_reynard_2ki_mercedes
 HMD Motorsports,F-USA_Gen3,Reynard 2Ki Mercedes-Benz,Reynard 2Ki Mercedes-Benz #19,"Champ Car World Series,Indy NXT,IndyCar Series",52,cart_reynard_2ki_mercedes
 HMD Motorsports,F-USA_Gen3,Reynard 2Ki Mercedes-Benz,Reynard 2Ki Mercedes-Benz #20,"Champ Car World Series,IndyCar Series",53,cart_reynard_2ki_mercedes
+HMD Motorsports,F2000,Skip Barber Formula 2000 (Regional),Puma,F2000 Championship Series,65,skip_barber_f2000
+HMD Motorsports,F2000,Skip Barber Formula 2000 (Regional),Puma,F2000 Championship Series,66,skip_barber_f2000
 HMD Motorsports,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #90,NASCAR Cup Series (Gen 3),89,stock_usa_g1
 HMD Motorsports,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #99,NASCAR Cup Series (Gen 3),90,stock_usa_g1
 HMD Motorsports,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #97,NASCAR Cup Series (Gen 4),89,stock_usa_g2
@@ -1495,6 +1650,10 @@ Honda Racing,F-Vintage_Gen2,Formula Vintage Gen2 Model2,Dank Racing #21,Formula 
 Honda Racing,F-Vintage_Gen2,Formula Vintage Gen2 Model2,Dank Racing #22,Formula 1 (Vintage Gen 2),60,formula_vintage_g2m2
 Honda Racing,FE-G1,Formula Edge Model2,United Racing #1,Formula 1 (Edge),51,formula_edge_g1m2
 Honda Racing,FE-G1,Formula Edge Model2,United Racing #2,Formula 1 (Edge),52,formula_edge_g1m2
+Hoshikage Motorsport,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 3,GR Yaris Cup,53,toyota_gr_yaris_todos
+Hoshikage Motorsport,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 4,GR Yaris Cup,54,toyota_gr_yaris_todos
+Hoshikage Motorsport,LancerCup,Mitsubishi GTO 97,blue,Mitsubishi Cup,53,mitsubishi_gto_97
+Hoshikage Motorsport,LancerCup,Mitsubishi GTO 97,blue_brims,Mitsubishi Cup,54,mitsubishi_gto_97
 Hutcherson,Group C,Sauber Mercedes C9,Blistering Performance Auto #50,World Sports-Prototype Championship,58,sauber_c9
 Hutcherson,Group C,Sauber Mercedes C9,Petrocelli Wakeman Racing #47,World Sports-Prototype Championship,57,sauber_c9
 Hutcherson,Procar,BMW M1 Procar,Deutsche Bier Team #35,BMW M1 Procar,67,bmw_m1_procar
@@ -1505,6 +1664,12 @@ Hutcherson,TC60S2,MINI Cooper S 1965,MINI Cooper S #12,International Championshi
 Hutcherson,TC60S2,MINI Cooper S 1965,MINI Cooper S #13,International Championship for GT Manufacturers,62,mini_coopers_1965
 Hutcherson,TC70S,Chevrolet Corvette C3.R,Chevrolet Corvette C3-R #8,World Championship for Makes,53,chevrolet_corvette_c3_rc
 Hutcherson,TC70S,Chevrolet Corvette C3.R,Chevrolet Corvette C3-R #9,World Championship for Makes,54,chevrolet_corvette_c3_rc
+Interia Team,Clio Cup,Renault Clio 5 Cup Phase 2,10 Glazer,Clio Cup Series,61,renault_clio_cup_v
+Interia Team,Clio Cup,Renault Clio 5 Cup Phase 2,8 Chmiel,Clio Cup Series,62,renault_clio_cup_v
+Interia Team,Octavia Cup,Skoda Octavia Cup,ac_octavia_33,Škoda Octavia RS Cup,66,skoda_octavia_cup_2018
+Interia Team,Octavia Cup,Skoda Octavia Cup,ac_octavia_55,Škoda Octavia RS Cup,67,skoda_octavia_cup_2018
+Interia Team,Octavia Cup 2008,Skoda Octavia Cup 2008,Jirásek 22,Škoda Octavia Cup,59,
+Interia Team,Octavia Cup 2008,Skoda Octavia Cup 2008,Lisowski 15,Škoda Octavia Cup,60,
 Interlagos Competition Kart,KartGX390,Kart 4-Stroke Race,Kart 4-Stroke Race #09,Brazil Karting Club,59,kart_gx390
 Interlagos Competition Kart,KartGX390,Kart 4-Stroke Race,Kart 4-Stroke Race #10,Brazil Karting Club,60,kart_gx390
 Ipiranga Racing,CopaClassicB,Gol Classic B,Gol Classic B #6,Copa Classic RS,51,gol_classicb
@@ -1563,6 +1728,8 @@ Ironclad Racing Group,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #5,"ARCA Mena
 Ironclad Racing Group,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #8,"ARCA Menards Series (Gen 4),NASCAR Cup Series (Gen 4),NASCAR Euro Series (Gen 4),NASCAR Second Division (Gen 4)",56,stock_usa_g2
 Ironclad Racing Group,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #6,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",55,stock_usa_g3
 Ironclad Racing Group,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #8,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",56,stock_usa_g3
+Ironwood Performance,f488 series,Ferrari 488 Challenge (EU),Rossocorsa #118,Ferrari Challenge North America (F488),66,fer488_cha
+Ironwood Performance,f488 series,Ferrari 488 Challenge (EU),Scuderia Praha #117,Ferrari Challenge North America (F488),65,fer488_cha
 Ironwood Performance,GT1_05,Dodge Viper GTS-R,Dodge Viper GTS-R #3,"American Le Mans Series,Speed World Challenge",51,dodge_viper_gts_r
 Ironwood Performance,GT1_05,Dodge Viper GTS-R,Dodge Viper GTS-R #9,"American Le Mans Series,Speed World Challenge",52,dodge_viper_gts_r
 Ironwood Performance,GT2_05,Porsche 996 GT3 RSR,Porsche 996 GT3 RSR #1,"American Le Mans Series,British GT Championship (00's),Rolex Sports Car Series",51,porsche_996_gt3rsr
@@ -1579,12 +1746,18 @@ Ironwood Performance,GTOpen,Ultima GTR Race,Team Reiza #21,British GT Open,61,ul
 Ironwood Performance,GTOpen,Ultima GTR Race,Team Reiza #22,British GT Open,62,ultima_race
 Ironwood Performance,LMP1_05,Audi R8 LMP1,Audi R8 LMP1 #10,American Le Mans Series,56,audi_r8_lmp
 Ironwood Performance,LMP1_05,Audi R8 LMP1,Audi R8 LMP1 #9,American Le Mans Series,55,audi_r8_lmp
+Ironwood Performance,Lotus Cup,Lotus Exige V6 Cup,Team PWR #22,Lotus Cup USA,73,lotus_exige_430_racing
+Ironwood Performance,Lotus Cup,Lotus Exige V6 Cup,Team PWR #23,Lotus Cup USA,74,lotus_exige_430_racing
 Ironwood Performance,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #22,IMSA Michelin Pilot Challenge,61,mini_cooper
 Ironwood Performance,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #26,IMSA Michelin Pilot Challenge,62,mini_cooper
 Ironwood Performance,P4,MCR S2000,MCR S2000 #19,Radical Cup North America,66,mcr2000
 Ironwood Performance,P4,MCR S2000,MCR S2000 #30,Radical Cup North America,75,mcr2000
 Ironwood Performance,Trofeo_2005,Maserati GranSport Trofeo,Maserati GranSport Trofeo #00,Southern Europe GT Championship,51,maserati_gransport_trofeo
 Ironwood Performance,Trofeo_2005,Maserati GranSport Trofeo,Maserati GranSport Trofeo #1,Southern Europe GT Championship,52,maserati_gransport_trofeo
+Ironwood Velocity Team,f355 series,Ferrari F355 Challenge,Giallo #37,Ferrari Challenge North America (F355),55,f355_challenge
+Ironwood Velocity Team,f355 series,Ferrari F355 Challenge,Giallo #38,Ferrari Challenge North America (F355),56,f355_challenge
+J. W. Automotive,f355 series,Ferrari F355 Challenge,Giallo #37,Ferrari Challenge Europe (F355),55,f355_challenge
+J. W. Automotive,f355 series,Ferrari F355 Challenge,Giallo #38,Ferrari Challenge Europe (F355),56,f355_challenge
 J. W. Automotive,Group C,Porsche 962C,Porsche Euro Cart Racing #18,World Sports-Prototype Championship,56,porsche_962c
 J. W. Automotive,Group C,Porsche 962C,Tronik Porsche Racing #16,World Sports-Prototype Championship,55,porsche_962c
 J. W. Automotive,GT1,Porsche 911 GT1-98,Porsche 911 GT1-98 #5,BPR Global GT Series,55,porsche_911_gt1_98
@@ -1612,6 +1785,8 @@ Juncos Hollinger Racing,F-USA_Gen2,Reynard 98i Toyota,Reynard 98i Toyota #24,CAR
 Juncos Hollinger Racing,F-USA_Gen3,Reynard 2Ki Toyota,Reynard 2Ki Toyota #17,Indy NXT,51,cart_reynard_2ki_toyota
 Juncos Hollinger Racing,F-USA_Gen3,Reynard 2Ki Toyota,Reynard 2Ki Toyota #95,"Champ Car World Series,Indy NXT,IndyCar Series",52,cart_reynard_2ki_toyota
 Juncos Hollinger Racing,F-USA_Gen3,Reynard 2Ki Toyota,Reynard 2Ki Toyota #96,"Champ Car World Series,IndyCar Series",53,cart_reynard_2ki_toyota
+Kaiser-Wolff Racing,audittscup,Audi TT Cup,Team Aorus #29,Audi TT Cup Germany,89,audi_tts_racing
+Kaiser-Wolff Racing,audittscup,Audi TT Cup,Team Aorus #30,Audi TT Cup Germany,90,audi_tts_racing
 Kaiser-Wolff Racing,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #53,"Porsche Carrera Cup North America,Porsche Carrera Cup UK,Porsche Carrera Supercup",55,porsche_991_gt3
 Kaiser-Wolff Racing,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #41,"Porsche Carrera Cup North America,Porsche Carrera Cup UK,Porsche Carrera Supercup",58,porsche_991_gt3_2
 Kaiser-Wolff Racing,Group A,Audi V8 quattro DTM,Audi V8 quattro DTM #14,Deutsche Tourenwagen Meisterschaft,57,audi_v8_dtm
@@ -1632,6 +1807,10 @@ Kaiser-Wolff Racing,Procar,BMW M1 Procar,DTSA Procar Motorsport #22,BMW M1 Proca
 Kaiser-Wolff Racing,Procar,BMW M1 Procar,DTSA Procar Motorsport #23,BMW M1 Procar,62,bmw_m1_procar
 Kaiser-Wolff Racing,Trofeo_2005,Maserati GranSport Trofeo,Maserati GranSport Trofeo #14,Southern Europe GT Championship,54,maserati_gransport_trofeo
 Kaiser-Wolff Racing,Trofeo_2005,Maserati GranSport Trofeo,Maserati GranSport Trofeo #7,Southern Europe GT Championship,53,maserati_gransport_trofeo
+Kaze Racing Tokyo,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 1,GR Yaris Cup,51,toyota_gr_yaris_todos
+Kaze Racing Tokyo,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 2,GR Yaris Cup,52,toyota_gr_yaris_todos
+Kaze Racing Tokyo,LancerCup,Mitsubishi GTO 97,black,Mitsubishi Cup,51,mitsubishi_gto_97
+Kaze Racing Tokyo,LancerCup,Mitsubishi GTO 97,black_brims,Mitsubishi Cup,52,mitsubishi_gto_97
 Kerrison Motorsport,Procar,BMW M1 Procar,Green Spartan #37,BMW M1 Procar,69,bmw_m1_procar
 Kerrison Motorsport,Procar,BMW M1 Procar,Green Spartan #38,BMW M1 Procar,70,bmw_m1_procar
 Kerrison Motorsport,TC60S,Chevrolet Corvette C3,Chevrolet Corvette C3 #39,International Championship for Makes,55,corvette_73
@@ -1784,6 +1963,8 @@ Liberty Motorsports,GTOpen,Ultima GTR Race,Parkway Racing #35,British GT Open,66
 Liberty Motorsports,GTOpen,Ultima GTR Race,RevLine Racing #42,British GT Open,65,ultima_race
 Liberty Motorsports,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #33,"IMSA Michelin Pilot Challenge,Mini Challenge",66,mini_cooper
 Liberty Motorsports,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #38,"IMSA Michelin Pilot Challenge,Mini Challenge",67,mini_cooper
+Lightning Motors,f355 series,Ferrari F355 Challenge,Argento #107,Ferrari Challenge North America (F355),63,f355_challenge
+Lightning Motors,f355 series,Ferrari F355 Challenge,Argento #108,Ferrari Challenge North America (F355),64,f355_challenge
 Lone Star Aero-Sport,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #34,Ginetta Junior Championship North America,62,ginetta_g40_cup
 Lone Star Aero-Sport,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #38,Ginetta Junior Championship North America,63,ginetta_g40_cup
 Lone Star Aero-Sport,GT1_05,Aston Martin DBR9,Aston Martin DBR9 #57,"American Le Mans Series,FIA GT1 World Championship,Northern Europe GT Championship",51,aston_martin_dbr9_gt1
@@ -1808,6 +1989,10 @@ Lone Star Racing Team,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #32,"ARCA Men
 Lone Star Racing Team,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #33,"ARCA Menards Series (Gen 4),NASCAR Cup Series (Gen 4),NASCAR Euro Series (Gen 4),NASCAR Second Division (Gen 4)",68,stock_usa_g2
 Lone Star Racing Team,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #44,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",67,stock_usa_g3
 Lone Star Racing Team,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #46,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",68,stock_usa_g3
+Longxing Motorsport,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 10,GR Yaris Cup,60,toyota_gr_yaris_todos
+Longxing Motorsport,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 9,GR Yaris Cup,59,toyota_gr_yaris_todos
+Longxing Motorsport,LancerCup,Mitsubishi Lancer R,Ingato Sport #05,Mitsubishi Cup,55,mitsubishi_lancerr
+Longxing Motorsport,LancerCup,Mitsubishi Lancer R,Monrils #19,Mitsubishi Cup,58,mitsubishi_lancerr
 Loomis-Vance Racing,F-Trainer,Formula Trainer,Formula Trainer #17,F1600,67,formula_trainer
 Loomis-Vance Racing,F-Trainer,Formula Trainer,Formula Trainer #18,F1600,68,formula_trainer
 Loomis-Vance Racing,F-Trainer_A,Formula Trainer Advanced,Formula Trainer Advance #25,USF Juniors,75,formula_trainer_d
@@ -1816,6 +2001,8 @@ Loomis-Vance Racing,F-Vee,Formula Vee Gen1 + Fin,Daniel Rienda #5,Formula Vee No
 Loomis-Vance Racing,F-Vee,Formula Vee Gen1 + Fin,Pedro Fachini #06,Formula Vee North America,54,formula_vee_fin
 Loomis-Vance Racing,F-Vee_Gen2,Formula Vee Gen2,Levi Simoes #44,Formula Vee North America (Gen 2),61,formula_vee_gen2
 Loomis-Vance Racing,F-Vee_Gen2,Formula Vee Gen2,Lucas Veloso #999,Formula Vee North America (Gen 2),67,formula_vee_gen2
+Loomis-Vance Racing,F2000,Skip Barber Formula 2000 (Regional),RedBull,F2000 Championship Series,68,skip_barber_f2000
+Loomis-Vance Racing,F2000,Skip Barber Formula 2000 (Regional),RedBull,F2000 Championship Series,69,skip_barber_f2000
 Lucky Strike Racing,F-Classic_Gen1,Formula Classic Gen1 Model2,Bolt G.P. #23,Formula 1 (Classic Gen 1),59,formula_classic_g1m2
 Lucky Strike Racing,F-Classic_Gen1,Formula Classic Gen1 Model2,Bolt G.P. #24,Formula 1 (Classic Gen 1),60,formula_classic_g1m2
 Lucky Strike Racing,F-Classic_Gen2,Formula Classic Gen2 Model3,Bolt G.P. #25,Formula 1 (Classic Gen 2),55,formula_classic_g2m3
@@ -1856,6 +2043,10 @@ Luzern Precision Engineering,F-Vee,Formula Vee Gen1,Renan Casseta #08,"Formula V
 Luzern Precision Engineering,F-Vee,Formula Vee Gen1,Saulo Soares #09,"Formula Vee Germany,Formula Vee UK",56,formula_vee
 Luzern Precision Engineering,F-Vee_Gen2,Formula Vee Gen2,Guilherme Putnoki #7,"Formula Vee Germany (Gen 2),Formula Vee UK (Gen 2)",55,formula_vee_gen2
 Luzern Precision Engineering,F-Vee_Gen2,Formula Vee Gen2,Jackson Brito #3,"Formula Vee Germany (Gen 2),Formula Vee UK (Gen 2)",53,formula_vee_gen2
+Maranello Global Partners,f355 series,Ferrari F355 Challenge,Rosso Azzurro #10,"Ferrari Challenge Europe (F355),Ferrari Challenge North America (F355)",59,f355_challenge
+Maranello Global Partners,f355 series,Ferrari F355 Challenge,Rosso Azzurro #11,"Ferrari Challenge Europe (F355),Ferrari Challenge North America (F355)",60,f355_challenge
+Maranello Global Partners,f488 series,Ferrari 488 Challenge (EU),Formula Racing  #100,"Ferrari Challenge Europe (F488),Ferrari Challenge North America (F488)",62,fer488_cha
+Maranello Global Partners,f488 series,Ferrari 488 Challenge (EU),Rossocorsa #97,"Ferrari Challenge Europe (F488),Ferrari Challenge North America (F488)",61,fer488_cha
 Maranello Global Partners,GT2_05,Milano GT36,Milano GT36 #31,"FIA GT Championship,Rolex Sports Car Series",55,milano_gt36
 Maranello Global Partners,GT2_05,Milano GT36,Milano GT36 #43,"FIA GT Championship,Rolex Sports Car Series",56,milano_gt36
 Maranello Global Partners,GT4,Ginetta G55 GT4,Ginetta G55 GT4 #01,GT4 European Series,51,ginetta_g55_gt4_2
@@ -2087,8 +2278,8 @@ Nordic Speed Academy,F-Trainer,Formula Trainer,Formula Trainer #13,National Form
 Nordic Speed Academy,F-Trainer,Formula Trainer,Formula Trainer #14,National Formula Ford Championship,64,formula_trainer
 Nordic Speed Academy,F-Trainer_A,Formula Trainer Advanced,Formula Trainer Advance #10,"Formula 4 Northern Europe,Formula 4 Southern Europe,Formula 4 UK",60,formula_trainer_d
 Nordic Speed Academy,F-Trainer_A,Formula Trainer Advanced,Formula Trainer Advance #11,"Formula 4 Northern Europe,Formula 4 Southern Europe,Formula 4 UK",61,formula_trainer_d
-Nova Aero,Group A,Alfa Romeo 155 Ti V6 DTM,1995 Alboreto 12,Deutsche Tourenwagen Meisterschaft,52,alfa_romeo_155_dtm
-Nova Aero,Group A,Alfa Romeo 155 Ti V6 DTM,1995 Danner 11,Deutsche Tourenwagen Meisterschaft,51,alfa_romeo_155_dtm
+Nova Aero,Group A,Mercedes-Benz 190E 2.5-16 Evo II DTM,AMG Mercedes Sonax #3,Deutsche Tourenwagen Meisterschaft,51,mercedes_evo2_dtm
+Nova Aero,Group A,Mercedes-Benz 190E 2.5-16 Evo II DTM,AMG Mercedes Sonax #4,Deutsche Tourenwagen Meisterschaft,52,mercedes_evo2_dtm
 Nova Aero,GT1_05,Dodge Viper GTS-R,Dodge Viper GTS-R #3,"BFGoodrich Langstreckenmeisterschaft,Le Mans Endurance Series",51,dodge_viper_gts_r
 Nova Aero,GT1_05,Dodge Viper GTS-R,Dodge Viper GTS-R #9,"BFGoodrich Langstreckenmeisterschaft,Le Mans Endurance Series",52,dodge_viper_gts_r
 Nova Aero,GT1_05,Lister Storm GTM,Lister Storm GTM #18,Northern Europe GT Championship,53,lister_storm_gtm
@@ -2153,6 +2344,8 @@ Owen Racing Organisation,F-Vintage_Gen1,Formula Vintage Gen1 Model1,North Racing
 Owen Racing Organisation,F-Vintage_Gen1,Formula Vintage Gen1 Model1,North Racing #16,Formula 1 (Vintage Gen 1),56,formula_vintage_g1m1
 Owen Racing Organisation,F-Vintage_Gen2,Formula Vintage Gen2 Model2,North Racing #15,Formula 1 (Vintage Gen 2),55,formula_vintage_g2m2
 Owen Racing Organisation,F-Vintage_Gen2,Formula Vintage Gen2 Model2,North Racing #16,Formula 1 (Vintage Gen 2),56,formula_vintage_g2m2
+Palmetto State Racing,f355 series,Ferrari F355 Challenge,Bianco Verde #152,Ferrari Challenge North America (F355),71,f355_challenge
+Palmetto State Racing,f355 series,Ferrari F355 Challenge,Bianco Verde #153,Ferrari Challenge North America (F355),72,f355_challenge
 Palmetto State Racing,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #02,Ginetta Junior Championship North America,52,ginetta_g40_cup
 Palmetto State Racing,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #05,Ginetta Junior Championship North America,53,ginetta_g40_cup
 Palmetto State Racing,GT1_05,Chevrolet Corvette C5-R,Chevrolet Corvette C5-R #2,FIA GT1 World Championship,51,corvette_c5r
@@ -2181,6 +2374,8 @@ Pendle Hill Motorsport,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3
 Pendle Hill Motorsport,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #97,Porsche Carrera Cup UK,61,porsche_991_gt3
 Pendle Hill Motorsport,Cat_Superlight,Caterham Superlight,Caterham Superlight #35,Caterham Seven Championship,67,caterham_superlight
 Pendle Hill Motorsport,Cat_Superlight,Caterham Superlight,Caterham Superlight #49,Caterham Seven Championship,68,caterham_superlight
+Pendle Hill Motorsport,Clio Cup,Renault Clio 5 Cup Phase 2,LFM Blue,Clio Cup Series,63,renault_clio_cup_v
+Pendle Hill Motorsport,Clio Cup,Renault Clio 5 Cup Phase 2,LFM Castrol,Clio Cup Series,64,renault_clio_cup_v
 Pendle Hill Motorsport,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #27,Ginetta Junior Championship UK,59,ginetta_g40_cup
 Pendle Hill Motorsport,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #28,Ginetta Junior Championship UK,60,ginetta_g40_cup
 Pendle Hill Motorsport,G55Supercup,Ginetta G55 GT4 Supercup,Index Motors #83,Ginetta GT4 Supercup,65,ginetta_g55_gt4
@@ -2189,6 +2384,8 @@ Pendle Hill Motorsport,GT1_05,Lister Storm GTM,Lister Storm GTM #14,GT Revival S
 Pendle Hill Motorsport,GT1_05,Lister Storm GTM,Lister Storm GTM #16,GT Revival Series,52,lister_storm_gtm
 Pendle Hill Motorsport,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #22,Mini Challenge,61,mini_cooper
 Pendle Hill Motorsport,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #26,Mini Challenge,62,mini_cooper
+Pennine Raceworks,audittscup,Audi TT Cup,Team Alpinestars #20,Audi TT Cup Germany,73,audi_tts_racing
+Pennine Raceworks,audittscup,Audi TT Cup,Team Alpinestars #21,Audi TT Cup Germany,74,audi_tts_racing
 Pennine Raceworks,CopaTruck,Iveco Stralis,Danilo Alamini #00,European Truck Racing Championship,51,ftruck_iveco
 Pennine Raceworks,CopaTruck,Iveco Stralis,Felipe Giaffone #4,European Truck Racing Championship,52,ftruck_iveco
 Pennine Raceworks,Group A,BMW M3 Sport Evo Group A,WeiBbier/Petrocelli Racing #45,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",59,bmw_m3_e30_a
@@ -2212,6 +2409,10 @@ Pennine Raceworks,LES_2025,Ligier JS2 R,Ligier JS2 R #01,Ligier European Series,
 Pennine Raceworks,LMDh,Aston Martin Valkyrie Hypercar,Aston Martin Valkyrie Hypercar #007,World Endurance Championship,52,aston_martin_valkyrie_lmh
 Pennine Raceworks,LMDh,Aston Martin Valkyrie Hypercar,Aston Martin Valkyrie Hypercar #009,World Endurance Championship,53,aston_martin_valkyrie_lmh
 Pennine Raceworks,LMP2_Gen1,Ligier JS P217,Ligier JS P217 #10,European Le Mans Series,51,ligier_js_p217
+Pennine Raceworks,Octavia Cup,Skoda Octavia Cup,Martin Machala 18,Škoda Octavia RS Cup,54,skoda_octavia_cup_2018
+Pennine Raceworks,Octavia Cup,Skoda Octavia Cup,Petr Fulín 222,Škoda Octavia RS Cup,57,skoda_octavia_cup_2018
+Pennine Raceworks,Octavia Cup 2008,Skoda Octavia Cup 2008,Dostál 2,Škoda Octavia Cup,53,
+Pennine Raceworks,Octavia Cup 2008,Skoda Octavia Cup 2008,Fulín 10,Škoda Octavia Cup,54,
 Pennine Raceworks,P1,MetalMoro AJR Honda,Motikov Sport #13,World Endurance Championship (LMP),53,metalmoro_ajr_honda
 Pennine Raceworks,P1,MetalMoro AJR Honda,Motikov Sport #15,World Endurance Championship (LMP),54,metalmoro_ajr_honda
 Pennine Raceworks,P1Gen2,MetalMoro AJR Gen2 Nissan,MM AJR Nissan Gen2 #36,"European Le Mans Series,Michelin Le Mans Cup",53,metalmoro_ajr_gen2_nissan
@@ -2310,12 +2511,22 @@ Prema Racing,F-USA_Gen2,Reynard 98i Ford-Cosworth,Reynard 98i Ford-Cosworth #21,
 Prema Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #41,Indy NXT,52,cart_reynard_2ki_ford
 Prema Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #7,"Champ Car World Series,Indy NXT,IndyCar Series",53,cart_reynard_2ki_ford
 Prema Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #8,"Champ Car World Series,IndyCar Series",54,cart_reynard_2ki_ford
-Prema Racing,GT3_Gen2,Aston Martin Vantage GT3 Evo,AMR Vantage GT3 Evo #98,"GT World Challenge America,GT World Challenge Europe,GT World Challenge Sprint,Intercontinental GT Challenge",57,aston_martin_vantage_gt3_evo
-Prema Racing,GT3_Gen2,Aston Martin Vantage GT3 Evo,AMR Vantage GT3 Evo #999,"GT World Challenge America,GT World Challenge Europe,GT World Challenge Sprint,Intercontinental GT Challenge",58,aston_martin_vantage_gt3_evo
+Prema Racing,F2000,Skip Barber Formula 2000 (Regional),9GAG,F2000 Championship Series,75,skip_barber_f2000
+Prema Racing,F2000,Skip Barber Formula 2000 (Regional),ZigZag,F2000 Championship Series,76,skip_barber_f2000
+Prema Racing,Formula Renault,Formula Renault 3.5,AVF #19 B. Visser,Formula Renault 3.5 Series,66,formula_renault35
+Prema Racing,Formula Renault,Formula Renault 3.5,AVF #20 Z. Amberg,Formula Renault 3.5 Series,67,formula_renault35
+Prema Racing,GT3_Gen2,Ferrari 296 GT3,2023 AF Corse #51 GT World Challenge Europe Endurance Cup,"GT World Challenge America,GT World Challenge Europe,GT World Challenge Sprint,Intercontinental GT Challenge",51,ferrari_296_gt3_cf
+Prema Racing,GT3_Gen2,Ferrari 296 GT3,2023 AF Corse #71 GT World Challenge Europe Endurance Cup,"GT World Challenge America,GT World Challenge Europe,GT World Challenge Sprint,Intercontinental GT Challenge",53,ferrari_296_gt3_cf
+Prima Competizione,f488 series,Ferrari 488 Challenge (EU),Formula Racing #168,Ferrari Challenge Europe (F488),71,fer488_cha
+Prima Competizione,f488 series,Ferrari 488 Challenge (EU),Formula Racing #171,Ferrari Challenge Europe (F488),72,fer488_cha
 Prima Linea Kart Team,KartGX390,Kart 4-Stroke Race,Kart 4-Stroke Race #25,Ortona Karting Club,71,kart_gx390
 Prima Linea Kart Team,KartGX390,Kart 4-Stroke Race,Kart 4-Stroke Race #26,Ortona Karting Club,72,kart_gx390
 Prime Motorsport Academy,KartGX390,Kart 4-Stroke Race,Kart 4-Stroke Race #12,Brazil Karting Club,61,kart_gx390
 Prime Motorsport Academy,KartGX390,Kart 4-Stroke Race,Kart 4-Stroke Race #13,Brazil Karting Club,62,kart_gx390
+Qingyun Autosport,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 13,GR Yaris Cup,63,toyota_gr_yaris_todos
+Qingyun Autosport,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 14,GR Yaris Cup,64,toyota_gr_yaris_todos
+Qingyun Autosport,LancerCup,Mitsubishi Lancer R,Jarno Motors #41,Mitsubishi Cup,61,mitsubishi_lancerr
+Qingyun Autosport,LancerCup,Mitsubishi Lancer R,Valnoris Sport #54,Mitsubishi Cup,62,mitsubishi_lancerr
 Racing Bulls,F-3,Dallara F309,Tibex Motorsport #31,Formula 3,61,f309
 Racing Bulls,F-3,Dallara F309,V-Room Racing #25,Formula 3,60,f309
 Racing Bulls,F-Reiza,Formula V8 Gen3,energyX Faenza #5,"Formula 1 (V8 Gen 3),Formula 2",55,formula_reiza
@@ -2330,6 +2541,8 @@ Racing Bulls,F-V8_Gen1,Formula V8 Gen1 Model1 (M),energyX Faenza #20,Formula 1 (
 Racing Bulls,F-V8_Gen1,Formula V8 Gen1 Model1 (M),energyX Faenza #21,Formula 1 (V8 Gen 1),60,formula_v8_g1_m
 Racing Bulls,F-V8_Gen2,Formula V8 Gen2 Model1,energyX Faenza #14,Formula 1 (V8 Gen 2),61,formula_v8_g2
 Racing Bulls,F-V8_Gen2,Formula V8 Gen2 Model1,energyX Faenza #15,Formula 1 (V8 Gen 2),62,formula_v8_g2
+Racing Bulls,Formula Renault,Formula Renault 3.5,International Draco Racing #5 P. Fantin,Formula Renault 3.5 Series,55,formula_renault35
+Racing Bulls,Formula Renault,Formula Renault 3.5,International Draco Racing #6 L. Ghiotto,Formula Renault 3.5 Series,56,formula_renault35
 Rahal Letterman Lanigan Racing,F-Inter,Formula Inter MG-15,F.Inter MG-15 #3a,USF2000,51,formula_inter
 Rahal Letterman Lanigan Racing,F-Inter,Formula Inter MG-15,F.Inter MG-15 #3b,USF2000,55,formula_inter
 Rahal Letterman Lanigan Racing,F-Junior,Formula Junior,F-Junior #104,Formula Junior Historics North America,69,formula_junior
@@ -2345,6 +2558,10 @@ Rahal Letterman Lanigan Racing,F-USA_Gen3,Reynard 2Ki Honda,Reynard 2Ki Honda #2
 Rahal Letterman Lanigan Racing,F-USA_Gen3,Reynard 2Ki Honda,Reynard 2Ki Honda #27,Indy NXT,55,cart_reynard_2ki_honda
 Rahal Letterman Lanigan Racing,F-USA_Gen3,Reynard 2Ki Honda,Reynard 2Ki Honda #3,Indy NXT,52,cart_reynard_2ki_honda
 Rahal Letterman Lanigan Racing,F-USA_Gen3,Reynard 2Ki Honda,Reynard 2Ki Honda #4,"Champ Car World Series,IndyCar Series",53,cart_reynard_2ki_honda
+Raijin Dynamics,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 5,GR Yaris Cup,55,toyota_gr_yaris_todos
+Raijin Dynamics,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 6,GR Yaris Cup,56,toyota_gr_yaris_todos
+Raijin Dynamics,LancerCup,Mitsubishi GTO 97,red,Mitsubishi Cup,55,mitsubishi_gto_97
+Raijin Dynamics,LancerCup,Mitsubishi GTO 97,red_brims,Mitsubishi Cup,56,mitsubishi_gto_97
 Raven X Rally,F-Dirt,Formula Dirt,Formula Dirt #234,Autocross World Championship,59,formula_dirt
 Raven X Rally,F-Dirt,Formula Dirt,Formula Dirt #301,Autocross World Championship,60,formula_dirt
 Raven X Rally,Kartcross,Kart Cross,Kart Cross #42,Kart Cross World Championship,66,rally_kart
@@ -2433,6 +2650,14 @@ Red Canyon Racing,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #04,"ARCA Menards
 Red Canyon Racing,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #3,"ARCA Menards Series (Gen 4),NASCAR Cup Series (Gen 4),NASCAR Euro Series (Gen 4),NASCAR Second Division (Gen 4)",53,stock_usa_g2
 Red Canyon Racing,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #4,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",53,stock_usa_g3
 Red Canyon Racing,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #5,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",54,stock_usa_g3
+Redline Operations,Clio Cup,Renault Clio 5 Cup Phase 2,54 Gehin,Clio Cup Series,59,renault_clio_cup_v
+Redline Operations,Clio Cup,Renault Clio 5 Cup Phase 2,7 Carree,Clio Cup Series,60,renault_clio_cup_v
+Redline Operations,f488 series,Ferrari 488 Challenge (EU),Formula Racing #168,Ferrari Challenge North America (F488),71,fer488_cha
+Redline Operations,f488 series,Ferrari 488 Challenge (EU),Formula Racing #171,Ferrari Challenge North America (F488),72,fer488_cha
+Redline Operations,Lotus Cup,Lotus Exige V6 Cup,Team AEM #32,Lotus Cup USA,77,lotus_exige_430_racing
+Redline Operations,Lotus Cup,Lotus Exige V6 Cup,Team AEM #33,Lotus Cup USA,78,lotus_exige_430_racing
+Redline Operations,Lotus Cup,Lotus Exige V6 Cup,Team Recaro #43,Lotus Cup Europe,83,lotus_exige_430_racing
+Redline Operations,Lotus Cup,Lotus Exige V6 Cup,Team Recaro #44,Lotus Cup Europe,84,lotus_exige_430_racing
 Reg Parnell Racing,F-Classic_Gen1,Formula Classic Gen1 Model2,Deutsch Speed Racing #13,Formula 1 (Classic Gen 1),55,formula_classic_g1m2
 Reg Parnell Racing,F-Classic_Gen1,Formula Classic Gen1 Model2,Deutsch Speed Racing #14,Formula 1 (Classic Gen 1),56,formula_classic_g1m2
 Reg Parnell Racing,F-Classic_Gen2,Formula Classic Gen2 Model2,Deutsch Speed Racing #10,Formula 1 (Classic Gen 2),54,formula_classic_g2m2
@@ -2465,6 +2690,8 @@ Reg Parnell Racing,F-Vintage_Gen2,Formula Vintage Gen2 Model2,Royal Motorsports 
 Reg Parnell Racing,F-Vintage_Gen2,Formula Vintage Gen2 Model2,Royal Motorsports #14,Formula 1 (Vintage Gen 2),54,formula_vintage_g2m2
 Reg Parnell Racing,FE-G1,Formula Edge Model2,Surrey Racing #3,Formula 1 (Edge),53,formula_edge_g1m2
 Reg Parnell Racing,FE-G1,Formula Edge Model2,Surrey Racing #4,Formula 1 (Edge),54,formula_edge_g1m2
+Reg Parnell Racing,Formula Renault,Formula Renault 3.5,Arden Motorsport #7 P. Gasly,Formula Renault 3.5 Series,57,formula_renault35
+Reg Parnell Racing,Formula Renault,Formula Renault 3.5,Arden Motorsport #8 W. Buller,Formula Renault 3.5 Series,58,formula_renault35
 Reinhardt Rennsport,F-3,Dallara F301,Gordini G.P. #27,Formula 3,55,f301
 Reinhardt Rennsport,F-3,Dallara F301,Gordini G.P. #28,Formula 3,56,f301
 Reinhardt Rennsport,F-Inter,Formula Inter MG-15,F.Inter MG-15 #20,FRECA,64,formula_inter
@@ -2473,6 +2700,8 @@ Reinhardt Rennsport,F-Trainer,Formula Trainer,Formula Trainer #17,National Formu
 Reinhardt Rennsport,F-Trainer,Formula Trainer,Formula Trainer #18,National Formula Ford Championship,68,formula_trainer
 Reinhardt Rennsport,F-Trainer_A,Formula Trainer Advanced,Formula Trainer Advance #14,"Formula 4 Northern Europe,Formula 4 Southern Europe,Formula 4 UK",64,formula_trainer_d
 Reinhardt Rennsport,F-Trainer_A,Formula Trainer Advanced,Formula Trainer Advance #15,"Formula 4 Northern Europe,Formula 4 Southern Europe,Formula 4 UK",65,formula_trainer_d
+Reinhardt Rennsport,Formula Renault,Formula Renault 3.5,Tech 1 Racing #10 N. Latifi,Formula Renault 3.5 Series,60,formula_renault35
+Reinhardt Rennsport,Formula Renault,Formula Renault 3.5,Tech 1 Racing #9 M. Sørensen,Formula Renault 3.5 Series,59,formula_renault35
 Reiza Racing,ARC_Cam,ARC Camaro,Reiza Racing #13,Aussie Racing Cars Super Series,59,arc_camaro
 Reiza Racing,ARC_Cam,ARC Camaro,Reiza Racing #14,Aussie Racing Cars Super Series,60,arc_camaro
 Reiza Racing,SuperV8,Super V8,Team Reiza #19,Supercars Championship,55,super_v8
@@ -2483,8 +2712,14 @@ Renault F1 Team,F-V8_Gen1,Formula V8 Gen1 Model2,Team Virystone #1,Formula 1 (V8
 Renault F1 Team,F-V8_Gen1,Formula V8 Gen1 Model2,Team Virystone #2,Formula 1 (V8 Gen 1),52,renault_r26
 Renault F1 Team,F-V8_Gen2,Formula V8 Gen2 Model2,Team Virystone #5,Formula 1 (V8 Gen 2),51,renault_r28
 Renault F1 Team,F-V8_Gen2,Formula V8 Gen2 Model2,Team Virystone #6,Formula 1 (V8 Gen 2),52,renault_r28
+Renault Sport,Clio Cup,Renault Clio 5 Cup Phase 2,LFM Red,Clio Cup Series,69,renault_clio_cup_v
+Renault Sport,Clio Cup,Renault Clio 5 Cup Phase 2,LFM Rothmans,Clio Cup Series,70,renault_clio_cup_v
+Rennsport Global Division,audittscup,Audi TT Cup,Team SuperPro #35,Audi TT Cup Germany,75,audi_tts_racing
+Rennsport Global Division,audittscup,Audi TT Cup,Team SuperPro #36,Audi TT Cup Germany,76,audi_tts_racing
 Rennsport Global Division,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #55,"Porsche Carrera Cup North America,Porsche Carrera Cup UK,Porsche Carrera Supercup",56,porsche_991_gt3
 Rennsport Global Division,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #94,"Porsche Carrera Cup North America,Porsche Carrera Cup UK,Porsche Carrera Supercup",60,porsche_991_gt3_2
+Rennsport Global Division,Clio Cup,Renault Clio 5 Cup Phase 2,LFM Green,Clio Cup Series,65,renault_clio_cup_v
+Rennsport Global Division,Clio Cup,Renault Clio 5 Cup Phase 2,LFM Gulf,Clio Cup Series,66,renault_clio_cup_v
 Rennsport Global Division,Group A,Mercedes-Benz 190E 2.5-16 Evo II DTM,AMG Mercedes Berlin2000 #5,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",53,mercedes_evo2_dtm
 Rennsport Global Division,Group A,Mercedes-Benz 190E 2.5-16 Evo II DTM,AMG Mercedes Berlin2000 #6,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",54,mercedes_evo2_dtm
 Rennsport Global Division,Group C,Porsche 962C,Porsche AG Racing #1,World Sports-Prototype Championship,51,porsche_962c
@@ -2537,6 +2772,10 @@ Ridgeline Motorsports,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #34,"ARCA Men
 Ridgeline Motorsports,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #35,"ARCA Menards Series (Gen 4),NASCAR Cup Series (Gen 4),NASCAR Euro Series (Gen 4),NASCAR Second Division (Gen 4)",70,stock_usa_g2
 Ridgeline Motorsports,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #51,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",69,stock_usa_g3
 Ridgeline Motorsports,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #53,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",70,stock_usa_g3
+Sakuramaru Works,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 7,GR Yaris Cup,57,toyota_gr_yaris_todos
+Sakuramaru Works,GR Yaris Cup,Toyota GR Yaris RZ TODOS Edition,TODOS 8,GR Yaris Cup,58,toyota_gr_yaris_todos
+Sakuramaru Works,LancerCup,Mitsubishi GTO 97,white,Mitsubishi Cup,57,mitsubishi_gto_97
+Sakuramaru Works,LancerCup,Mitsubishi GTO 97,white_brims,Mitsubishi Cup,58,mitsubishi_gto_97
 Sawgrass Performance Group,F-Trainer,Formula Trainer,Formula Trainer #13,F1600,63,formula_trainer
 Sawgrass Performance Group,F-Trainer,Formula Trainer,Formula Trainer #14,F1600,64,formula_trainer
 Sawgrass Performance Group,F-Trainer_A,Formula Trainer Advanced,Formula Trainer Advance #4,USF Juniors,54,formula_trainer_d
@@ -2545,6 +2784,10 @@ Sawgrass Performance Group,F-Vee,Formula Vee Gen1 + Fin,Andre Suenaga #10,Formul
 Sawgrass Performance Group,F-Vee,Formula Vee Gen1 + Fin,Dave Sharp #16,Formula Vee North America,56,formula_vee_fin
 Sawgrass Performance Group,F-Vee_Gen2,Formula Vee Gen2,Marcelo Medici #33,Formula Vee North America (Gen 2),59,formula_vee_gen2
 Sawgrass Performance Group,F-Vee_Gen2,Formula Vee Gen2,Ollie Paludo #777,Formula Vee North America (Gen 2),66,formula_vee_gen2
+Sawgrass Performance Group,F2000,Skip Barber Formula 2000 (Regional),RedBull,F2000 Championship Series,70,skip_barber_f2000
+Sawgrass Performance Group,F2000,Skip Barber Formula 2000 (Regional),RedBull,F2000 Championship Series,71,skip_barber_f2000
+Schwarzwald Racing Group,audittscup,Audi TT Cup,Team Billcker #4,Audi TT Cup Germany,77,audi_tts_racing
+Schwarzwald Racing Group,audittscup,Audi TT Cup,Team Billcker #5,Audi TT Cup Germany,78,audi_tts_racing
 Schwarzwald Racing Group,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #911,"Porsche Carrera Cup North America,Porsche Carrera Supercup",51,porsche_991_gt3
 Schwarzwald Racing Group,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #911,"Porsche Carrera Cup North America,Porsche Carrera Supercup",51,porsche_991_gt3_2
 Schwarzwald Racing Group,Group A,Mercedes-Benz 190E 2.5-16 Evo II DTM,Dietrich Autosports #48,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",61,mercedes_evo2_dtm
@@ -2611,6 +2854,10 @@ Scuderia Chiarelli,TSICup,Volkswagen Polo,VW Polo #002,TSI Cup Brasil,51,vw_polo
 Scuderia Chiarelli,TSICup,Volkswagen Polo,VW Polo #1,TSI Cup Brasil,52,vw_polo
 Scuderia Chiarelli,TSICup,Volkswagen Polo GTS,VW Polo GTS #002,TSI Cup World,51,vw_polo_gts
 Scuderia Chiarelli,TSICup,Volkswagen Polo GTS,VW Polo GTS #1,TSI Cup World,52,vw_polo_gts
+Scuderia Corsa International,f355 series,Ferrari F355 Challenge,Bianco Blu #161,Ferrari Challenge Europe (F355),61,f355_challenge
+Scuderia Corsa International,f355 series,Ferrari F355 Challenge,Bianco Blu #162,Ferrari Challenge Europe (F355),62,f355_challenge
+Scuderia Corsa International,f488 series,Ferrari 488 Challenge (EU),Formula Racing #160,Ferrari Challenge Europe (F488),69,fer488_cha
+Scuderia Corsa International,f488 series,Ferrari 488 Challenge (EU),Team Zenith Sion - Lausanne #162,Ferrari Challenge Europe (F488),70,fer488_cha
 Scuderia Corsa International,Group A,Audi V8 quattro DTM,Audi V8 quattro DTM #14,Retro DTM '90,57,audi_v8_dtm
 Scuderia Corsa International,Group A,Audi V8 quattro DTM,Audi V8 quattro DTM #17,Retro DTM '90,58,audi_v8_dtm
 Scuderia Corsa International,GT1,Panoz Esperante GTR-1,Panoz Esperante GTR-1 #20,BPR Global GT Series,53,panoz_esperante_gtr1
@@ -2623,8 +2870,10 @@ Scuderia Corsa International,GT1_05,Milano GT55,Milano GT55 #55,FIA GT Champions
 Scuderia Corsa International,GT1_05,Milano GT55,Milano GT55 #6,FIA GT1 World Championship,52,milano_gt55
 Scuderia Corsa International,GT2_05,Milano GT36,Milano GT36 #51,Rolex Sports Car Series,57,milano_gt36
 Scuderia Corsa International,GT2_05,Milano GT36,Milano GT36 #64,Rolex Sports Car Series,58,milano_gt36
-Scuderia Corsa International,GT3_Gen2,Lamborghini Huracan GT3 EVO2,Lamborghini Huracan GT3 EVO2 #19 (IMSA 2024),"GT World Challenge Europe,GT World Challenge Sprint,Nürburgring Langstrecken-Serie",51,lamborghini_huracan_gt3_evo2
-Scuderia Corsa International,GT3_Gen2,Lamborghini Huracan GT3 EVO2,Lamborghini Huracan GT3 EVO2 #78 (IMSA 2024),"GT World Challenge Europe,GT World Challenge Sprint,Nürburgring Langstrecken-Serie",54,lamborghini_huracan_gt3_evo2
+Scuderia Corsa International,GT3_Gen2,Ferrari 296 GT3,2023 Cetilar Racing #47 IMSA - Rolex 24 at Daytona,Nürburgring Langstrecken-Serie,56,ferrari_296_gt3_cf
+Scuderia Corsa International,GT3_Gen2,Ferrari 296 GT3,2023 N24H racingone #19,Nürburgring Langstrecken-Serie,57,ferrari_296_gt3_cf
+Scuderia Corsa International,GT3_Gen2,Lamborghini Huracan GT3 EVO2,Lamborghini Huracan GT3 EVO2 #19 (IMSA 2024),"GT World Challenge Europe,GT World Challenge Sprint",51,lamborghini_huracan_gt3_evo2
+Scuderia Corsa International,GT3_Gen2,Lamborghini Huracan GT3 EVO2,Lamborghini Huracan GT3 EVO2 #78 (IMSA 2024),"GT World Challenge Europe,GT World Challenge Sprint",54,lamborghini_huracan_gt3_evo2
 Scuderia Corsa International,GT4,Aston Martin Vantage GT4 Evo,AMR Vantage GT4 Evo #301,"GT4 European Series,Nürburgring Langstrecken-Serie",51,aston_martin_vantage_gt4_evo
 Scuderia Corsa International,GT4,Aston Martin Vantage GT4 Evo,AMR Vantage GT4 Evo #302,"GT4 European Series,Nürburgring Langstrecken-Serie",52,aston_martin_vantage_gt4_evo
 Scuderia Corsa International,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #07,"Lamborghini Diablo Trophy Anniversary,Lamborghini SuperSport Trophy",57,lamborghini_diablo_svr
@@ -2675,6 +2924,10 @@ Scuderia Ferrari,F-Vintage_Gen1,Formula Vintage Gen1 Model2,Scuderia Forza #7,Fo
 Scuderia Ferrari,F-Vintage_Gen1,Formula Vintage Gen1 Model2,Scuderia Forza #8,Formula 1 (Vintage Gen 1),56,formula_vintage_g1m2
 Scuderia Ferrari,F-Vintage_Gen2,Formula Vintage Gen2 Model2,Scuderia Forza #10,Formula 1 (Vintage Gen 2),52,formula_vintage_g2m2
 Scuderia Ferrari,F-Vintage_Gen2,Formula Vintage Gen2 Model2,Scuderia Forza #9,Formula 1 (Vintage Gen 2),51,formula_vintage_g2m2
+Scuderia Ferrari,f355 series,Ferrari F355 Challenge,Rosso #110,"Ferrari Challenge Europe (F355),Ferrari Challenge North America (F355)",67,f355_challenge
+Scuderia Ferrari,f355 series,Ferrari F355 Challenge,Rosso #111,"Ferrari Challenge Europe (F355),Ferrari Challenge North America (F355)",68,f355_challenge
+Scuderia Ferrari,f488 series,Ferrari 488 Challenge (EU),Rossocorsa - Pellin Racing #27,"Ferrari Challenge Europe (F488),Ferrari Challenge North America (F488)",54,fer488_cha
+Scuderia Ferrari,f488 series,Ferrari 488 Challenge (EU),Rossocorsa #23,"Ferrari Challenge Europe (F488),Ferrari Challenge North America (F488)",52,fer488_cha
 Scuderia Ferrari,FE-G1,Formula Edge Model1,Scuderia Forza #27,Formula 1 (Edge),53,formula_edge_g1m1
 Scuderia Ferrari,FE-G1,Formula Edge Model1,Scuderia Forza #28,Formula 1 (Edge),54,formula_edge_g1m1
 Scuderia Filipinetti,TC60S,Lamborghini Miura SV,Giallo,International Championship for Makes,52,lamborghini_miura_sv
@@ -2697,6 +2950,8 @@ Scuderia Scribante,F-Vintage_Gen1,Formula Vintage Gen1 Model2,EMS Racing #3,Form
 Scuderia Scribante,F-Vintage_Gen1,Formula Vintage Gen1 Model2,EMS Racing #4,Formula 1 (Vintage Gen 1),54,formula_vintage_g1m2
 Scuderia Scribante,F-Vintage_Gen2,Formula Vintage Gen2 Model1,EMS Racing #1,Formula 1 (Vintage Gen 2),51,formula_vintage_g2m1
 Scuderia Scribante,F-Vintage_Gen2,Formula Vintage Gen2 Model1,EMS Racing #2,Formula 1 (Vintage Gen 2),52,formula_vintage_g2m1
+Scuderia Scribante,f355 series,Ferrari F355 Challenge,Argento #107,Ferrari Challenge Europe (F355),63,f355_challenge
+Scuderia Scribante,f355 series,Ferrari F355 Challenge,Argento #108,Ferrari Challenge Europe (F355),64,f355_challenge
 Scuderia Scribante,Group C,Nissan R89C,Nissan R89C #22,World Sports-Prototype Championship,55,nissan_r89c
 Scuderia Scribante,Group C,Nissan R89C,Nissan R89C #36,World Sports-Prototype Championship,56,nissan_r89c
 Scuderia Scribante,GT1,Nissan R390 GT1,Nissan R390 GT1 #31,BPR Global GT Series,55,nissan_r390_gt1
@@ -2719,6 +2974,10 @@ Scuderia Valeriani,F-Vee,Formula Vee Gen1 + Fin,Daniel Rienda #5,"Formula Vee Ge
 Scuderia Valeriani,F-Vee,Formula Vee Gen1 + Fin,Pedro Fachini #06,"Formula Vee Germany,Formula Vee UK",54,formula_vee_fin
 Scuderia Valeriani,F-Vee_Gen2,Formula Vee Gen2,Levi Simoes #44,"Formula Vee Germany (Gen 2),Formula Vee UK (Gen 2)",61,formula_vee_gen2
 Scuderia Valeriani,F-Vee_Gen2,Formula Vee Gen2,Lucas Veloso #999,"Formula Vee Germany (Gen 2),Formula Vee UK (Gen 2)",67,formula_vee_gen2
+Scuderia Valeriani,f355 series,Ferrari F355 Challenge,Nero Verde #8,Ferrari Challenge Europe (F355),65,f355_challenge
+Scuderia Valeriani,f355 series,Ferrari F355 Challenge,Nero Verde #9,Ferrari Challenge Europe (F355),66,f355_challenge
+Scuderia Valeriani,Formula Renault,Formula Renault 3.5,ISR #17 J. Jaafar,Formula Renault 3.5 Series,65,formula_renault35
+Scuderia Valeriani,Formula Renault,Formula Renault 3.5,SMS Vasmac Motorsport #32,Formula Renault 3.5 Series,76,formula_renault35
 Solari Motorworks,G55Supercup,Ginetta G55 GT4 Supercup,Firenze Autosports #116,Ginetta GT4 Supercup,73,ginetta_g55_gt4
 Solari Motorworks,G55Supercup,Ginetta G55 GT4 Supercup,Firenze Autosports #117,Ginetta GT4 Supercup,74,ginetta_g55_gt4
 Solari Motorworks,GT1_05,Lister Storm GTM,Lister Storm GTM #14,Northern Europe GT Championship,51,lister_storm_gtm
@@ -2778,6 +3037,10 @@ Stallion Motorsports,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #13,"ARCA Mena
 Stallion Motorsports,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #14,"ARCA Menards Series (Gen 4),NASCAR Cup Series (Gen 4),NASCAR Euro Series (Gen 4),NASCAR Second Division (Gen 4)",60,stock_usa_g2
 Stallion Motorsports,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #13,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",59,stock_usa_g3
 Stallion Motorsports,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #15,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",60,stock_usa_g3
+Steibel Motorsport,Octavia Cup,Skoda Octavia Cup,Petr ČÍŽEK 76,Škoda Octavia RS Cup,62,skoda_octavia_cup_2018
+Steibel Motorsport,Octavia Cup,Skoda Octavia Cup,Petr Fulín jr. 96,Škoda Octavia RS Cup,64,skoda_octavia_cup_2018
+Steibel Motorsport,Octavia Cup 2008,Skoda Octavia Cup 2008,Janák 6,Škoda Octavia Cup,57,
+Steibel Motorsport,Octavia Cup 2008,Skoda Octavia Cup 2008,Janiš 5,Škoda Octavia Cup,58,
 Sterling Performance Group,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #20,Porsche Carrera Cup UK,55,porsche_991_gt3_2
 Sterling Performance Group,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #29,Porsche Carrera Cup UK,56,porsche_991_gt3_2
 Sterling Performance Group,Cat_Superlight,Caterham Superlight,Caterham Superlight #45,Caterham Seven Championship,69,caterham_superlight
@@ -2796,6 +3059,8 @@ Sterling Performance Group,GT4,Ginetta G55 GT4,Ginetta G55 GT4 #13,"GT4 European
 Sterling Performance Group,GT4,Ginetta G55 GT4,Ginetta G55 GT4 #19,"GT4 European Series,Nürburgring Langstrecken-Serie",53,ginetta_g55_gt4_2
 Sterling Performance Group,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #15,"IMSA Michelin Pilot Challenge,Mini Challenge",59,mini_cooper
 Sterling Performance Group,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #17,"IMSA Michelin Pilot Challenge,Mini Challenge",60,mini_cooper
+Stuttgart Performance Engineering,audittscup,Audi TT Cup,Team Stillen #16,Audi TT Cup Germany,79,audi_tts_racing
+Stuttgart Performance Engineering,audittscup,Audi TT Cup,Team Stillen #17,Audi TT Cup Germany,80,audi_tts_racing
 Stuttgart Performance Engineering,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #34,"Porsche Carrera Cup North America,Porsche Carrera Cup UK,Porsche Carrera Supercup",57,porsche_991_gt3_2
 Stuttgart Performance Engineering,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #4,"Porsche Carrera Cup North America,Porsche Carrera Cup UK,Porsche Carrera Supercup",53,porsche_991_gt3_2
 Stuttgart Performance Engineering,Group A,Mercedes-Benz 190E 2.5-16 Evo II DTM,Team Midas Racing #10,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",55,mercedes_evo2_dtm
@@ -2817,8 +3082,12 @@ Stuttgart Performance Engineering,LMDh,Porsche 963,Porsche 963 #6 (IMSA 2024),IM
 Stuttgart Performance Engineering,LMDh,Porsche 963,Porsche 963 #7 (IMSA 2024),IMSA WeatherTech SportsCar Championship,53,porsche_963_gtp
 Stuttgart Performance Engineering,Procar,BMW M1 Procar,WeiBbier/Petrocelli Racing #17,BMW M1 Procar,57,bmw_m1_procar
 Stuttgart Performance Engineering,Procar,BMW M1 Procar,WeiBbier/Petrocelli Racing #18,BMW M1 Procar,58,bmw_m1_procar
+Summit Peak Motorsports,audittscup,Audi TT Cup,Team Ilabb #09,Audi TT Cup Germany,87,audi_tts_racing
+Summit Peak Motorsports,audittscup,Audi TT Cup,Team Ilabb #10,Audi TT Cup Germany,88,audi_tts_racing
 Summit Peak Motorsports,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #96,"Porsche Carrera Cup North America,Porsche Carrera Supercup",60,porsche_991_gt3
 Summit Peak Motorsports,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #97,"Porsche Carrera Cup North America,Porsche Carrera Supercup",61,porsche_991_gt3
+Summit Peak Motorsports,f355 series,Ferrari F355 Challenge,Verde Nero #25,"Ferrari Challenge Europe (F355),Ferrari Challenge North America (F355)",75,f355_challenge
+Summit Peak Motorsports,f355 series,Ferrari F355 Challenge,Verde Nero #26,"Ferrari Challenge Europe (F355),Ferrari Challenge North America (F355)",76,f355_challenge
 Summit Peak Motorsports,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #09,Ginetta Junior Championship North America,54,ginetta_g40_cup
 Summit Peak Motorsports,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #10,Ginetta Junior Championship North America,55,ginetta_g40_cup
 Summit Peak Motorsports,Group A,Mercedes-Benz 190E 2.5-16 Evo II DTM,Green Spartan #26,Deutsche Tourenwagen Meisterschaft,57,mercedes_evo2_dtm
@@ -2855,6 +3124,10 @@ TCR,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #12,"IMSA Michelin Pilot Chall
 TCR,MiniChallenge,MINI Cooper JCW,MINI Cooper JCW #14,"IMSA Michelin Pilot Challenge,Mini Challenge",58,mini_cooper
 TCR,P4,MCR S2000,MCR S2000 #23,Radical Cup Europe,69,mcr2000
 TCR,P4,MCR S2000,MCR S2000 #31,Radical Cup Europe,76,mcr2000
+Team ARP,Lotus Cup,Lotus Exige V6 Cup,Team ARP #60,"Lotus Cup Europe,Lotus Cup USA",87,lotus_exige_430_racing
+Team ARP,Lotus Cup,Lotus Exige V6 Cup,Team ARP #61,"Lotus Cup Europe,Lotus Cup USA",88,lotus_exige_430_racing
+Team CSF,Lotus Cup,Lotus Exige V6 Cup,Team CSF #41,Lotus Cup USA,81,lotus_exige_430_racing
+Team CSF,Lotus Cup,Lotus Exige V6 Cup,Team CSF #42,Lotus Cup USA,82,lotus_exige_430_racing
 Team Elite,Group C,Porsche 962C,Sorte Total Racing #8,World Sports-Prototype Championship,54,porsche_962c
 Team Elite,Group C,Porsche 962C,Vidtak Porsche Racing #7,World Sports-Prototype Championship,53,porsche_962c
 Team Elite,GT1,Panoz Esperante GTR-1,Panoz Esperante GTR-1 #18,BPR Global GT Series,51,panoz_esperante_gtr1
@@ -2867,6 +3140,8 @@ Team Elite,TC60S2,Lotus 23,Lotus 23 #50,International Championship for GT Manufa
 Team Elite,TC60S2,Lotus 23,Lotus 23 #52,International Championship for GT Manufacturers,54,lotus_23
 Team Elite,TC70S,Porsche 911 RSR 1974,Porsche 911 RSR 74 #10,World Championship for Makes,55,porsche_911_rsr_74
 Team Elite,TC70S,Porsche 911 RSR 1974,Porsche 911 RSR 74 #11,World Championship for Makes,56,porsche_911_rsr_74
+Team Grey,Lotus Cup,Lotus Exige V6 Cup,Team HR #49,Lotus Cup Europe,85,lotus_exige_430_racing
+Team Grey,Lotus Cup,Lotus Exige V6 Cup,Team HR #50,Lotus Cup Europe,86,lotus_exige_430_racing
 Team Hudson Hire Racing,ARC_Cam,ARC Camaro,Team Hudson Hire Racing #3,Aussie Racing Cars Super Series,53,arc_camaro
 Team Hudson Hire Racing,ARC_Cam,ARC Camaro,Team Hudson Hire Racing #4,Aussie Racing Cars Super Series,54,arc_camaro
 Team Hudson Hire Racing,SuperV8,Super V8,Hudson Hire Racing #44,Supercars Championship,73,super_v8
@@ -2915,6 +3190,10 @@ Team Lotus,F-Vintage_Gen2,Formula Vintage Gen2 Model3,Team Hornsey #2,Formula 1 
 Team Lotus,F-Vintage_Gen2,Formula Vintage Gen2 Model3,Team Hornsey #3,Formula 1 (Vintage Gen 2),52,lotus_49c
 Team Lotus,FE-G1,Formula Edge Model2,Paddy G.P. #14,Formula 1 (Edge),59,formula_edge_g1m2
 Team Lotus,FE-G1,Formula Edge Model2,Paddy G.P. #15,Formula 1 (Edge),60,formula_edge_g1m2
+Team Lotus,Formula Renault,Formula Renault 3.5,Lotus #15 M. Stöckinger,Formula Renault 3.5 Series,63,formula_renault35
+Team Lotus,Formula Renault,Formula Renault 3.5,Lotus #16 M. Vaxivière,Formula Renault 3.5 Series,64,formula_renault35
+Team Lotus,Lotus Cup,Lotus Exige V6 Cup,Team Lotus #97,"Lotus Cup Europe,Lotus Cup USA",91,lotus_exige_430_racing
+Team Lotus,Lotus Cup,Lotus Exige V6 Cup,Team Lotus #98,"Lotus Cup Europe,Lotus Cup USA",92,lotus_exige_430_racing
 Team Lotus,TC60S2,Lotus 23,Lotus 23 #47,International Championship for GT Manufacturers,51,lotus_23
 Team Lotus,TC60S2,Lotus 23,Lotus 23 #48,International Championship for GT Manufacturers,52,lotus_23
 Team Penske,F-3,Dallara F309,BR Motorsport #9,USF Pro 2000,56,f309
@@ -2949,6 +3228,8 @@ Team Redlight,ARC_Cam,ARC Camaro,Team Redlight #36,Aussie Racing Cars Super Seri
 Team Redlight,ARC_Cam,ARC Camaro,Team Redlight #37,Aussie Racing Cars Super Series,64,arc_camaro
 Team Redlight,SuperV8,Super V8,Team Redlight #23,Supercars Championship,59,super_v8
 Team Redlight,SuperV8,Super V8,Team Redlight #24,Supercars Championship,60,super_v8
+Team TTS,audittscup,Audi TT Cup,Team TTS #1,"Audi TT Cup Germany,Audi TT Cup UK",71,audi_tts_racing
+Team TTS,audittscup,Audi TT Cup,Team TTS #2,"Audi TT Cup Germany,Audi TT Cup UK",72,audi_tts_racing
 Tech-Speed Racing,Group C,Chevrolet Corvette GTP,Chevrolet Corvette GTP #33,World Sports-Prototype Championship,54,corvette_gtp
 Tech-Speed Racing,Group C,Chevrolet Corvette GTP,Chevrolet Corvette GTP #34,World Sports-Prototype Championship,55,corvette_gtp
 Tech-Speed Racing,TC60S,Alfa Romeo GTAM,21 SRT Holland,International Championship for Makes,55,alfa_romeo_gtam
@@ -2977,6 +3258,8 @@ The 405 Garage,F-Vee,Formula Vee Gen1 + Fin,Andrey Valerio #18,Formula Vee North
 The 405 Garage,F-Vee,Formula Vee Gen1 + Fin,Wallace Martins #21,Formula Vee North America,58,formula_vee_fin
 The 405 Garage,F-Vee_Gen2,Formula Vee Gen2,Vinicius Andrade #30,Formula Vee North America (Gen 2),58,formula_vee_gen2
 The 405 Garage,F-Vee_Gen2,Formula Vee Gen2,Vinicius Vilela #82,Formula Vee North America (Gen 2),63,formula_vee_gen2
+The 405 Garage,F2000,Skip Barber Formula 2000 (Regional),Puma,F2000 Championship Series,67,skip_barber_f2000
+The 405 Garage,F2000,Skip Barber Formula 2000 (Regional),Samsung,F2000 Championship Series,72,skip_barber_f2000
 Thunder Apex RX,F-Dirt,Formula Dirt,Formula Dirt #93,Autocross World Championship,56,formula_dirt
 Thunder Apex RX,F-Dirt,Formula Dirt,Formula Dirt #99,Autocross World Championship,57,formula_dirt
 Thunder Apex RX,Kartcross,Kart Cross,Kart Cross #012,Kart Cross World Championship,61,rally_kart
@@ -2991,12 +3274,14 @@ Thunderhead Motorsports,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #00,"NASCAR
 Thunderhead Motorsports,Stock_USA_Gen3,Stock USA Gen3,Stock USA Gen3 #02,"NASCAR Cup Series (Next Gen),NASCAR Euro Series (Next Gen),NASCAR Second Division (Next Gen)",52,stock_usa_g3
 Thunderhead Motorsports,STT,Super Trophy Trucks,Super Trophy Trucks #6,Super Trophy Trucks,53,super_trophy_truck
 Thunderhead Motorsports,STT,Super Trophy Trucks,Super Trophy Trucks #7,Super Trophy Trucks,54,super_trophy_truck
+Tianhe Speed Team,LancerCup,Mitsubishi Lancer R,Algo Racing #72,Mitsubishi Cup,64,mitsubishi_lancerr
+Tianhe Speed Team,LancerCup,Mitsubishi Lancer R,Rominos #63,Mitsubishi Cup,63,mitsubishi_lancerr
 Titanium Endurance Racing,DPI,Cadillac DPi-VR,Cadillac DPi-V.R #01,IMSA WeatherTech SportsCar Championship (DPi),51,cadillac_dpi-vr
 Titanium Endurance Racing,DPI,Cadillac DPi-VR,Cadillac DPi-V.R #02,IMSA WeatherTech SportsCar Championship (DPi),52,cadillac_dpi-vr
 Titanium Endurance Racing,GT3_Gen2,Chevrolet Corvette Z06 GT3.R,Chevrolet Corvette Z06 GT3.R #13 (IMSA 2024),Intercontinental GT Challenge,53,corvette_z06_gt3r
 Titanium Endurance Racing,GT3_Gen2,Chevrolet Corvette Z06 GT3.R,Chevrolet Corvette Z06 GT3.R #17 (IMSA 2024),Intercontinental GT Challenge,54,corvette_z06_gt3r
-Titanium Endurance Racing,GT3_Gen2,Lamborghini Huracan GT3 EVO2,Lamborghini Huracan GT3 EVO2 #60 (IMSA 2024),"GT World Challenge America,GT World Challenge Sprint",53,lamborghini_huracan_gt3_evo2
-Titanium Endurance Racing,GT3_Gen2,Lamborghini Huracan GT3 EVO2,Lamborghini Huracan GT3 EVO2 #83 (IMSA 2024),"GT World Challenge America,GT World Challenge Sprint",55,lamborghini_huracan_gt3_evo2
+Titanium Endurance Racing,GT3_Gen2,Ford Mustang GT3,Ford Mustang GT3 #64 Multimatic (IMSA 2024 Laguna Seca),"GT World Challenge America,GT World Challenge Sprint",56,ford_mustang_gt3_trr2
+Titanium Endurance Racing,GT3_Gen2,Ford Mustang GT3,Ford Mustang GT3 #65 Multimatic (IMSA 2024 Laguna Seca),"GT World Challenge America,GT World Challenge Sprint",58,ford_mustang_gt3_trr2
 Titanium Endurance Racing,GT4,McLaren 570S GT4,McLaren 570S GT4 #001,"GT4 America,IMSA Michelin Pilot Challenge",51,mclaren_570s_gt4
 Titanium Endurance Racing,GT4,McLaren 570S GT4,McLaren 570S GT4 #002,"GT4 America,IMSA Michelin Pilot Challenge",52,mclaren_570s_gt4
 Titanium Endurance Racing,Hypercars,Brabham BT62,Brabham BT62 #05,Gran Turismo Hyper Series,55,brabham_bt62
@@ -3058,6 +3343,10 @@ TMG Racing,StockCarV8_2023,Chevrolet Cruze Stock Car 2023,Lubrax Podium TMG - F.
 TMG Racing,StockCarV8_2023,Chevrolet Cruze Stock Car 2023,Lubrax Podium TMG - J.Campos #4,"Stock Car Pro Series (2023),Turismo Carretera",53,stock_cruze_23
 TMG Racing,StockCarV8_2024,Chevrolet Cruze Stock Car 2024,TMG Racing - F.Massa #19,Stock Car Pro Series,58,stock_cruze_24
 TMG Racing,StockCarV8_2024,Chevrolet Cruze Stock Car 2024,TMG Racing - R.Suzuki #8,Stock Car Pro Series,57,stock_cruze_24
+Tridente Global Competizione,f355 series,Ferrari F355 Challenge,Bianco Rosso #66,Ferrari Challenge Europe (F355),69,f355_challenge
+Tridente Global Competizione,f355 series,Ferrari F355 Challenge,Bianco Rosso #67,Ferrari Challenge Europe (F355),70,f355_challenge
+Tridente Global Competizione,f488 series,Ferrari 488 Challenge (EU),Rossocorsa #118,Ferrari Challenge Europe (F488),66,fer488_cha
+Tridente Global Competizione,f488 series,Ferrari 488 Challenge (EU),Scuderia Praha #117,Ferrari Challenge Europe (F488),65,fer488_cha
 Tridente Global Competizione,GT1,McLaren F1 GTR,McLaren F1 GTR #03,BPR Global GT Series,53,mclaren_f1_gtr
 Tridente Global Competizione,GT1,McLaren F1 GTR,McLaren F1 GTR #07,BPR Global GT Series,54,mclaren_f1_gtr
 Tridente Global Competizione,GT1_05,Maserati MC12 GT1,Maserati MC12 GT1 #1,"American Le Mans Series,FIA GT1 World Championship,Southern Europe GT Championship",51,maserati_mc12_gt1
@@ -3074,6 +3363,10 @@ Tridente Global Competizione,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-
 Tridente Global Competizione,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #12,"Lamborghini Diablo Trophy Anniversary,Lamborghini SuperSport Trophy",62,lamborghini_diablo_svr
 Tridente Global Competizione,Super Trofeo,Lamborghini Huracan Super Trofeo EVO2,Lamborghini Huracan Super Trofeo EVO2 #30,"Lamborghini Super Trofeo Europe,Lamborghini Super Trofeo North America",61,lamborghini_huracan_supertrofeo_evo2
 Tridente Global Competizione,Super Trofeo,Lamborghini Huracan Super Trofeo EVO2,Lamborghini Huracan Super Trofeo EVO2 #42,"Lamborghini Super Trofeo Europe,Lamborghini Super Trofeo North America",62,lamborghini_huracan_supertrofeo_evo2
+Vancia Autosports,Clio Cup,Renault Clio 5 Cup Phase 2,133 Chaligne,Clio Cup Series,58,renault_clio_cup_v
+Vancia Autosports,Clio Cup,Renault Clio 5 Cup Phase 2,99 Maio Europe,Clio Cup Series,57,renault_clio_cup_v
+Vancia Autosports,Lotus Cup,Lotus Exige V6 Cup,Team KN #68,Lotus Cup Europe,89,lotus_exige_430_racing
+Vancia Autosports,Lotus Cup,Lotus Exige V6 Cup,Team KN #69,Lotus Cup Europe,90,lotus_exige_430_racing
 Vanguard Motorsport Group,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #1,"Porsche Carrera Cup North America,Porsche Carrera Supercup",53,porsche_991_gt3
 Vanguard Motorsport Group,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #2,"Porsche Carrera Cup North America,Porsche Carrera Supercup",52,porsche_991_gt3_2
 Vanguard Motorsport Group,Cat_Superlight,Caterham Superlight,Caterham Superlight #76,Caterham Seven Championship,73,caterham_superlight
@@ -3098,6 +3391,10 @@ Vauquelin Grand Prix,F-Vee,Formula Vee Gen1 + Fin,Andrey Valerio #18,"Formula Ve
 Vauquelin Grand Prix,F-Vee,Formula Vee Gen1 + Fin,Wallace Martins #21,"Formula Vee Germany,Formula Vee UK",58,formula_vee_fin
 Vauquelin Grand Prix,F-Vee_Gen2,Formula Vee Gen2,Vinicius Andrade #30,"Formula Vee Germany (Gen 2),Formula Vee UK (Gen 2)",58,formula_vee_gen2
 Vauquelin Grand Prix,F-Vee_Gen2,Formula Vee Gen2,Vinicius Vilela #82,"Formula Vee Germany (Gen 2),Formula Vee UK (Gen 2)",63,formula_vee_gen2
+Vauquelin Grand Prix,Formula Renault,Formula Renault 3.5,Strakka Racing #11 W. Stevens,Formula Renault 3.5 Series,61,formula_renault35
+Vauquelin Grand Prix,Formula Renault,Formula Renault 3.5,Strakka Racing #12 M. Laine,Formula Renault 3.5 Series,62,formula_renault35
+Vector Dynamics Racing,audittscup,Audi TT Cup,Team Stillen #16,Audi TT Cup UK,79,audi_tts_racing
+Vector Dynamics Racing,audittscup,Audi TT Cup,Team Stillen #17,Audi TT Cup UK,80,audi_tts_racing
 Vector Dynamics Racing,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #65,"Porsche Carrera Cup UK,Porsche Carrera Supercup",57,porsche_991_gt3
 Vector Dynamics Racing,Carrera Cup,Porsche 911 GT3 Cup 4.0,Porsche 911 GT3 Cup 4.0 #70,"Porsche Carrera Cup UK,Porsche Carrera Supercup",59,porsche_991_gt3_2
 Vector Dynamics Racing,GT1_05,Chevrolet Corvette C5-R,Chevrolet Corvette C5-R #71,GT Revival Series,57,corvette_c5r
@@ -3138,6 +3435,8 @@ Velocity UK Developments,P4,MCR S2000,MCR S2000 #25,Radical Cup Europe,70,mcr200
 Velocity UK Developments,P4,MCR S2000,MCR S2000 #26,Radical Cup Europe,71,mcr2000
 Via-Marelli Competizione,CopaTruck,Vulkan Truck,Vulkan #33,European Truck Racing Championship,51,ftruck_vulkan
 Via-Marelli Competizione,CopaTruck,Vulkan Truck,Vulkan #47,European Truck Racing Championship,52,ftruck_vulkan
+Via-Marelli Competizione,f355 series,Ferrari F355 Challenge,Bianco Verde #152,Ferrari Challenge Europe (F355),71,f355_challenge
+Via-Marelli Competizione,f355 series,Ferrari F355 Challenge,Bianco Verde #153,Ferrari Challenge Europe (F355),72,f355_challenge
 Via-Marelli Competizione,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #05,Ginetta Junior Championship Europe,53,ginetta_g40_cup
 Via-Marelli Competizione,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #09,Ginetta Junior Championship Europe,54,ginetta_g40_cup
 Via-Marelli Competizione,Group A,BMW M3 Sport Evo Group A,Team DT Racing #15,Retro DTM '90,53,bmw_m3_e30_a
@@ -3176,8 +3475,8 @@ Vistula Racing Lab,F-Trainer_A,Formula Trainer Advanced,Formula Trainer Advance 
 Vistula Racing Lab,F-Trainer_A,Formula Trainer Advanced,Formula Trainer Advance #26,"Formula 4 Northern Europe,Formula 4 Southern Europe,Formula 4 UK",76,formula_trainer_d
 Vitesse Pro-Racing,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #32,Ginetta Junior Championship Europe,61,ginetta_g40_cup
 Vitesse Pro-Racing,G40Cup,Ginetta G40 Cup,Ginetta G40 Cup #34,Ginetta Junior Championship Europe,62,ginetta_g40_cup
-Vitesse Pro-Racing,Group A,Alfa Romeo 155 Ti V6 DTM,1995 Giudici 13,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",53,alfa_romeo_155_dtm
-Vitesse Pro-Racing,Group A,Alfa Romeo 155 Ti V6 DTM,1995 Modena 18,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",54,alfa_romeo_155_dtm
+Vitesse Pro-Racing,Group A,Mercedes-Benz 190E 2.5-16 Evo II DTM,ALPS Motorsport #37,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",59,mercedes_evo2_dtm
+Vitesse Pro-Racing,Group A,Mercedes-Benz 190E 2.5-16 Evo II DTM,ALPS Motorsport #38,"Deutsche Tourenwagen Meisterschaft,Retro DTM '90",60,mercedes_evo2_dtm
 Vitesse Pro-Racing,Group C,Sauber Mercedes C9,Piramide Mototsport #17,World Sports-Prototype Championship,53,sauber_c9
 Vitesse Pro-Racing,Group C,Sauber Mercedes C9,Tronik Engineering #21,World Sports-Prototype Championship,54,sauber_c9
 Vitesse Pro-Racing,GT1,Mercedes-Benz CLK LM,Mercedes-Benz CLK LM #40,BPR Global GT Series,53,mercedes_clk-lm
@@ -3308,6 +3607,8 @@ Williams Racing,F-V8_Gen2,Formula V8 Gen2 Model1,Hoshino #16,Formula 1 (V8 Gen 2
 Williams Racing,F-V8_Gen2,Formula V8 Gen2 Model1,Hoshino #17,Formula 1 (V8 Gen 2),64,formula_v8_g2
 Williams Racing,FE-G1,Formula Edge Model2,Lione G.P. #25,Formula 1 (Edge),61,formula_edge_g1m2
 Williams Racing,FE-G1,Formula Edge Model2,Lione G.P. #26,Formula 1 (Edge),62,formula_edge_g1m2
+Williams Racing,Formula Renault,Formula Renault 3.5,Comtec Racing #27 C. Twynham,Formula Renault 3.5 Series,72,formula_renault35
+Williams Racing,Formula Renault,Formula Renault 3.5,Comtec Racing #28 E. Ocon,Formula Renault 3.5 Series,73,formula_renault35
 Wokin Garra Racing,CopaClassicB,Uno Classic B,Uno Classic B #14,Copa Classic RS,53,uno_classicb
 Wokin Garra Racing,CopaClassicB,Uno Classic B,Uno Classic B #15,Copa Classic RS,54,uno_classicb
 Wokin Garra Racing,CopaClassicFL,Fusca Classic FL,Fusca Classic FL #12,Gold Classic,53,fusca_classica

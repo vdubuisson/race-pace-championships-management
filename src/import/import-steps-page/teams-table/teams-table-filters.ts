@@ -1,43 +1,51 @@
 import { Team } from '@/shared/models/team';
-import { linkedSignal, Service, signal } from '@angular/core';
-import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
-import { FormControl, FormGroup } from '@angular/forms';
+import { computed, Service, signal } from '@angular/core';
+import { form } from '@angular/forms/signals';
 
 export type TeamWithConflict = Team & { conflict?: Team };
+
+type FiltersModel = {
+  name: string;
+  driver_loyalty: number | null;
+  expectation_level: number | null;
+  performance_rating: number | null;
+  engineering_weight: number | null;
+  engineering_drag: number | null;
+  engineering_power: number | null;
+};
+
+const EMPTY_FILTERS: FiltersModel = {
+  name: '',
+  driver_loyalty: null,
+  expectation_level: null,
+  performance_rating: null,
+  engineering_weight: null,
+  engineering_drag: null,
+  engineering_power: null,
+};
 
 @Service({ autoProvided: false })
 export class TeamsTableFilters {
   readonly teams = signal<TeamWithConflict[]>([]);
 
-  readonly form = new FormGroup({
-    name: new FormControl(''),
-    driver_loyalty: new FormControl<number | null>(null),
-    expectation_level: new FormControl<number | null>(null),
-    performance_rating: new FormControl<number | null>(null),
-    engineering_weight: new FormControl<number | null>(null),
-    engineering_drag: new FormControl<number | null>(null),
-    engineering_power: new FormControl<number | null>(null),
-  });
+  private readonly filters = signal<FiltersModel>(EMPTY_FILTERS);
 
-  readonly filteredTeams = linkedSignal<TeamWithConflict[]>(() => this.applyFilters(this.teams()));
+  readonly form = form(this.filters);
 
-  constructor() {
-    this.form.valueChanges.pipe(takeUntilDestroyed()).subscribe(() => {
-      const filtered = this.applyFilters(this.teams());
-      this.filteredTeams.set(filtered);
-    });
-  }
+  readonly filteredTeams = computed<TeamWithConflict[]>(() =>
+    this.applyFilters(this.teams(), this.filters()),
+  );
 
-  private applyFilters(teams: Team[]): Team[] {
+  private applyFilters(teams: Team[], filters: FiltersModel): Team[] {
     let filtered = [...teams];
 
-    const nameFilter = this.form.controls.name.value || '';
-    const driverLoyaltyFilter = this.form.controls.driver_loyalty.value;
-    const expectationLevelFilter = this.form.controls.expectation_level.value;
-    const performanceRatingFilter = this.form.controls.performance_rating.value;
-    const engineeringWeightFilter = this.form.controls.engineering_weight.value;
-    const engineeringDragFilter = this.form.controls.engineering_drag.value;
-    const engineeringPowerFilter = this.form.controls.engineering_power.value;
+    const nameFilter = filters.name || '';
+    const driverLoyaltyFilter = filters.driver_loyalty;
+    const expectationLevelFilter = filters.expectation_level;
+    const performanceRatingFilter = filters.performance_rating;
+    const engineeringWeightFilter = filters.engineering_weight;
+    const engineeringDragFilter = filters.engineering_drag;
+    const engineeringPowerFilter = filters.engineering_power;
 
     if (nameFilter?.length > 0) {
       filtered = filtered.filter((team) =>

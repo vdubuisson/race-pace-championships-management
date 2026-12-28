@@ -1,4 +1,5 @@
-<form [formGroup]="filters.form">
+@let form = filters.form;
+<form [formRoot]="form">
   <table tuiTable class="team-list">
     <thead tuiThead>
       <tr>
@@ -26,61 +27,37 @@
         <th tuiTh></th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input [formControl]="filters.form.controls.name" tuiInput placeholder="Filter" />
+            <input [formField]="form.name" tuiInput placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input
-              tuiInputNumber
-              [formControl]="filters.form.controls.driver_loyalty"
-              placeholder="Filter"
-            />
+            <input tuiInputNumber [formField]="form.driver_loyalty" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input
-              tuiInputNumber
-              [formControl]="filters.form.controls.expectation_level"
-              placeholder="Filter"
-            />
+            <input tuiInputNumber [formField]="form.expectation_level" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input
-              tuiInputNumber
-              [formControl]="filters.form.controls.performance_rating"
-              placeholder="Filter"
-            />
+            <input tuiInputNumber [formField]="form.performance_rating" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input
-              tuiInputNumber
-              [formControl]="filters.form.controls.engineering_weight"
-              placeholder="Filter"
-            />
+            <input tuiInputNumber [formField]="form.engineering_weight" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input
-              tuiInputNumber
-              [formControl]="filters.form.controls.engineering_drag"
-              placeholder="Filter"
-            />
+            <input tuiInputNumber [formField]="form.engineering_drag" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input
-              tuiInputNumber
-              [formControl]="filters.form.controls.engineering_power"
-              placeholder="Filter"
-            />
+            <input tuiInputNumber [formField]="form.engineering_power" placeholder="Filter" />
           </tui-textfield>
         </th>
       </tr>

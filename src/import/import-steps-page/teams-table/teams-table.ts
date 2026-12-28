@@ -10,7 +10,7 @@ import {
   output,
   signal,
 } from '@angular/core';
-import { ReactiveFormsModule } from '@angular/forms';
+import { FormField, FormRoot } from '@angular/forms/signals';
 import { TuiTable, TuiTablePagination, TuiTablePaginationEvent } from '@taiga-ui/addon-table';
 import { TuiButton, TuiCell, TuiCheckbox, TuiInput } from '@taiga-ui/core';
 import { TuiChevron, TuiInputNumber } from '@taiga-ui/kit';
@@ -21,7 +21,8 @@ import { TeamsTableFilters, TeamWithConflict } from './teams-table-filters';
   templateUrl: './teams-table.html',
   styleUrl: './teams-table.css',
   imports: [
-    ReactiveFormsModule,
+    FormRoot,
+    FormField,
     NgTemplateOutlet,
     SlicePipe,
     TuiButton,

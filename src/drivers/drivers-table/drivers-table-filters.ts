@@ -1,7 +1,26 @@
 import { Driver } from '@/shared/models/driver';
-import { computed, linkedSignal, Service, signal } from '@angular/core';
-import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
-import { FormControl, FormGroup } from '@angular/forms';
+import { computed, Service, signal } from '@angular/core';
+import { form } from '@angular/forms/signals';
+
+type FiltersModel = {
+  name: string;
+  surname: string;
+  championshipName: string;
+  category: string;
+  teamName: string;
+  endYear: number | null;
+  elo: number | null;
+};
+
+const EMPTY_MODEL: FiltersModel = {
+  name: '',
+  surname: '',
+  championshipName: '',
+  category: '',
+  teamName: '',
+  endYear: null,
+  elo: null,
+};
 
 @Service({ autoProvided: false })
 export class DriversTableFilters {
@@ -44,35 +63,22 @@ export class DriversTableFilters {
     return Array.from(endYearsSet).toSorted();
   });
 
-  readonly form = new FormGroup({
-    name: new FormControl(''),
-    surname: new FormControl(''),
-    championshipName: new FormControl(''),
-    category: new FormControl(''),
-    teamName: new FormControl(''),
-    endYear: new FormControl<number | null>(null),
-    elo: new FormControl<number | null>(null),
-  });
+  private readonly filters = signal<FiltersModel>(EMPTY_MODEL);
 
-  readonly filteredDrivers = linkedSignal(() => this.applyFilters(this.drivers()));
+  readonly form = form(this.filters);
 
-  constructor() {
-    this.form.valueChanges.pipe(takeUntilDestroyed()).subscribe(() => {
-      const filtered = this.applyFilters(this.drivers());
-      this.filteredDrivers.set(filtered);
-    });
-  }
+  readonly filteredDrivers = computed(() => this.applyFilters(this.drivers(), this.filters()));
 
-  private applyFilters(drivers: Driver[]): Driver[] {
+  private applyFilters(drivers: Driver[], filters: FiltersModel): Driver[] {
     let filtered = [...drivers];
 
-    const nameFilter = this.form.controls.name.value || '';
-    const surnameFilter = this.form.controls.surname.value || '';
-    const championshipNameFilter = this.form.controls.championshipName.value || '';
-    const categoryFilter = this.form.controls.category.value || '';
-    const teamNameFilter = this.form.controls.teamName.value || '';
-    const endYearFilter = this.form.controls.endYear.value;
-    const eloFilter = this.form.controls.elo.value;
+    const nameFilter = filters.name || '';
+    const surnameFilter = filters.surname || '';
+    const championshipNameFilter = filters.championshipName || '';
+    const categoryFilter = filters.category || '';
+    const teamNameFilter = filters.teamName || '';
+    const endYearFilter = filters.endYear;
+    const eloFilter = filters.elo;
 
     if (nameFilter?.length > 0) {
       filtered = filtered.filter((driver) =>

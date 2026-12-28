@@ -1,4 +1,5 @@
-<form [formGroup]="filters.form">
+@let form = filters.form;
+<form [formRoot]="form">
   <table tuiTable class="driver-table">
     <thead tuiThead>
       <tr>
@@ -31,21 +32,17 @@
         }
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input formControlName="name" tuiInput placeholder="Filter" />
+            <input [formField]="form.name" tuiInput placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input formControlName="surname" tuiInput placeholder="Filter" />
+            <input [formField]="form.surname" tuiInput placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield tuiChevron [tuiTextfieldCleaner]="true">
-            <input
-              tuiComboBox
-              [formControl]="filters.form.controls.championshipName"
-              placeholder="Select"
-            />
+            <input tuiComboBox [formField]="form.championshipName" placeholder="Select" />
             <tui-data-list-wrapper
               *tuiDropdown
               [items]="filters.championshipOptions() | tuiFilterByInput"
@@ -54,11 +51,7 @@
         </th>
         <th tuiTh>
           <tui-textfield tuiChevron [tuiTextfieldCleaner]="true" [stringify]="stringifyCategory">
-            <input
-              tuiComboBox
-              [formControl]="filters.form.controls.category"
-              placeholder="Select"
-            />
+            <input tuiComboBox [formField]="form.category" placeholder="Select" />
             <tui-data-list-wrapper
               *tuiDropdown
               [items]="filters.categoryOptions() | tuiFilterByInput"
@@ -67,11 +60,7 @@
         </th>
         <th tuiTh>
           <tui-textfield tuiChevron [tuiTextfieldCleaner]="true">
-            <input
-              tuiComboBox
-              [formControl]="filters.form.controls.teamName"
-              placeholder="Select"
-            />
+            <input tuiComboBox [formField]="form.teamName" placeholder="Select" />
             <tui-data-list-wrapper
               *tuiDropdown
               [items]="filters.teamOptions() | tuiFilterByInput"
@@ -80,16 +69,12 @@
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input
-              tuiInputNumber
-              [formControl]="filters.form.controls.endYear"
-              placeholder="Filter"
-            />
+            <input tuiInputNumber [formField]="form.endYear" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input tuiInputNumber [formControl]="filters.form.controls.elo" placeholder="Filter" />
+            <input tuiInputNumber [formField]="form.elo" placeholder="Filter" />
           </tui-textfield>
         </th>
         @if (mode() === 'list') {

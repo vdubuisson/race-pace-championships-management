@@ -2,14 +2,22 @@ import { Driver } from '@/shared/models/driver';
 import { VehicleClassNamePipe } from '@/shared/pipes/vehicle-class-name/vehicle-class-name-pipe';
 import { VehicleClassUtils } from '@/shared/services/vehicle-class-utils/vehicle-class-utils';
 import { DecimalPipe, SlicePipe } from '@angular/common';
-import { Component, computed, effect, inject, input, output, signal } from '@angular/core';
-import { ReactiveFormsModule } from '@angular/forms';
+import {
+  Component,
+  computed,
+  effect,
+  inject,
+  input,
+  linkedSignal,
+  output,
+  signal,
+} from '@angular/core';
+import { FormField, FormRoot } from '@angular/forms/signals';
 import { RouterLink } from '@angular/router';
 import { TuiTable, TuiTablePagination, TuiTablePaginationEvent } from '@taiga-ui/addon-table';
 import { TuiButton, TuiCell, TuiCheckbox, TuiFilterByInputPipe, TuiInput } from '@taiga-ui/core';
 import { TuiChevron, TuiComboBox, TuiDataListWrapper, TuiInputNumber } from '@taiga-ui/kit';
 import { DriversTableFilters } from './drivers-table-filters';
-import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 @Component({
   selector: 'app-drivers-table',
@@ -17,7 +25,8 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
   styleUrl: './drivers-table.css',
   imports: [
     DecimalPipe,
-    ReactiveFormsModule,
+    FormRoot,
+    FormField,
     RouterLink,
     SlicePipe,
     TuiButton,
@@ -65,7 +74,12 @@ export class DriversTable {
   });
 
   protected readonly pageSize = signal(20);
-  protected readonly pageIndex = signal(0);
+  protected readonly pageIndex = linkedSignal<number>(() => {
+    if (this.filters.form().value()) {
+      return 0;
+    }
+    return -1;
+  });
 
   protected totalPages = computed(() =>
     Math.ceil(this.filters.filteredDrivers().length / this.pageSize()),
@@ -81,9 +95,6 @@ export class DriversTable {
       this.checkedIds.update((ids) => ids.filter((id) => filteredIds.includes(id)));
     });
     effect(() => this.selectedIds.emit(this.checkedIds()));
-    this.filters.form.valueChanges.pipe(takeUntilDestroyed()).subscribe(() => {
-      this.pageIndex.set(0);
-    });
   }
 
   protected onPagination(event: TuiTablePaginationEvent) {

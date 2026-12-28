@@ -9,7 +9,7 @@
   Back
 </a>
 
-<form tuiForm [formGroup]="form" (submit)="export()">
+<form tuiForm [formRoot]="form">
   <header tuiHeader="h3">
     <h1 tuiTitle>Export championships</h1>
     <aside tuiAccessories>
@@ -18,7 +18,7 @@
         appearance="primary"
         type="submit"
         iconStart="@tui.download"
-        [disabled]="form.invalid"
+        [disabled]="form().invalid()"
       >
         Export
       </button>
@@ -34,7 +34,7 @@
         <label tuiLabel>
           File name
           <tui-textfield>
-            <input tuiInput [formControl]="form.controls.filename" />
+            <input tuiInput [formField]="form.filename" />
           </tui-textfield>
         </label>
       </div>
@@ -43,14 +43,14 @@
         <div class="form-field">
           <label tuiCell>
             <span tuiTitle>With drivers</span>
-            <input tuiSwitch [formControl]="form.controls.withDrivers" type="checkbox" />
+            <input tuiSwitch [formField]="form.withDrivers" type="checkbox" />
           </label>
         </div>
 
         <div class="form-field">
           <label tuiCell>
             <span tuiTitle>With track mods</span>
-            <input tuiSwitch [formControl]="form.controls.withTrackMods" type="checkbox" />
+            <input tuiSwitch [formField]="form.withTrackMods" type="checkbox" />
           </label>
         </div>
       </fieldset>

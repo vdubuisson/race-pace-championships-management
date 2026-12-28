@@ -1,5 +1,5 @@
 @let form = filters.form;
-<form [formGroup]="form">
+<form [formRoot]="form">
   <table tuiTable size="m">
     <thead tuiThead>
       <tr>
@@ -39,12 +39,12 @@
         }
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input [formControl]="form.controls.name" tuiInput placeholder="Filter" />
+            <input [formField]="form.name" tuiInput placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield tuiChevron [tuiTextfieldCleaner]="true" [stringify]="stringifyCategory">
-            <input tuiComboBox [formControl]="form.controls.category" placeholder="Select" />
+            <input tuiComboBox [formField]="form.category" placeholder="Select" />
             <tui-data-list-wrapper
               *tuiDropdown
               [items]="filters.categoriesOptions() | tuiFilterByInput"
@@ -53,7 +53,7 @@
         </th>
         <th tuiTh>
           <tui-textfield tuiChevron>
-            <input tuiComboBox [formControl]="form.controls.startYear" />
+            <input tuiComboBox [formField]="form.startYear" />
             <tui-data-list-wrapper
               *tuiDropdown
               [items]="filters.startYearOptions() | tuiFilterByInput"
@@ -62,7 +62,7 @@
         </th>
         <th tuiTh>
           <tui-textfield tuiChevron [tuiTextfieldCleaner]="true">
-            <input tuiComboBox [formControl]="form.controls.endYear" />
+            <input tuiComboBox [formField]="form.endYear" />
             <tui-data-list-wrapper
               *tuiDropdown
               [items]="filters.endYearOptions() | tuiFilterByInput"
@@ -71,17 +71,17 @@
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input tuiInputNumber [formControl]="form.controls.prestige" placeholder="Filter" />
+            <input tuiInputNumber [formField]="form.prestige" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input tuiInputNumber [formControl]="form.controls.eventsCount" placeholder="Filter" />
+            <input tuiInputNumber [formField]="form.eventsCount" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield tuiChevron [tuiTextfieldCleaner]="true">
-            <input tuiComboBox [formControl]="form.controls.tag" placeholder="Select" />
+            <input tuiComboBox [formField]="form.tag" placeholder="Select" />
             <tui-data-list-wrapper
               *tuiDropdown
               [items]="filters.tagsOptions() | tuiFilterByInput"
@@ -90,7 +90,7 @@
         </th>
         <th tuiTh>
           <label tuiCell class="switch-cell">
-            <input tuiSwitch [formControl]="form.controls.defaultIncluded" type="checkbox" />
+            <input tuiSwitch [formField]="form.defaultIncluded" type="checkbox" />
           </label>
         </th>
         @if (mode() === 'list') {

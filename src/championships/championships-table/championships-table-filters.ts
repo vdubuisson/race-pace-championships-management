@@ -1,9 +1,30 @@
 import { Championship } from '@/shared/models/championship';
-import { computed, linkedSignal, Service, signal } from '@angular/core';
-import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
-import { FormControl, FormGroup } from '@angular/forms';
+import { computed, Service, signal } from '@angular/core';
+import { form } from '@angular/forms/signals';
 
 export type ChampionshipWithConflict = Championship & { conflict?: Championship };
+
+type FiltersModel = {
+  name: string;
+  category: string;
+  startYear: number | null;
+  endYear: number | null;
+  prestige: number | null;
+  eventsCount: number | null;
+  tag: string;
+  defaultIncluded: boolean;
+};
+
+const EMPTY_FILTERS: FiltersModel = {
+  name: '',
+  category: '',
+  startYear: null,
+  endYear: null,
+  prestige: null,
+  eventsCount: null,
+  tag: '',
+  defaultIncluded: false,
+};
 
 @Service({ autoProvided: false })
 export class ChampionshipsTableFilters {
@@ -44,38 +65,24 @@ export class ChampionshipsTableFilters {
     return Array.from(yearsSet).toSorted();
   });
 
-  readonly form = new FormGroup({
-    name: new FormControl(''),
-    category: new FormControl(''),
-    startYear: new FormControl<number | null>(null),
-    endYear: new FormControl<number | null>(null),
-    prestige: new FormControl<number | null>(null),
-    eventsCount: new FormControl<number | null>(null),
-    tag: new FormControl(''),
-    defaultIncluded: new FormControl(false, { nonNullable: true }),
-  });
+  private readonly filters = signal<FiltersModel>(EMPTY_FILTERS);
 
-  readonly filteredChampionships = linkedSignal<ChampionshipWithConflict[]>(() =>
-    this.applyFilters(this.championships()),
+  readonly form = form(this.filters);
+
+  readonly filteredChampionships = computed<ChampionshipWithConflict[]>(() =>
+    this.applyFilters(this.championships(), this.filters()),
   );
 
-  constructor() {
-    this.form.valueChanges.pipe(takeUntilDestroyed()).subscribe(() => {
-      const filtered = this.applyFilters(this.championships());
-      this.filteredChampionships.set(filtered);
-    });
-  }
-
-  private applyFilters(championships: Championship[]): Championship[] {
+  private applyFilters(championships: Championship[], filters: FiltersModel): Championship[] {
     let filtered = [...championships];
-    const nameFilter = this.form.controls.name.value || '';
-    const categoryFilter = this.form.controls.category.value || '';
-    const tagFilter = this.form.controls.tag.value || '';
-    const startYearFilter = this.form.controls.startYear.value;
-    const endYearFilter = this.form.controls.endYear.value;
-    const prestigeFilter = this.form.controls.prestige.value;
-    const eventsCountFilter = this.form.controls.eventsCount.value;
-    const defaultIncludedFilter = this.form.controls.defaultIncluded.value;
+    const nameFilter = filters.name || '';
+    const categoryFilter = filters.category || '';
+    const tagFilter = filters.tag || '';
+    const startYearFilter = filters.startYear;
+    const endYearFilter = filters.endYear;
+    const prestigeFilter = filters.prestige;
+    const eventsCountFilter = filters.eventsCount;
+    const defaultIncludedFilter = filters.defaultIncluded;
 
     if (nameFilter?.length > 0) {
       filtered = filtered.filter((championship) =>

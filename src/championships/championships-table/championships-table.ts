@@ -12,7 +12,7 @@ import {
   output,
   signal,
 } from '@angular/core';
-import { FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { FormField, FormRoot } from '@angular/forms/signals';
 import { RouterLink } from '@angular/router';
 import { TuiTable, TuiTablePagination, TuiTablePaginationEvent } from '@taiga-ui/addon-table';
 import {
@@ -34,15 +34,14 @@ import {
 } from '@taiga-ui/kit';
 import { TuiItemGroup } from '@taiga-ui/layout';
 import { ChampionshipsTableFilters, ChampionshipWithConflict } from './championships-table-filters';
-import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 @Component({
   selector: 'app-championships-table',
   templateUrl: './championships-table.html',
   styleUrl: './championships-table.css',
   imports: [
-    ReactiveFormsModule,
-    FormsModule,
+    FormRoot,
+    FormField,
     NgTemplateOutlet,
     RouterLink,
     SlicePipe,
@@ -110,7 +109,12 @@ export class ChampionshipsTable {
   protected expandedState = signal<Record<number, boolean>>({});
 
   protected readonly pageSize = signal(20);
-  protected readonly pageIndex = signal(0);
+  protected readonly pageIndex = linkedSignal<number>(() => {
+    if (this.filters.form().value()) {
+      return 0;
+    }
+    return -1;
+  });
 
   protected readonly stringifyCategory = (catId: string) =>
     this.vehicleClassUtils.getVehicleClassName(catId) ?? catId;
@@ -126,9 +130,6 @@ export class ChampionshipsTable {
       this.checkedIds.update((ids) => ids.filter((id) => filteredIds.includes(id)));
     });
     effect(() => this.selectedIds.emit(this.checkedIds()));
-    this.filters.form.valueChanges.pipe(takeUntilDestroyed()).subscribe(() => {
-      this.pageIndex.set(0);
-    });
   }
 
   protected onPagination(event: TuiTablePaginationEvent) {

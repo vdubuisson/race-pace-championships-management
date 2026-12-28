@@ -2,10 +2,30 @@ import { CarRepository } from '@/db/car-repository';
 import { ChampionshipRepository } from '@/db/championship-repository';
 import { DriverRepository } from '@/db/driver-repository';
 import { TeamRepository } from '@/db/team-repository';
-import { computed, inject, linkedSignal, resource, Service } from '@angular/core';
-import { takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
-import { FormControl, FormGroup } from '@angular/forms';
+import { computed, inject, resource, Service, signal } from '@angular/core';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { form } from '@angular/forms/signals';
 import { TeamStatsMapper, TeamWithStats } from '../team-stats-mapper/team-stats-mapper';
+
+type FiltersModel = {
+  name: string;
+  tag: string;
+  championshipsCount: number | null;
+  carsCount: number | null;
+  driversCount: number | null;
+  startYear: number | null;
+  endYear: number | null;
+};
+
+const EMPTY_FILTERS: FiltersModel = {
+  name: '',
+  tag: '',
+  championshipsCount: null,
+  carsCount: null,
+  driversCount: null,
+  startYear: null,
+  endYear: null,
+};
 
 @Service({ autoProvided: false })
 export class TeamsListFilters {
@@ -65,35 +85,24 @@ export class TeamsListFilters {
     return Array.from(yearsSet).toSorted();
   });
 
-  readonly form = new FormGroup({
-    name: new FormControl(''),
-    tag: new FormControl(''),
-    championshipsCount: new FormControl<number | null>(null),
-    carsCount: new FormControl<number | null>(null),
-    driversCount: new FormControl<number | null>(null),
-    startYear: new FormControl<number | null>(null),
-    endYear: new FormControl<number | null>(null),
-  });
+  private readonly filtersModel = signal<FiltersModel>(EMPTY_FILTERS);
 
-  readonly filteredTeams = linkedSignal(() => this.applyFilters(this.teamsWithStats()));
+  readonly form = form(this.filtersModel);
 
-  constructor() {
-    this.form.valueChanges.pipe(takeUntilDestroyed()).subscribe(() => {
-      const filtered = this.applyFilters(this.teamsWithStats());
-      this.filteredTeams.set(filtered);
-    });
-  }
+  readonly filteredTeams = computed(() =>
+    this.applyFilters(this.teamsWithStats(), this.filtersModel()),
+  );
 
-  private applyFilters(teams: TeamWithStats[]): TeamWithStats[] {
+  private applyFilters(teams: TeamWithStats[], filters: FiltersModel): TeamWithStats[] {
     let filtered = [...teams];
 
-    const nameFilter = this.form.controls.name.value || '';
-    const tagFilter = this.form.controls.tag.value || '';
-    const championshipsCountFilter = this.form.controls.championshipsCount.value;
-    const carsCountFilter = this.form.controls.carsCount.value;
-    const driversCountFilter = this.form.controls.driversCount.value;
-    const startYearFilter = this.form.controls.startYear.value;
-    const endYearFilter = this.form.controls.endYear.value;
+    const nameFilter = filters.name || '';
+    const tagFilter = filters.tag || '';
+    const championshipsCountFilter = filters.championshipsCount;
+    const carsCountFilter = filters.carsCount;
+    const driversCountFilter = filters.driversCount;
+    const startYearFilter = filters.startYear;
+    const endYearFilter = filters.endYear;
 
     if (nameFilter?.length > 0) {
       filtered = filtered.filter((team) =>

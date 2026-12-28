@@ -1,6 +1,6 @@
 import { SlicePipe } from '@angular/common';
-import { Component, computed, inject, signal } from '@angular/core';
-import { ReactiveFormsModule } from '@angular/forms';
+import { Component, computed, inject, linkedSignal, signal } from '@angular/core';
+import { FormField, FormRoot } from '@angular/forms/signals';
 import { RouterLink } from '@angular/router';
 import { TuiTable, TuiTablePagination, TuiTablePaginationEvent } from '@taiga-ui/addon-table';
 import {
@@ -25,14 +25,14 @@ import { TuiHeader, TuiItemGroup } from '@taiga-ui/layout';
 import { from, of, switchMap } from 'rxjs';
 import { TeamsService } from '../teams-service/teams-service';
 import { TeamsListFilters } from './teams-list-filters';
-import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 @Component({
   selector: 'app-teams-list-page',
   templateUrl: './teams-list-page.html',
   styleUrl: './teams-list-page.css',
   imports: [
-    ReactiveFormsModule,
+    FormRoot,
+    FormField,
     RouterLink,
     SlicePipe,
     TuiAutoColorPipe,
@@ -60,17 +60,16 @@ export class TeamsListPage {
   readonly filters = inject(TeamsListFilters);
 
   protected readonly pageSize = signal(20);
-  protected readonly pageIndex = signal(0);
+  protected readonly pageIndex = linkedSignal<number>(() => {
+    if (this.filters.form().value()) {
+      return 0;
+    }
+    return -1;
+  });
 
   protected totalPages = computed(() =>
     Math.ceil(this.filters.filteredTeams().length / this.pageSize()),
   );
-
-  constructor() {
-    this.filters.form.valueChanges.pipe(takeUntilDestroyed()).subscribe(() => {
-      this.pageIndex.set(0);
-    });
-  }
 
   onPagination(event: TuiTablePaginationEvent) {
     this.pageIndex.set(event.page);

@@ -18,7 +18,8 @@
   </aside>
 </header>
 
-<form [formGroup]="filters.form" class="filters-form">
+@let form = filters.form;
+<form [formRoot]="form" class="filters-form">
   <table tuiTable class="team-list">
     <thead>
       <tr>
@@ -36,12 +37,12 @@
       <tr class="filters-row">
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input formControlName="name" tuiInput placeholder="Filter" />
+            <input [formField]="form.name" tuiInput placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield tuiChevron [tuiTextfieldCleaner]="true">
-            <input tuiComboBox [formControl]="filters.form.controls.tag" placeholder="Select" />
+            <input tuiComboBox [formField]="form.tag" placeholder="Select" />
             <tui-data-list-wrapper
               *tuiDropdown
               [items]="filters.tagsOptions() | tuiFilterByInput"
@@ -50,34 +51,22 @@
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input
-              tuiInputNumber
-              [formControl]="filters.form.controls.championshipsCount"
-              placeholder="Filter"
-            />
+            <input tuiInputNumber [formField]="form.championshipsCount" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input
-              tuiInputNumber
-              [formControl]="filters.form.controls.carsCount"
-              placeholder="Filter"
-            />
+            <input tuiInputNumber [formField]="form.carsCount" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield [tuiTextfieldCleaner]="true">
-            <input
-              tuiInputNumber
-              [formControl]="filters.form.controls.driversCount"
-              placeholder="Filter"
-            />
+            <input tuiInputNumber [formField]="form.driversCount" placeholder="Filter" />
           </tui-textfield>
         </th>
         <th tuiTh>
           <tui-textfield tuiChevron>
-            <input tuiComboBox [formControl]="filters.form.controls.startYear" />
+            <input tuiComboBox [formField]="form.startYear" />
             <tui-data-list-wrapper
               *tuiDropdown
               [items]="filters.startYearOptions() | tuiFilterByInput"
@@ -86,7 +75,7 @@
         </th>
         <th tuiTh>
           <tui-textfield tuiChevron [tuiTextfieldCleaner]="true">
-            <input tuiComboBox [formControl]="filters.form.controls.endYear" />
+            <input tuiComboBox [formField]="form.endYear" />
             <tui-data-list-wrapper
               *tuiDropdown
               [items]="filters.endYearOptions() | tuiFilterByInput"

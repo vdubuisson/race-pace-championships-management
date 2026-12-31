@@ -52,7 +52,6 @@ export class RelationChecker {
             otherCar.id !== car.id &&
             otherCar.model === car.model &&
             otherCar.livery === car.livery &&
-            otherCar.livery_id === car.livery_id &&
             otherCar.championship_name === car.championship_name,
         )
       ) {

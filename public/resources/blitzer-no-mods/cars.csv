@@ -264,8 +264,8 @@ Abel Motorsports,F-Vee_Gen2,Formula Vee Gen2,Andre Crocci #6,Formula Vee North A
 Abel Motorsports,F-Vee_Gen2,Formula Vee Gen2,Davi Osachuki #35,Formula Vee North America (Gen 2),60,formula_vee_gen2
 Alan Mann Racing,Procar,BMW M1 Procar,Gold Seal Racing #81,BMW M1 Procar,73,bmw_m1_procar
 Alan Mann Racing,Procar,BMW M1 Procar,Gold Seal Racing #82,BMW M1 Procar,74,bmw_m1_procar
-Alan Mann Racing,TC60S,Chevrolet Corvette C3,Chevrolet Corvette C3 #43,International Championship for Makes,59,corvette_73
-Alan Mann Racing,TC60S,Chevrolet Corvette C3,Chevrolet Corvette C3 #44,International Championship for Makes,60,corvette_73
+Alan Mann Racing,S5,Porsche 917LH,Porsche 917LH #2,International Championship for Makes,51,porsche_917lh
+Alan Mann Racing,S5,Porsche 917LH,Porsche 917LH #25,International Championship for Makes,52,porsche_917lh
 Alan Mann Racing,TC70S,Chevrolet Corvette C3.R,Chevrolet Corvette C3-R #12,World Championship for Makes,55,chevrolet_corvette_c3_rc
 Alan Mann Racing,TC70S,Chevrolet Corvette C3.R,Chevrolet Corvette C3-R #15,World Championship for Makes,56,chevrolet_corvette_c3_rc
 Alpine,F-3,Dallara F309,Mellow Motorsports #7 - L.Nogueira Skin,Formula 3,54,f309
@@ -1585,10 +1585,10 @@ J. W. Automotive,GT1,Porsche 911 GT1-98,Porsche 911 GT1-98 #5,BPR Global GT Seri
 J. W. Automotive,GT1,Porsche 911 GT1-98,Porsche 911 GT1-98 #6,BPR Global GT Series,56,porsche_911_gt1_98
 J. W. Automotive,Procar,BMW M1 Procar,Maxwell Team #27,BMW M1 Procar,65,bmw_m1_procar
 J. W. Automotive,Procar,BMW M1 Procar,Maxwell Team #28,BMW M1 Procar,66,bmw_m1_procar
+J. W. Automotive,S5,Porsche 917K,Porsche 917K #20,International Championship for Makes,53,porsche_917k
+J. W. Automotive,S5,Porsche 917K,Porsche 917K #21,International Championship for Makes,54,porsche_917k
 J. W. Automotive,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #09,Lamborghini SuperSport Trophy,59,lamborghini_diablo_svr
 J. W. Automotive,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #10,Lamborghini SuperSport Trophy,60,lamborghini_diablo_svr
-J. W. Automotive,TC60S,BMW 2002 Turbo,BMW 2002 Turbo #26,International Championship for Makes,59,bmw_2002_turbo
-J. W. Automotive,TC60S,BMW 2002 Turbo,BMW 2002 Turbo #27,International Championship for Makes,60,bmw_2002_turbo
 J. W. Automotive,TC70S,Porsche 911 RSR 1974,Porsche 911 RSR 74 #14,World Championship for Makes,57,porsche_911_rsr_74
 J. W. Automotive,TC70S,Porsche 911 RSR 1974,Porsche 911 RSR 74 #19,World Championship for Makes,58,porsche_911_rsr_74
 Juncos Hollinger Racing,F-3,Dallara F301,Distop Motors #77,USF Pro 2000,60,f301
@@ -2234,10 +2234,10 @@ Piper Racing,GT1_05,Saleen S7-R GT1,Saleen S7-R GT1 #92,FIA GT1 World Championsh
 Piper Racing,GT1_05,Saleen S7-R GT1,Saleen S7-R GT1 #93,FIA GT1 World Championship,54,saleen_s7r_gt1
 Piper Racing,Procar,BMW M1 Procar,Gelbbuchtelekom #42,BMW M1 Procar,71,bmw_m1_procar
 Piper Racing,Procar,BMW M1 Procar,Gelbbuchtelekom #43,BMW M1 Procar,72,bmw_m1_procar
+Piper Racing,S5,Lola T70 MkIIIB,Lola T70 MkIIIB #1,International Championship for Makes,51,lola_t70_mkiiib
+Piper Racing,S5,Lola T70 MkIIIB,Lola T70 MkIIIB #5,International Championship for Makes,52,lola_t70_mkiiib
 Piper Racing,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #03,Lamborghini SuperSport Trophy,53,lamborghini_diablo_svr
 Piper Racing,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #04,Lamborghini SuperSport Trophy,54,lamborghini_diablo_svr
-Piper Racing,TC60S,Chevrolet Corvette C3,Chevrolet Corvette C3 #37,International Championship for Makes,53,corvette_73
-Piper Racing,TC60S,Chevrolet Corvette C3,Chevrolet Corvette C3 #38,International Championship for Makes,54,corvette_73
 Piper Racing,TC60S2,MINI Cooper S 1965,MINI Cooper S #6,International Championship for GT Manufacturers,55,mini_coopers_1965
 Piper Racing,TC60S2,MINI Cooper S 1965,MINI Cooper S #7,International Championship for GT Manufacturers,56,mini_coopers_1965
 Piper Racing,TC70S,Chevrolet Corvette C3.R Convertible,Chevrolet Corvette C3-R #13,World Championship for Makes,53,chevrolet_corvette_c3_rcc
@@ -2671,8 +2671,8 @@ Scuderia Ferrari,F-Vintage_Gen2,Formula Vintage Gen2 Model2,Scuderia Forza #10,F
 Scuderia Ferrari,F-Vintage_Gen2,Formula Vintage Gen2 Model2,Scuderia Forza #9,Formula 1 (Vintage Gen 2),51,formula_vintage_g2m2
 Scuderia Ferrari,FE-G1,Formula Edge Model1,Scuderia Forza #27,Formula 1 (Edge),53,formula_edge_g1m1
 Scuderia Ferrari,FE-G1,Formula Edge Model1,Scuderia Forza #28,Formula 1 (Edge),54,formula_edge_g1m1
-Scuderia Filipinetti,TC60S,Lamborghini Miura SV,Giallo,International Championship for Makes,52,lamborghini_miura_sv
-Scuderia Filipinetti,TC60S,Lamborghini Miura SV,Verde Miura,International Championship for Makes,53,lamborghini_miura_sv
+Scuderia Filipinetti,S5,Milano M52,Milano M52 #43,International Championship for Makes,51,milano_m52
+Scuderia Filipinetti,S5,Milano M52,Milano M52 #55,International Championship for Makes,52,milano_m52
 Scuderia Filipinetti,TC60S2,MINI Cooper S 1965,MINI Cooper S #2,International Championship for GT Manufacturers,51,mini_coopers_1965
 Scuderia Filipinetti,TC60S2,MINI Cooper S 1965,MINI Cooper S #3,International Championship for GT Manufacturers,52,mini_coopers_1965
 Scuderia Filipinetti,TC70S,Porsche 911 RSR 1974,Porsche 911 RSR 74 #24,World Championship for Makes,59,porsche_911_rsr_74
@@ -2857,8 +2857,8 @@ Team Elite,GT1,Panoz Esperante GTR-1,Panoz Esperante GTR-1 #18,BPR Global GT Ser
 Team Elite,GT1,Panoz Esperante GTR-1,Panoz Esperante GTR-1 #19,BPR Global GT Series,52,panoz_esperante_gtr1
 Team Elite,GT1_05,Dodge Viper GTS-R,Dodge Viper GTS-R #12,FIA GT1 World Championship,53,dodge_viper_gts_r
 Team Elite,GT1_05,Dodge Viper GTS-R,Dodge Viper GTS-R #32,FIA GT1 World Championship,54,dodge_viper_gts_r
-Team Elite,TC60S,BMW 2002 Turbo,BMW 2002 Turbo #24,International Championship for Makes,57,bmw_2002_turbo
-Team Elite,TC60S,BMW 2002 Turbo,BMW 2002 Turbo #25,International Championship for Makes,58,bmw_2002_turbo
+Team Elite,S5,Porsche 917K,Porsche 917K #18,International Championship for Makes,52,porsche_917k
+Team Elite,S5,Porsche 917K,Porsche 917K #3,International Championship for Makes,51,porsche_917k
 Team Elite,TC60S2,Lotus 23,Lotus 23 #50,International Championship for GT Manufacturers,53,lotus_23
 Team Elite,TC60S2,Lotus 23,Lotus 23 #52,International Championship for GT Manufacturers,54,lotus_23
 Team Elite,TC70S,Porsche 911 RSR 1974,Porsche 911 RSR 74 #10,World Championship for Makes,55,porsche_911_rsr_74

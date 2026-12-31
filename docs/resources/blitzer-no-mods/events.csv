@@ -1234,7 +1234,7 @@ International Championship for GT Manufacturers,Sebring,Sebring 12 Hours,3,3,TRU
 International Championship for GT Manufacturers,Monza_1971_Junior,Monza Sprint,4,2,FALSE,time,60,,FALSE
 International Championship for GT Manufacturers,Nurb_1971_Suds,Südschleife 3 Hours,4,4,FALSE,time,180,,FALSE
 International Championship for GT Manufacturers,Nurb_1971_Nords,ADAC 1000 km Rennen Nürburgring,5,2,TRUE,laps,44,,FALSE
-International Championship for GT Manufacturers,Le_Mans_24h_2005,24 Heures du Mans,5,4,TRUE,time,1440,16:00,FALSE
+International Championship for GT Manufacturers,Le_Mans_24h_1971,24 Heures du Mans,5,4,TRUE,time,1440,16:00,FALSE
 International Championship for GT Manufacturers,Le_Mans_Circuit_Bugatti,3 Heures du Mans,6,2,FALSE,time,180,,FALSE
 International Championship for GT Manufacturers,OultonPark_Island,Oulton Park 3 Hours,6,3,FALSE,time,180,15:00,FALSE
 International Championship for GT Manufacturers,Nurb_1971_Nords,International ADAC 500 km Nürburgring,7,1,TRUE,laps,22,11:00,FALSE
@@ -1260,7 +1260,7 @@ International Championship for Makes,Nurb_1971_Nords,1000km of Nürburgring,5,3,
 International Championship for Makes,Spa_Francorchamps_1970_1000km,1000 km of Spa,5,4,TRUE,laps,71,13:00,FALSE
 International Championship for Makes,Watkins_Glen_S,Watkins Glen 6 Hours,7,2,TRUE,time,360,09:00,FALSE
 International Championship for Makes,Spielberg_Vintage,1000 km of Zeltweg,8,4,TRUE,laps,170,08:00,FALSE
-International Championship for Makes,Le_Mans_24h_2005,24 Hours of Le Mans,9,4,TRUE,time,1440,16:00,FALSE
+International Championship for Makes,Le_Mans_24h_1971,24 Hours of Le Mans,9,4,TRUE,time,1440,16:00,FALSE
 Kart Cross World Championship,Tykki_DIRT1,Tykki Kart cross,2,1,TRUE,laps,8,,FALSE
 Kart Cross World Championship,Ascurra_DIRT,Ascurra Kart cross,3,1,TRUE,laps,8,,FALSE
 Kart Cross World Championship,Foz_RX,XGames Kart cross,4,1,TRUE,laps,8,,FALSE
@@ -2013,7 +2013,7 @@ World Championship for Makes,Spa_Francorchamps_1970_1000km,1000 km of Spa,5,1,FA
 World Championship for Makes,Imola_GP_1972,1000 km of Imola,5,3,FALSE,laps,200,13:00,FALSE
 World Championship for Makes,Nurb_1971_Nords,ADAC 1000km of Nürburgring,5,4,TRUE,laps,44,10:00,FALSE
 World Championship for Makes,Azure_Circuit_2021,Azure 3 Hours,6,1,FALSE,time,180,12:00,FALSE
-World Championship for Makes,Le_Mans_24h_2005,24 Hours of Le Mans,6,2,FALSE,time,1440,16:00,FALSE
+World Championship for Makes,Le_Mans_24h_1971,24 Hours of Le Mans,6,2,FALSE,time,1440,16:00,FALSE
 World Championship for Makes,Spielberg_Vintage,1000 km of Zeltweg,6,4,FALSE,laps,170,14:00,FALSE
 World Championship for Makes,Road_America_RC,Pabst 500,7,2,FALSE,laps,124,11:00,FALSE
 World Championship for Makes,Watkins_Glen_GP,Watkins Glen 6 Hours,7,3,TRUE,time,360,12:00,FALSE
@@ -2086,7 +2086,7 @@ World Sports-Prototype Championship,Donington_GP,Wheatcroft Gold Cup,5,1,FALSE,l
 World Sports-Prototype Championship,Silverstone_1975_No_Chicane,The Pace Petroleum,5,2,FALSE,time,360,14:00,TRUE
 World Sports-Prototype Championship,Nordschleife_2020,Rudolf Caracciola Wanderpreis,5,4,FALSE,laps,49,13:00,FALSE
 World Sports-Prototype Championship,Cascais_1988,Grande Prêmio Fortuna,6,1,FALSE,laps,83,16:00,FALSE
-World Sports-Prototype Championship,Le_Mans_24h_2005,24 Heures du Mans,6,3,TRUE,time,1440,16:00,TRUE
+World Sports-Prototype Championship,Le_Mans_24h_1971,24 Heures du Mans,6,3,TRUE,time,1440,16:00,TRUE
 World Sports-Prototype Championship,Spielberg_Historic,Hessen Preis,7,1,FALSE,laps,82,13:00,FALSE
 World Sports-Prototype Championship,Mosport,Budweiser GT,7,3,FALSE,laps,253,15:00,FALSE
 World Sports-Prototype Championship,Montreal_Historic,Players Ltée Mondial,7,4,FALSE,laps,109,12:00,TRUE

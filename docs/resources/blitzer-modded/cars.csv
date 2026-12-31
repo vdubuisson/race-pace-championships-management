@@ -248,7 +248,6 @@ A. J. Foyt Racing,F-USA_Gen2,Lola T98/00 Ford-Cosworth,Lola T98 Ford-Cosworth #8
 A. J. Foyt Racing,F-USA_Gen3,Lola B2K00 Ford-Cosworth,Lola B2K00 Ford-Cosworth #11,"Champ Car World Series,Indy NXT,IndyCar Series",52,cart_lola_b2k00_ford
 A. J. Foyt Racing,F-USA_Gen3,Lola B2K00 Ford-Cosworth,Lola B2K00 Ford-Cosworth #29,"Champ Car World Series,Indy NXT,IndyCar Series",53,cart_lola_b2k00_ford
 A. J. Foyt Racing,F2000,Skip Barber Formula 2000 (Regional),Samsung,F2000 Championship Series,73,skip_barber_f2000
-A. J. Foyt Racing,F2000,Skip Barber Formula 2000 (Regional),Samsung,F2000 Championship Series,74,skip_barber_f2000
 A. J. Foyt Racing,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #82,NASCAR Cup Series (Gen 3),83,stock_usa_g1
 A. J. Foyt Racing,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #84,NASCAR Cup Series (Gen 3),84,stock_usa_g1
 A. J. Foyt Racing,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #81,NASCAR Cup Series (Gen 4),83,stock_usa_g2
@@ -272,15 +271,14 @@ Abel Motorsports,F-Vee,Formula Vee Gen1,Thiago Vaz #2,Formula Vee North America,
 Abel Motorsports,F-Vee_Gen2,Formula Vee Gen2,Andre Crocci #6,Formula Vee North America (Gen 2),54,formula_vee_gen2
 Abel Motorsports,F-Vee_Gen2,Formula Vee Gen2,Davi Osachuki #35,Formula Vee North America (Gen 2),60,formula_vee_gen2
 Abel Motorsports,F2000,Skip Barber Formula 2000 (Regional),AMD,F2000 Championship Series,51,skip_barber_f2000
-Abel Motorsports,F2000,Skip Barber Formula 2000 (Regional),BlackMagic,F2000 Championship Series,52,skip_barber_f2000
 Action Racing,Octavia Cup,Skoda Octavia Cup,ac_octavia_83,Škoda Octavia RS Cup,72,skoda_octavia_cup_2018
 Action Racing,Octavia Cup,Skoda Octavia Cup,ac_octavia_90,Škoda Octavia RS Cup,73,skoda_octavia_cup_2018
 Action Racing,Octavia Cup 2008,Skoda Octavia Cup 2008,Vorba 23,Škoda Octavia Cup,65,
 Action Racing,Octavia Cup 2008,Skoda Octavia Cup 2008,Vrsinsky 69,Škoda Octavia Cup,66,
 Alan Mann Racing,Procar,BMW M1 Procar,Gold Seal Racing #81,BMW M1 Procar,73,bmw_m1_procar
 Alan Mann Racing,Procar,BMW M1 Procar,Gold Seal Racing #82,BMW M1 Procar,74,bmw_m1_procar
-Alan Mann Racing,TC60S,Chevrolet Corvette C3,Chevrolet Corvette C3 #43,International Championship for Makes,59,corvette_73
-Alan Mann Racing,TC60S,Chevrolet Corvette C3,Chevrolet Corvette C3 #44,International Championship for Makes,60,corvette_73
+Alan Mann Racing,S5,Porsche 917LH,Porsche 917LH #2,International Championship for Makes,51,porsche_917lh
+Alan Mann Racing,S5,Porsche 917LH,Porsche 917LH #25,International Championship for Makes,52,porsche_917lh
 Alan Mann Racing,TC60S2,Trabant P 601 RS,1 Gaida,International Championship for GT Manufacturers,54,trabant_p601_rs
 Alan Mann Racing,TC60S2,Trabant P 601 RS,20 Balanski,International Championship for GT Manufacturers,55,trabant_p601_rs
 Alan Mann Racing,TC70S,Pessio Garage Carpi RS31 Gr.2 Class 5000cc,boardspeed_9,World Championship for Makes,51,pessio_carpi_rs31
@@ -795,7 +793,6 @@ Cape Motorsports,F-Vee,Formula Vee Gen1,Trevor Carmody #3,Formula Vee North Amer
 Cape Motorsports,F-Vee_Gen2,Formula Vee Gen2,David D'amico #77,Formula Vee North America (Gen 2),62,formula_vee_gen2
 Cape Motorsports,F-Vee_Gen2,Formula Vee Gen2,Gabriel Andrade #99,Formula Vee North America (Gen 2),64,formula_vee_gen2
 Cape Motorsports,F2000,Skip Barber Formula 2000 (Regional),Lenovo,F2000 Championship Series,54,skip_barber_f2000
-Cape Motorsports,F2000,Skip Barber Formula 2000 (Regional),Lenovo,F2000 Championship Series,55,skip_barber_f2000
 Carpek Service,Octavia Cup,Skoda Octavia Cup,Jonas Karklys 22,Škoda Octavia RS Cup,58,skoda_octavia_cup_2018
 Carpek Service,Octavia Cup,Skoda Octavia Cup,Tereza Zajíčková 69,Škoda Octavia RS Cup,60,skoda_octavia_cup_2018
 Carpek Service,Octavia Cup 2008,Skoda Octavia Cup 2008,Hájková 77,Škoda Octavia Cup,55,
@@ -1073,8 +1070,7 @@ Cusick Morgan Motorsports,F-Vee,Formula Vee Gen1,Renan Casseta #08,Formula Vee N
 Cusick Morgan Motorsports,F-Vee,Formula Vee Gen1,Saulo Soares #09,Formula Vee North America,56,formula_vee
 Cusick Morgan Motorsports,F-Vee_Gen2,Formula Vee Gen2,Guilherme Putnoki #7,Formula Vee North America (Gen 2),55,formula_vee_gen2
 Cusick Morgan Motorsports,F-Vee_Gen2,Formula Vee Gen2,Jackson Brito #3,Formula Vee North America (Gen 2),53,formula_vee_gen2
-Cusick Morgan Motorsports,F2000,Skip Barber Formula 2000 (Regional),Lenovo,F2000 Championship Series,56,skip_barber_f2000
-Cusick Morgan Motorsports,F2000,Skip Barber Formula 2000 (Regional),Lenovo,F2000 Championship Series,57,skip_barber_f2000
+Cusick Morgan Motorsports,F2000,Skip Barber Formula 2000 (Regional),BlackMagic,F2000 Championship Series,52,skip_barber_f2000
 Dale Coyne Racing,F-3,Dallara F301,Anderson Motorsport #19,USF Pro 2000,51,f301
 Dale Coyne Racing,F-3,Dallara F301,Anderson Motorsport #21,USF Pro 2000,52,f301
 Dale Coyne Racing,F-Inter,Formula Inter MG-15,F.Inter MG-15 #6,USF2000,57,formula_inter
@@ -1092,7 +1088,6 @@ Dale Coyne Racing,F-USA_Gen2,Reynard 98i Toyota,Reynard 98i Toyota #36,CART Cham
 Dale Coyne Racing,F-USA_Gen3,Lola B2K00 Toyota,Lola B2K00 Toyota #1,"Champ Car World Series,Indy NXT,IndyCar Series",51,cart_lola_b2k00_toyota
 Dale Coyne Racing,F-USA_Gen3,Lola B2K00 Toyota,Lola B2K00 Toyota #9,"Champ Car World Series,Indy NXT,IndyCar Series",52,cart_lola_b2k00_toyota
 Dale Coyne Racing,F2000,Skip Barber Formula 2000 (Regional),Canon,F2000 Championship Series,53,skip_barber_f2000
-Dale Coyne Racing,F2000,Skip Barber Formula 2000 (Regional),McLaren,F2000 Championship Series,58,skip_barber_f2000
 Delta Racing Academy,Kart125cc,Kart 2-Stroke 125cc Direct,Kart 2-Stroke 125cc Direct #98,OK Karting World Championship,69,kart_01
 Delta Racing Academy,Kart125cc,Kart 2-Stroke 125cc Direct,Kart 2-Stroke 125cc Direct #99,OK Karting World Championship,70,kart_01
 Delta Racing Academy,KartShifter,Kart 2-Stroke 125cc Shifter,Kart 2-Stroke 125cc Shifter #23,KZ Karting World Championship,69,kart_shifter
@@ -1116,7 +1111,6 @@ Dreyer & Reinbold Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-C
 Dreyer & Reinbold Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #40,"Champ Car World Series,Indy NXT,IndyCar Series",51,cart_reynard_2ki_ford
 Dreyer & Reinbold Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #41,"Champ Car World Series,IndyCar Series",52,cart_reynard_2ki_ford
 Dreyer & Reinbold Racing,F2000,Skip Barber Formula 2000 (Regional),Heikki360,F2000 Championship Series,59,skip_barber_f2000
-Dreyer & Reinbold Racing,F2000,Skip Barber Formula 2000 (Regional),MonsterEnergy,F2000 Championship Series,60,skip_barber_f2000
 Dreyer & Reinbold Racing,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #88,NASCAR Cup Series (Gen 3),87,stock_usa_g1
 Dreyer & Reinbold Racing,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #89,NASCAR Cup Series (Gen 3),88,stock_usa_g1
 Dreyer & Reinbold Racing,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #90,NASCAR Cup Series (Gen 4),87,stock_usa_g2
@@ -1327,7 +1321,6 @@ Flint Hills Raceworks,F-Vee,Formula Vee Gen1,Luis Albinati #13,Formula Vee North
 Flint Hills Raceworks,F-Vee_Gen2,Formula Vee Gen2,Jairo Rozenblit #18,Formula Vee North America (Gen 2),56,formula_vee_gen2
 Flint Hills Raceworks,F-Vee_Gen2,Formula Vee Gen2,Joao Dante #128,Formula Vee North America (Gen 2),65,formula_vee_gen2
 Flint Hills Raceworks,F2000,Skip Barber Formula 2000 (Regional),Nikon,F2000 Championship Series,61,skip_barber_f2000
-Flint Hills Raceworks,F2000,Skip Barber Formula 2000 (Regional),Nikon,F2000 Championship Series,62,skip_barber_f2000
 Fox-Davies Preparations,audittscup,Audi TT Cup,Team Alpinestars #20,Audi TT Cup UK,73,audi_tts_racing
 Fox-Davies Preparations,audittscup,Audi TT Cup,Team Alpinestars #21,Audi TT Cup UK,74,audi_tts_racing
 Fox-Davies Preparations,Cat_Academy,Caterham Academy,Caterham Academy - Ben Gilles #35,Caterham Academy,63,caterham_academy
@@ -1420,7 +1413,6 @@ Garrison-Hague Motorsport,F-Vee,Formula Vee Gen1 + Fin,Ricardo Cury #01,Formula 
 Garrison-Hague Motorsport,F-Vee_Gen2,Formula Vee Gen2,Joao Ramalho #1,Formula Vee North America (Gen 2),52,formula_vee_gen2
 Garrison-Hague Motorsport,F-Vee_Gen2,Formula Vee Gen2,Kleber Rocha #00,Formula Vee North America (Gen 2),51,formula_vee_gen2
 Garrison-Hague Motorsport,F2000,Skip Barber Formula 2000 (Regional),Puma,F2000 Championship Series,63,skip_barber_f2000
-Garrison-Hague Motorsport,F2000,Skip Barber Formula 2000 (Regional),Puma,F2000 Championship Series,64,skip_barber_f2000
 Giallo Racing,Clio Cup,Renault Clio 5 Cup Phase 2,33 Faye Europe,Clio Cup Series,55,renault_clio_cup_v
 Giallo Racing,Clio Cup,Renault Clio 5 Cup Phase 2,39 Honzik Europe,Clio Cup Series,56,renault_clio_cup_v
 Giallo Racing,f488 series,Ferrari 488 Challenge (EU),Formula Racing #198,Ferrari Challenge Europe (F488),74,fer488_cha
@@ -1608,8 +1600,7 @@ HMD Motorsports,F-USA_Gen2,Reynard 98i Mercedes-Benz,Reynard 98i Mercedes-Benz #
 HMD Motorsports,F-USA_Gen3,Reynard 2Ki Mercedes-Benz,Reynard 2Ki Mercedes-Benz #18,Indy NXT,51,cart_reynard_2ki_mercedes
 HMD Motorsports,F-USA_Gen3,Reynard 2Ki Mercedes-Benz,Reynard 2Ki Mercedes-Benz #19,"Champ Car World Series,Indy NXT,IndyCar Series",52,cart_reynard_2ki_mercedes
 HMD Motorsports,F-USA_Gen3,Reynard 2Ki Mercedes-Benz,Reynard 2Ki Mercedes-Benz #20,"Champ Car World Series,IndyCar Series",53,cart_reynard_2ki_mercedes
-HMD Motorsports,F2000,Skip Barber Formula 2000 (Regional),Puma,F2000 Championship Series,65,skip_barber_f2000
-HMD Motorsports,F2000,Skip Barber Formula 2000 (Regional),Puma,F2000 Championship Series,66,skip_barber_f2000
+HMD Motorsports,F2000,Skip Barber Formula 2000 (Regional),McLaren,F2000 Championship Series,58,skip_barber_f2000
 HMD Motorsports,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #90,NASCAR Cup Series (Gen 3),89,stock_usa_g1
 HMD Motorsports,Stock_USA_Gen1,Stock USA Gen1,Stock USA Gen1 #99,NASCAR Cup Series (Gen 3),90,stock_usa_g1
 HMD Motorsports,Stock_USA_Gen2,Stock USA Gen2,Stock USA Gen2 #97,NASCAR Cup Series (Gen 4),89,stock_usa_g2
@@ -1764,10 +1755,10 @@ J. W. Automotive,GT1,Porsche 911 GT1-98,Porsche 911 GT1-98 #5,BPR Global GT Seri
 J. W. Automotive,GT1,Porsche 911 GT1-98,Porsche 911 GT1-98 #6,BPR Global GT Series,56,porsche_911_gt1_98
 J. W. Automotive,Procar,BMW M1 Procar,Maxwell Team #27,BMW M1 Procar,65,bmw_m1_procar
 J. W. Automotive,Procar,BMW M1 Procar,Maxwell Team #28,BMW M1 Procar,66,bmw_m1_procar
+J. W. Automotive,S5,Porsche 917K,Porsche 917K #20,International Championship for Makes,53,porsche_917k
+J. W. Automotive,S5,Porsche 917K,Porsche 917K #21,International Championship for Makes,54,porsche_917k
 J. W. Automotive,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #09,Lamborghini SuperSport Trophy,59,lamborghini_diablo_svr
 J. W. Automotive,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #10,Lamborghini SuperSport Trophy,60,lamborghini_diablo_svr
-J. W. Automotive,TC60S,BMW 2002 Turbo,BMW 2002 Turbo #26,International Championship for Makes,59,bmw_2002_turbo
-J. W. Automotive,TC60S,BMW 2002 Turbo,BMW 2002 Turbo #27,International Championship for Makes,60,bmw_2002_turbo
 J. W. Automotive,TC60S2,Trabant P 601 RS,10 Wehlisch,International Championship for GT Manufacturers,51,trabant_p601_rs
 J. W. Automotive,TC60S2,Trabant P 601 RS,16 Kleinz,International Championship for GT Manufacturers,52,trabant_p601_rs
 J. W. Automotive,TC70S,Porsche 911 RSR 1974,Porsche 911 RSR 74 #14,World Championship for Makes,57,porsche_911_rsr_74
@@ -2002,7 +1993,6 @@ Loomis-Vance Racing,F-Vee,Formula Vee Gen1 + Fin,Pedro Fachini #06,Formula Vee N
 Loomis-Vance Racing,F-Vee_Gen2,Formula Vee Gen2,Levi Simoes #44,Formula Vee North America (Gen 2),61,formula_vee_gen2
 Loomis-Vance Racing,F-Vee_Gen2,Formula Vee Gen2,Lucas Veloso #999,Formula Vee North America (Gen 2),67,formula_vee_gen2
 Loomis-Vance Racing,F2000,Skip Barber Formula 2000 (Regional),RedBull,F2000 Championship Series,68,skip_barber_f2000
-Loomis-Vance Racing,F2000,Skip Barber Formula 2000 (Regional),RedBull,F2000 Championship Series,69,skip_barber_f2000
 Lucky Strike Racing,F-Classic_Gen1,Formula Classic Gen1 Model2,Bolt G.P. #23,Formula 1 (Classic Gen 1),59,formula_classic_g1m2
 Lucky Strike Racing,F-Classic_Gen1,Formula Classic Gen1 Model2,Bolt G.P. #24,Formula 1 (Classic Gen 1),60,formula_classic_g1m2
 Lucky Strike Racing,F-Classic_Gen2,Formula Classic Gen2 Model3,Bolt G.P. #25,Formula 1 (Classic Gen 2),55,formula_classic_g2m3
@@ -2441,10 +2431,10 @@ Piper Racing,GT1_05,Saleen S7-R GT1,Saleen S7-R GT1 #92,FIA GT1 World Championsh
 Piper Racing,GT1_05,Saleen S7-R GT1,Saleen S7-R GT1 #93,FIA GT1 World Championship,54,saleen_s7r_gt1
 Piper Racing,Procar,BMW M1 Procar,Gelbbuchtelekom #42,BMW M1 Procar,71,bmw_m1_procar
 Piper Racing,Procar,BMW M1 Procar,Gelbbuchtelekom #43,BMW M1 Procar,72,bmw_m1_procar
+Piper Racing,S5,Lola T70 MkIIIB,Lola T70 MkIIIB #1,International Championship for Makes,51,lola_t70_mkiiib
+Piper Racing,S5,Lola T70 MkIIIB,Lola T70 MkIIIB #5,International Championship for Makes,52,lola_t70_mkiiib
 Piper Racing,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #03,Lamborghini SuperSport Trophy,53,lamborghini_diablo_svr
 Piper Racing,ST96,Lamborghini Diablo SV-R,Lamborghini Diablo SV-R #04,Lamborghini SuperSport Trophy,54,lamborghini_diablo_svr
-Piper Racing,TC60S,Chevrolet Corvette C3,Chevrolet Corvette C3 #37,International Championship for Makes,53,corvette_73
-Piper Racing,TC60S,Chevrolet Corvette C3,Chevrolet Corvette C3 #38,International Championship for Makes,54,corvette_73
 Piper Racing,TC60S2,Austin Mini Cooper S 1000 Group 2,261 Equipe Arden,International Championship for GT Manufacturers,53,austin_mini_cooper_s_1000
 Piper Racing,TC60S2,Austin Mini Cooper S 1000 Group 2,29 Orange Top,International Championship for GT Manufacturers,54,austin_mini_cooper_s_1000
 Piper Racing,TC70S,Chevrolet Corvette C3.R Convertible,Chevrolet Corvette C3-R #13,World Championship for Makes,53,chevrolet_corvette_c3_rcc
@@ -2511,7 +2501,6 @@ Prema Racing,F-USA_Gen2,Reynard 98i Ford-Cosworth,Reynard 98i Ford-Cosworth #21,
 Prema Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #41,Indy NXT,52,cart_reynard_2ki_ford
 Prema Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #7,"Champ Car World Series,Indy NXT,IndyCar Series",53,cart_reynard_2ki_ford
 Prema Racing,F-USA_Gen3,Reynard 2Ki Ford-Cosworth,Reynard 2Ki Ford-Cosworth #8,"Champ Car World Series,IndyCar Series",54,cart_reynard_2ki_ford
-Prema Racing,F2000,Skip Barber Formula 2000 (Regional),9GAG,F2000 Championship Series,75,skip_barber_f2000
 Prema Racing,F2000,Skip Barber Formula 2000 (Regional),ZigZag,F2000 Championship Series,76,skip_barber_f2000
 Prema Racing,Formula Renault,Formula Renault 3.5,AVF #19 B. Visser,Formula Renault 3.5 Series,66,formula_renault35
 Prema Racing,Formula Renault,Formula Renault 3.5,AVF #20 Z. Amberg,Formula Renault 3.5 Series,67,formula_renault35
@@ -2784,8 +2773,7 @@ Sawgrass Performance Group,F-Vee,Formula Vee Gen1 + Fin,Andre Suenaga #10,Formul
 Sawgrass Performance Group,F-Vee,Formula Vee Gen1 + Fin,Dave Sharp #16,Formula Vee North America,56,formula_vee_fin
 Sawgrass Performance Group,F-Vee_Gen2,Formula Vee Gen2,Marcelo Medici #33,Formula Vee North America (Gen 2),59,formula_vee_gen2
 Sawgrass Performance Group,F-Vee_Gen2,Formula Vee Gen2,Ollie Paludo #777,Formula Vee North America (Gen 2),66,formula_vee_gen2
-Sawgrass Performance Group,F2000,Skip Barber Formula 2000 (Regional),RedBull,F2000 Championship Series,70,skip_barber_f2000
-Sawgrass Performance Group,F2000,Skip Barber Formula 2000 (Regional),RedBull,F2000 Championship Series,71,skip_barber_f2000
+Sawgrass Performance Group,F2000,Skip Barber Formula 2000 (Regional),MonsterEnergy,F2000 Championship Series,60,skip_barber_f2000
 Schwarzwald Racing Group,audittscup,Audi TT Cup,Team Billcker #4,Audi TT Cup Germany,77,audi_tts_racing
 Schwarzwald Racing Group,audittscup,Audi TT Cup,Team Billcker #5,Audi TT Cup Germany,78,audi_tts_racing
 Schwarzwald Racing Group,Carrera Cup,Porsche 911 GT3 Cup 3.8,Porsche 911 GT3 Cup 3.8 #911,"Porsche Carrera Cup North America,Porsche Carrera Supercup",51,porsche_991_gt3
@@ -2930,8 +2918,8 @@ Scuderia Ferrari,f488 series,Ferrari 488 Challenge (EU),Rossocorsa - Pellin Raci
 Scuderia Ferrari,f488 series,Ferrari 488 Challenge (EU),Rossocorsa #23,"Ferrari Challenge Europe (F488),Ferrari Challenge North America (F488)",52,fer488_cha
 Scuderia Ferrari,FE-G1,Formula Edge Model1,Scuderia Forza #27,Formula 1 (Edge),53,formula_edge_g1m1
 Scuderia Ferrari,FE-G1,Formula Edge Model1,Scuderia Forza #28,Formula 1 (Edge),54,formula_edge_g1m1
-Scuderia Filipinetti,TC60S,Lamborghini Miura SV,Giallo,International Championship for Makes,52,lamborghini_miura_sv
-Scuderia Filipinetti,TC60S,Lamborghini Miura SV,Verde Miura,International Championship for Makes,53,lamborghini_miura_sv
+Scuderia Filipinetti,S5,Milano M52,Milano M52 #43,International Championship for Makes,51,milano_m52
+Scuderia Filipinetti,S5,Milano M52,Milano M52 #55,International Championship for Makes,52,milano_m52
 Scuderia Filipinetti,TC60S2,Austin Mini Cooper S 1000 Group 2,33 Frotscher,International Championship for GT Manufacturers,55,austin_mini_cooper_s_1000
 Scuderia Filipinetti,TC60S2,Austin Mini Cooper S 1000 Group 2,44 Mini Classic,International Championship for GT Manufacturers,56,austin_mini_cooper_s_1000
 Scuderia Filipinetti,TC70S,De Tomaso Pantera Group 4,07 Inter Auto,World Championship for Makes,51,detomaso_pantera_gr4
@@ -3134,8 +3122,8 @@ Team Elite,GT1,Panoz Esperante GTR-1,Panoz Esperante GTR-1 #18,BPR Global GT Ser
 Team Elite,GT1,Panoz Esperante GTR-1,Panoz Esperante GTR-1 #19,BPR Global GT Series,52,panoz_esperante_gtr1
 Team Elite,GT1_05,Dodge Viper GTS-R,Dodge Viper GTS-R #12,FIA GT1 World Championship,53,dodge_viper_gts_r
 Team Elite,GT1_05,Dodge Viper GTS-R,Dodge Viper GTS-R #32,FIA GT1 World Championship,54,dodge_viper_gts_r
-Team Elite,TC60S,BMW 2002 Turbo,BMW 2002 Turbo #24,International Championship for Makes,57,bmw_2002_turbo
-Team Elite,TC60S,BMW 2002 Turbo,BMW 2002 Turbo #25,International Championship for Makes,58,bmw_2002_turbo
+Team Elite,S5,Porsche 917K,Porsche 917K #18,International Championship for Makes,52,porsche_917k
+Team Elite,S5,Porsche 917K,Porsche 917K #3,International Championship for Makes,51,porsche_917k
 Team Elite,TC60S2,Lotus 23,Lotus 23 #50,International Championship for GT Manufacturers,53,lotus_23
 Team Elite,TC60S2,Lotus 23,Lotus 23 #52,International Championship for GT Manufacturers,54,lotus_23
 Team Elite,TC70S,Porsche 911 RSR 1974,Porsche 911 RSR 74 #10,World Championship for Makes,55,porsche_911_rsr_74
@@ -3258,8 +3246,7 @@ The 405 Garage,F-Vee,Formula Vee Gen1 + Fin,Andrey Valerio #18,Formula Vee North
 The 405 Garage,F-Vee,Formula Vee Gen1 + Fin,Wallace Martins #21,Formula Vee North America,58,formula_vee_fin
 The 405 Garage,F-Vee_Gen2,Formula Vee Gen2,Vinicius Andrade #30,Formula Vee North America (Gen 2),58,formula_vee_gen2
 The 405 Garage,F-Vee_Gen2,Formula Vee Gen2,Vinicius Vilela #82,Formula Vee North America (Gen 2),63,formula_vee_gen2
-The 405 Garage,F2000,Skip Barber Formula 2000 (Regional),Puma,F2000 Championship Series,67,skip_barber_f2000
-The 405 Garage,F2000,Skip Barber Formula 2000 (Regional),Samsung,F2000 Championship Series,72,skip_barber_f2000
+The 405 Garage,F2000,Skip Barber Formula 2000 (Regional),9GAG,F2000 Championship Series,75,skip_barber_f2000
 Thunder Apex RX,F-Dirt,Formula Dirt,Formula Dirt #93,Autocross World Championship,56,formula_dirt
 Thunder Apex RX,F-Dirt,Formula Dirt,Formula Dirt #99,Autocross World Championship,57,formula_dirt
 Thunder Apex RX,Kartcross,Kart Cross,Kart Cross #012,Kart Cross World Championship,61,rally_kart
